@@ -1,0 +1,329 @@
+[
+  {
+    "seed": 19001001,
+    "delay": 0,
+    "matched_steps": 600,
+    "stranded": [],
+    "reported_coverage": 0.9668333333333333,
+    "coverage_excluding_depleted": 0.9668333333333333,
+    "dead_only_person_steps": 0,
+    "dead_only_steps": [],
+    "scope": "Read-only same-trajectory coverage audit; does not simulate changed communication/map-sharing dynamics."
+  },
+  {
+    "seed": 19001001,
+    "delay": 10,
+    "matched_steps": 600,
+    "stranded": [],
+    "reported_coverage": 0.9421666666666666,
+    "coverage_excluding_depleted": 0.9421666666666666,
+    "dead_only_person_steps": 0,
+    "dead_only_steps": [],
+    "scope": "Read-only same-trajectory coverage audit; does not simulate changed communication/map-sharing dynamics."
+  },
+  {
+    "seed": 19001002,
+    "delay": 0,
+    "matched_steps": 600,
+    "stranded": [
+      {
+        "t": 401,
+        "uav": 1,
+        "x": 73.0,
+        "y": 21.0
+      }
+    ],
+    "reported_coverage": 0.9868333333333333,
+    "coverage_excluding_depleted": 0.9626666666666667,
+    "dead_only_person_steps": 145,
+    "dead_only_steps": [
+      {
+        "t": 404,
+        "person_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 405,
+        "person_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 406,
+        "person_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 407,
+        "person_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 408,
+        "person_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 409,
+        "person_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 410,
+        "person_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 411,
+        "person_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 412,
+        "person_ids": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 413,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 414,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 415,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "t": 416,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 417,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 418,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 419,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 420,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 421,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 422,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 423,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 424,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 425,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 426,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 427,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 428,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "t": 429,
+        "person_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "scope": "Read-only same-trajectory coverage audit; does not simulate changed communication/map-sharing dynamics."
+  },
+  {
+    "seed": 19001002,
+    "delay": 10,
+    "matched_steps": 600,
+    "stranded": [],
+    "reported_coverage": 0.9380000000000002,
+    "coverage_excluding_depleted": 0.9380000000000002,
+    "dead_only_person_steps": 0,
+    "dead_only_steps": [],
+    "scope": "Read-only same-trajectory coverage audit; does not simulate changed communication/map-sharing dynamics."
+  }
+]

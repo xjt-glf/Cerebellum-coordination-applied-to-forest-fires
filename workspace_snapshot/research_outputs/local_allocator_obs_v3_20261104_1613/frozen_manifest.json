@@ -1,0 +1,46 @@
+{
+  "freeze_time_cst": "2026-11-04 18:08:00 CST",
+  "primary_seed": 6302,
+  "primary_checkpoint": "/ssd3/xiangjutao/Cerebellum-coordination-applied-to-forest-fires/workspace_snapshot/research_outputs/local_allocator_obs_v3_20261104_1613/obs_v3_reward_v5_s6302/checkpoint_00256.pt",
+  "selection_rule": "Frozen before held-out test; no candidate passed every dev guard, seed 6302 checkpoint 256 minimized cross-fleet imbalance.",
+  "obs_version": "obs_v3",
+  "reward_version": "v5_finite_horizon",
+  "protocol_version": "distributed_allocator_v1",
+  "rejected_protocol": "distributed_allocator_v2",
+  "reward": {
+    "scale": 500.8125,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "lambda_comm": 0.1,
+    "lambda_deplete": 0.1,
+    "shaping_beta": 0.05
+  },
+  "checkpoints": {
+    "6302": {
+      "path": "/ssd3/xiangjutao/Cerebellum-coordination-applied-to-forest-fires/workspace_snapshot/research_outputs/local_allocator_obs_v3_20261104_1613/obs_v3_reward_v5_s6302/checkpoint_00256.pt",
+      "sha256": "7766cd8ebc92ce5c63403b7b38ca33bacdd3941aef9137584b21e0d79d48d79e"
+    },
+    "6304": {
+      "path": "/ssd3/xiangjutao/Cerebellum-coordination-applied-to-forest-fires/workspace_snapshot/research_outputs/local_allocator_obs_v3_20261104_1613/obs_v3_reward_v5_s6304/checkpoint_00256.pt",
+      "sha256": "9bda2dd3a7a688bb7a7ebaa1afe536b15c81e7de512c87845a54c4c9087994d6"
+    },
+    "6305": {
+      "path": "/ssd3/xiangjutao/Cerebellum-coordination-applied-to-forest-fires/workspace_snapshot/research_outputs/local_allocator_obs_v3_20261104_1613/obs_v3_reward_v5_s6305/checkpoint_00256.pt",
+      "sha256": "a3dea4d8f0c772492b094cbc476d2f6dac07b2f11a8ecd8e48519d53e77669a4"
+    }
+  },
+  "independent_actor": {
+    "path": "/ssd3/xiangjutao/Cerebellum-coordination-applied-to-forest-fires/workspace_snapshot/research_outputs/local_allocator_obs_v3_20261104_1613/allocator_actor_obs_v3.pt",
+    "sha256": "cff156bbc3506df58cca1552b20bd9dadff351a1cdbb89da1608419aef6dfef7"
+  },
+  "source_hashes": {
+    "experiments/local_allocator/environment.py": "2de647e796e13ccccf3a5b0ce6a3eb3857b860b98f34d6de20eec03070e9c00f",
+    "experiments/local_allocator/model.py": "42db982e7ae96b1af7faa0c322617b35c0933a379f86bc381d9afca2ca87f45b",
+    "experiments/local_allocator/protocol.py": "2f23fdc68def52ae940553a2be97381f978668e0825dda7d41961b4d77a6a5e6",
+    "experiments/local_allocator/runner.py": "f1da6ef4b48bc0958760c3fb5d7b62e43303a4d5e735020cf75f96c0ba5b4d86",
+    "experiments/local_allocator/train.py": "262572d759a2f806e86a9f62c010028d57d8697d0edff52264ed3d272c9ddf1e"
+  },
+  "lowlevel_actor_sha256": "dfa5cdd0f4b673567c04220af9d82ee55f16920d55398a02471a0d535d59982e",
+  "heldout_seed_start": 1130000,
+  "heldout_count_per_fleet": 30
+}

@@ -334,6 +334,7 @@ class GridEnv(gym.Env):
         # 初始化所有救援人员的 AoI 和覆盖状态
         H, W = self.grid_size
         for rescuer in self.rescuers:
+            rescuer.map_info = np.full((H, W), -1.0, dtype=np.float32)
             rescuer.AoI = 0
             rescuer.is_covered = False
             rescuer.status = "idle"
@@ -1031,9 +1032,9 @@ class GridEnv(gym.Env):
         self._blocked_cache = (key, blocked)
         return blocked
 
-    def _greedy_step_toward(self, sx, sy, gx, gy):
+    def _greedy_step_toward(self, sx, sy, gx, gy, map_info=None):
         """朝目标走一步可通行的邻格（BFS 失败时的兜底，避免人员原地卡死）。"""
-        blocked = self._people_blocked_map()
+        blocked = (map_info > 0) if map_info is not None else self._people_blocked_map()
         H, W = self.grid_size
         best, best_d = None, None
         for dx, dy in directions_8:
@@ -1049,7 +1050,7 @@ class GridEnv(gym.Env):
             return None                      # 没有能让距离变小的可走格，就别乱动
         return best
 
-    def bfs_path_avoid_fire(self, start, goal):
+    def bfs_path_avoid_fire(self, start, goal, map_info=None):
         """
         使用 BFS 在 8 邻域网格上，为救援人员规划一条从 start 到 goal 的路径，
         其中所有中间格子都必须满足 not is_blocked_for_people。
@@ -1073,7 +1074,7 @@ class GridEnv(gym.Env):
         
         # 阻挡图每步只算一次（is_blocked_for_people 是纯 python，100x100 下
         # 一次 BFS 会调它 50 万次，占到整步耗时的一半）
-        blocked = self._people_blocked_map()
+        blocked = (map_info > 0) if map_info is not None else self._people_blocked_map()
 
         def _search(margin):
             """在 start/goal 包围盒外扩 margin 的范围内搜索；margin=None 表示全图。"""
@@ -1138,7 +1139,7 @@ class GridEnv(gym.Env):
             nx, ny = ix + dx, iy + dy
             if 0 <= nx < H and 0 <= ny < W:
                 # 把"看见的"区域抄到环境的共享地图
-                self.rescuers_map_info[nx, ny] = self.grid["burning_state"][nx, ny]
+                rescuer.map_info[nx, ny] = self.grid["burning_state"][nx, ny]
 
     def update_rescuer_fire_structure(self):
         """
@@ -1380,7 +1381,8 @@ class GridEnv(gym.Env):
 
     def _reachable_ring(self, rescuer, cluster):
         """人员当前所在白格连通域内、属于该火点作业位的格子。"""
-        lab = self._white_components()
+        from scipy import ndimage
+        lab, _ = ndimage.label(rescuer.map_info <= 0, structure=np.ones((3, 3), dtype=bool))
         sx, sy = int(round(rescuer.x)), int(round(rescuer.y))
         H, W = self.grid_size
         if not (0 <= sx < H and 0 <= sy < W):
@@ -1770,19 +1772,28 @@ class GridEnv(gym.Env):
                 if rescuer.AoI > max_aoi:
                     max_aoi = rescuer.AoI
         
-        # 信息融合：对于所有与救援人员通信的无人机，双向交换map_info（使用max融合）
-        for uav_idx in uavs_in_comm:
-            uav = self.uavs[uav_idx]
-            # 重置该无人机的time_since_last_comm
-            uav.time_since_last_comm = 0
-            
-            # 双向融合：UAV的map_info和救援人员的map_info互相融合（都取最大值）
-            if hasattr(uav, "map_info") and uav.map_info is not None:
-                # 1. 将UAV的map_info合并到救援人员共享的map_info（使用max融合）
-                self.rescuers_map_info = np.maximum(self.rescuers_map_info, uav.map_info)
-                # 2. 将救援人员的map_info合并回UAV的map_info（使用max融合）
-                uav.map_info = np.maximum(uav.map_info, self.rescuers_map_info)
-        
+        # UAVs share their maps without distance limits. Person-UAV exchange
+        # requires coverage; person-person exchange requires distance strictly <10.
+        if self.uavs:
+            team = np.maximum.reduce([u.map_info for u in self.uavs])
+            for person in self.rescuers:
+                for uav in self.uavs:
+                    if (person.x-uav.x)**2 + (person.y-uav.y)**2 <= R_comm_sq:
+                        team = np.maximum(team, person.map_info)
+                        break
+            for uav in self.uavs:
+                uav.map_info[...] = team
+            for person in self.rescuers:
+                if any((person.x-u.x)**2 + (person.y-u.y)**2 <= R_comm_sq for u in self.uavs):
+                    person.map_info[...] = np.maximum(person.map_info, team)
+        original = [p.map_info.copy() for p in self.rescuers]
+        for i, person in enumerate(self.rescuers):
+            for j, other in enumerate(self.rescuers):
+                if i != j and (person.x-other.x)**2 + (person.y-other.y)**2 < 100:
+                    np.maximum(person.map_info, original[j], out=person.map_info)
+        # Retained solely for legacy rendering/statistics; never use to guide a person.
+        self.rescuers_map_info = np.maximum.reduce([p.map_info for p in self.rescuers])
+
         # 更新全局通信特征
         # coverage_rate 只算**无人机**的覆盖贡献：人员起点就在基站覆盖圈内，
         # 把基站算进来的话随机策略也能拿到 1.000，指标完全没有区分度
@@ -2103,9 +2114,10 @@ class GridEnv(gym.Env):
         位置是浮点，按 BFS 路径的下一个整数格做线性插值推进。
         """
         speed = float(getattr(self, "rescuer_speed", 0.5))
-        blocked = self._people_blocked_map()
         H, W = self.grid_size
         for rescuer in getattr(self, "rescuers", []):
+            self.write_local_fire_to_rescuer_map(rescuer)
+            blocked = rescuer.map_info > 0
             if rescuer.target_pos is None or rescuer.status == "idle":
                 # 没有已知火情：原地待命，只更新自身八邻域感知
                 self.write_local_fire_to_rescuer_map(rescuer)
@@ -2117,7 +2129,7 @@ class GridEnv(gym.Env):
             # 优先退到白格；如果被火包住、四周没有白格，允许踩烧尽/已扑灭格撤离——
             # 否则人员会被永久埋在火场疤痕里出不来（实测有 2 人整回合被困）。
             if blocked[sx, sy]:
-                bs_arr = self.grid["burning_state"]
+                bs_arr = rescuer.map_info
                 esc, esc_score = None, None
                 for allow_burnt in (False, True):
                     for dx, dy in directions_8:
@@ -2154,14 +2166,14 @@ class GridEnv(gym.Env):
                            or not rescuer.cached_path
                            or blocked[rescuer.cached_path[0]])
             if need_replan:
-                rescuer.cached_path = self.bfs_path_avoid_fire((sx, sy), (gx, gy))
+                rescuer.cached_path = self.bfs_path_avoid_fire((sx, sy), (gx, gy), rescuer.map_info)
                 rescuer.cached_path_target = (gx, gy)
 
             if rescuer.cached_path:
                 nx, ny = rescuer.cached_path[0]
             else:
                 # BFS 失败时走一步贪心可通行邻格，不原地干等
-                step = self._greedy_step_toward(sx, sy, gx, gy)
+                step = self._greedy_step_toward(sx, sy, gx, gy, rescuer.map_info)
                 if step is None:
                     self.write_local_fire_to_rescuer_map(rescuer)
                     continue
@@ -2182,82 +2194,21 @@ class GridEnv(gym.Env):
             self.write_local_fire_to_rescuer_map(rescuer)
 
     def _automatic_personnel_targets(self):
-        """Legacy assignment, optionally called on only uncontrolled personnel."""
-        # 3️⃣ 检查并分配救援人员目标
-        # 策略：
-        # 1. 如果救援人员没有目标，需要初始分配
-        # 2. 如果当前目标是(15, 25)，且有火场信息，立即切换到打分机制分配的目标
-        # 3. 如果当前目标不是(15, 25)，检查：
-        #    - 目标是否已被扑灭（如果是，重新分配）
-        #    - 目标是否已保持5步（如果是，强制重新分配）
-        # 这样可以避免目标点反复变化，但允许从默认目标(15, 25)快速切换到火场目标，并每5步自动变换
-        
-        # 检查是否有火场信息
-        if getattr(self, "rescuer_knows_only_shared_map", True):
-            # 聚类模式：有没有火情看"人员共享图里有没有火点簇"，
-            # head/flank/tail 那套结构在多火点下语义不对，已不再维护。
-            _clusters = self.active_fire_clusters()
-            has_fire_info = bool(_clusters)
-            # 刚拿到火情、还没人有归属火点时，先做一次带名额的全局分配，
-            # 否则每人各自挑"离我最近的火点"，会全队挤到同一处。
-            if has_fire_info and all(getattr(r, "cluster_anchor", None) is None
-                                     for r in self.rescuers):
-                self.assign_rescuer_targets_by_cluster()
-            elif has_fire_info:
-                # 分散作业：两个触发条件
-                #   a) 有人负责的火点已经合围/消失（锚点对不上任何活火点）；
-                #   b) 每 rebalance_every 步做一次周期性再平衡。
-                # 白格限制下人员的可达白连通域会被隔火带切开，单人重选目标时会
-                # 逐渐全部漂到"唯一还走得到"的那个火点上（实测 10 人全挤到 1 处），
-                # 所以必须周期性地用带名额的全局分配把人手重新摊开。
-                cents = [c["centroid"] for c in _clusters]
-                stale = any(
-                    getattr(r, "cluster_anchor", None) is None
-                    or all(abs(r.cluster_anchor[0] - cx) + abs(r.cluster_anchor[1] - cy) > 6.0
-                           for cx, cy in cents)
-                    for r in self.rescuers)
-                period = int(getattr(self, "rebalance_every", 25))
-                if stale or (period > 0 and self.fire_update_counter % period == 0):
-                    self.assign_rescuer_targets_by_cluster()
-        else:
-            has_fire_info = (len(self.rescuers_B_HEAD) > 0 or
-                             len(self.rescuers_B_FLANK) > 0 or
-                             len(self.rescuers_B_TAIL) > 0)
-        
-        for rescuer in getattr(self, 'rescuers', []):
-            # 情况1：救援人员没有目标，且有火场信息，需要初始分配
-            if rescuer.target_pos is None and has_fire_info:
-                self.assign_next_target_for_rescuer(rescuer)
-                rescuer.target_steps = 0  # 重置步数计数器
-            # 情况2：救援人员没有目标，但没有火场信息，保持没有目标（会直接往15,25走）
-            elif rescuer.target_pos is None and not has_fire_info:
-                # 保持没有目标，不分配
+        """Each person selects a target using only their own remembered map."""
+        for person in self.rescuers:
+            clusters = self.active_fire_clusters(map_info=person.map_info)
+            if not clusters:
+                person.target_pos = None
+                person.status = "idle"
+                person.cluster_anchor = None
                 continue
-            # 情况3：救援人员有目标（且不是15, 25），检查目标是否已被扑灭或已保持5步
-            elif rescuer.status != "idle":
-                # 增加目标保持步数
-                rescuer.target_steps += 1
-                
-                # 检查是否已保持5步，如果是则强制重新分配
-                if rescuer.target_steps >= 5:
-                    self.assign_next_target_for_rescuer(rescuer)
-                    rescuer.target_steps = 0  # 重置步数计数器
-                    continue
-                
-                tx, ty = rescuer.target_pos
-                # 目标现在是"火线外圈的可通行格"，不再是燃烧格。
-                # 到位了（或身边的火已经灭干净了）就沿外圈推进到下一个位置。
-                arrived = (abs(rescuer.x - tx) < 0.75 and abs(rescuer.y - ty) < 0.75)
-                ix, iy = int(round(rescuer.x)), int(round(rescuer.y))
-                R = int(self.extinguish_radius)
-                x0, x1 = max(0, ix - R), min(self.grid_size[0], ix + R + 1)
-                y0, y1 = max(0, iy - R), min(self.grid_size[1], iy + R + 1)
-                sub = self.grid["burning_state"][x0:x1, y0:y1]
-                no_fire_nearby = not bool(((sub > 0) & (sub < 2)).any())
-                if arrived or no_fire_nearby:
-                    self.assign_next_target_for_rescuer(rescuer)
-                    rescuer.target_steps = 0
-        
+            person.target_steps += 1
+            if person.target_pos is None or person.status == "idle" or person.target_steps >= 5:
+                cluster = min(clusters, key=lambda c: abs(person.x-c['centroid'][0])+abs(person.y-c['centroid'][1]))
+                person.target_pos = self._perimeter_target(person, cluster)
+                person.cluster_anchor = cluster['centroid']
+                person.status = 'moving_to_fire_head' if person.target_pos is not None else 'idle'
+                person.target_steps = 0
 
     def step(self, actions):
         """

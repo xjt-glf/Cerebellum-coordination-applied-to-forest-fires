@@ -1,0 +1,150 @@
+[
+  {
+    "language": "cn",
+    "adjusted_labels": [
+      {
+        "label": "公共观测与执行反馈",
+        "scale": 0.996
+      },
+      {
+        "label": "$\\pi_g(z_t)$：是否请求大脑？",
+        "scale": 0.951
+      },
+      {
+        "label": "LOCAL  /  REQUEST_LLM",
+        "scale": 0.985
+      },
+      {
+        "label": "集合掩码\n均值 / 最大\n池化",
+        "scale": 0.904
+      },
+      {
+        "label": "自身 + 上下文\nMLP\n436→256\n→128→3",
+        "scale": 0.993
+      },
+      {
+        "label": "局部 / 粗粒度地图\n自身状态 + 任务 / 目标",
+        "scale": 0.944
+      }
+    ],
+    "canvas_overflow": [],
+    "width_px": 6000,
+    "height_px": 3840,
+    "vector_pdf": true,
+    "svg_text_editable": true
+  },
+  {
+    "language": "en",
+    "adjusted_labels": [
+      {
+        "label": "Wildfire environment",
+        "scale": 0.884
+      },
+      {
+        "label": "Fire / links / energy / suppression",
+        "scale": 0.864
+      },
+      {
+        "label": "Observations & feedback",
+        "scale": 0.736
+      },
+      {
+        "label": "Known fire / unknown map",
+        "scale": 0.957
+      },
+      {
+        "label": "UAV state / energy margin",
+        "scale": 0.967
+      },
+      {
+        "label": "Crew coverage / info. age",
+        "scale": 0.992
+      },
+      {
+        "label": "Progress / blockage / expiry",
+        "scale": 0.914
+      },
+      {
+        "label": "Adaptive request gate",
+        "scale": 0.878
+      },
+      {
+        "label": "Every physical step · see (b)",
+        "scale": 0.992
+      },
+      {
+        "label": "$\\pi_g(z_t)$: request planning?",
+        "scale": 0.907
+      },
+      {
+        "label": "LOCAL  /  REQUEST_LLM",
+        "scale": 0.916
+      },
+      {
+        "label": "Task allocation\n& explicit targets",
+        "scale": 0.994
+      },
+      {
+        "label": "Teammates 24→64",
+        "scale": 0.862
+      },
+      {
+        "label": "Personnel 16→64",
+        "scale": 0.936
+      },
+      {
+        "label": "Masked\nmean / max\npooling",
+        "scale": 0.858
+      },
+      {
+        "label": "Request ledger / snapshot / timeout",
+        "scale": 0.897
+      },
+      {
+        "label": "Validate targets / freshness / limits",
+        "scale": 0.932
+      },
+      {
+        "label": "Accept / repair / reject → plan cache",
+        "scale": 0.879
+      },
+      {
+        "label": "Minimum hold + safety interruption",
+        "scale": 0.964
+      },
+      {
+        "label": "Coverage-aware\ncommand delivery",
+        "scale": 0.892
+      },
+      {
+        "label": "Worksite selection\n& path planning",
+        "scale": 0.889
+      },
+      {
+        "label": "Motion / suppression\n& status feedback",
+        "scale": 0.88
+      },
+      {
+        "label": "Plan: source / age / validity / request interval",
+        "scale": 0.976
+      },
+      {
+        "label": "Resources: pending / delay / failures / budget",
+        "scale": 0.956
+      },
+      {
+        "label": "Feature fusion\n$z_t$",
+        "scale": 0.783
+      },
+      {
+        "label": "REQUEST_LLM\nSnapshot & submit",
+        "scale": 0.939
+      }
+    ],
+    "canvas_overflow": [],
+    "width_px": 6000,
+    "height_px": 3840,
+    "vector_pdf": true,
+    "svg_text_editable": true
+  }
+]

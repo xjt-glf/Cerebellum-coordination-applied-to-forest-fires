@@ -1,7 +1,7 @@
 """Contract, mask, leakage, independent local target and real terminal checks."""
 import concurrent.futures as cf
 import multiprocessing as mp
-import copy,json,time
+import copy,json,os,time
 import numpy as np
 import torch
 from .environment import DistributedAllocatorEnv,frozen_actor,file_hash,LOWLEVEL,EXPECTED,ROOT
@@ -17,7 +17,7 @@ def main():
         local,team=env.observations();logits=actor(tensor_obs(stack_obs(local))).detach()
         assert logits.shape==(n,3)
         padded=stack_obs(local);expected=actor(tensor_obs(padded)).detach()
-        for entity,mask in (('mates','mate_mask'),('persons','person_mask')):
+        for entity,mask in (('mates','mate_mask'),('persons','person_mask'),('regions','region_mask')):
             perm=np.arange(padded[entity].shape[1])[::-1]
             padded[entity]=padded[entity][:,perm].copy();padded[mask]=padded[mask][:,perm].copy()
             padded[entity]=np.concatenate((padded[entity],np.ones_like(padded[entity][:,:1])*999),axis=1)
@@ -40,6 +40,10 @@ def main():
         env.e.grid['burning_state'][...]=saved
         env.e.uavs[0].e-=10;changed,_=env.observations()
         assert not np.array_equal(changed[0]['self'],local[0]['self'])
+        moved=copy.deepcopy(local)
+        env.e.rescuers[0].x+=1
+        relative,_=env.observations()
+        assert relative[0]['persons'][0,0] != moved[0]['persons'][0,0]
         r,done=env.step([i%3 for i in range(n)])
         assert env.w.t==20 and not done and np.isfinite(r)
         results.append(dict(n=n,seconds=time.monotonic()-start,passed=True));env.close()
@@ -51,8 +55,24 @@ def main():
             _,done=env.step([0,1,2]);assert done==(k==29)
         hashes.append((initial,json.dumps(env.metrics()['reward_components'],sort_keys=True),env.e.grid['burning_state'].tobytes()));env.close()
     assert hashes[0]==hashes[1] and hashes[0]!=hashes[2]
+    env=DistributedAllocatorEnv(979060,4,low,reward_version="v5_main",
+                                reward_scale=500.8125,shaping_beta=.05)
+    initial_burn=int((env.e.grid["burning_state"]>0).sum())
+    initial_phi=env.initial_potential
+    for k in range(30):
+        _,done=env.step([0,1,0,2])
+        assert done==(k==29)
+    metrics=env.metrics()
+    final_burn=metrics["burned_cells"]
+    assert abs(metrics["reward_components"]["fire"]+
+               (final_burn-initial_burn)/500.8125)<1e-9
+    assert abs(metrics["reward_components"]["shaping"]+.05*initial_phi)<1e-7
+    env.close()
     assert file_hash(LOWLEVEL)==EXPECTED
-    (ROOT/'research_outputs/local_allocator_mappo_20261103/contracts.json').write_text(json.dumps(dict(passed=True,smoke=results,deterministic_replay=True,true_terminal=True,leakage=True,multiprocess_targets=True,padding=True,lowlevel_hash=EXPECTED),indent=2))
+    out=Path(os.environ.get("LOCAL_ALLOCATOR_OUT",ROOT/'research_outputs/local_allocator_mappo_20261103'))
+    out.mkdir(parents=True,exist_ok=True)
+    (out/'contracts.json').write_text(json.dumps(dict(passed=True,smoke=results,deterministic_replay=True,true_terminal=True,leakage=True,multiprocess_targets=True,padding=True,lowlevel_hash=EXPECTED),indent=2))
     print('ALL_CONTRACTS_PASSED',flush=True)
 
+from pathlib import Path
 if __name__=='__main__': main()

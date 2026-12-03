@@ -1,0 +1,37 @@
+{
+  "experiment": "complementarity_pilot",
+  "seed_start": 19000000,
+  "seed_count": 12,
+  "fleet": 4,
+  "people": 10,
+  "grid": [
+    100,
+    100
+  ],
+  "steps": 600,
+  "decision_interval": 20,
+  "controller_codex": "manual in-chat sequential windows; 12 parallel contexts; partial H3 baseline results seen before start; no true fire shown; no external API; episode outcomes withheld until all complete",
+  "timing": "simulation paused during Codex planning; zero simulated planning delay; actual Codex latency not measured",
+  "observation": "public snapshot and compact summary derived from obs_v3, publicly observable map/status, not raw ground truth; RL sees its full local input; Codex sees team summaries across all UAVs",
+  "observation_limits": "different presentation and interleaved scenarios; not information matched at exact numerical level or independent blind planners",
+  "common_target_protocol": "distributed_allocator_v1",
+  "common_lowlevel": "dfa5cdd0f4b673567c04220af9d82ee55f16920d55398a02471a0d535d59982e",
+  "h3_threshold": 300,
+  "h3_relay_mode": "one",
+  "actor_sha256": "cff156bbc3506df58cca1552b20bd9dadff351a1cdbb89da1608419aef6dfef7",
+  "python": "3.13.14 (v3.13.14:fd17997c386, Jun 10 2026, 08:55:00) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "torch": "2.14.1",
+  "numpy": "2.5.3",
+  "bootstrap": "scene-paired 20000 percentile replicates seed 72081; descriptive exploratory",
+  "baseline_error": "Initial RL multiprocess attempt failed due to torch_shm_manager permissions; three independent RL shard processes loaded checkpoint locally; no results from failed attempt were included",
+  "replay": "Codex fixed decisions independently replayed for 19000000,19000006,19000011, matching key metrics exactly",
+  "no_api": true,
+  "sources": {
+    "experiments/complementarity/codex_pilot.py": "b2e1edf455108e9697ba624668d58367905ff47b347ede5e4747168d6ec9bfa9",
+    "experiments/complementarity/local_pilot.py": "69d6a08514eaab23e60018306387fa18afe9e5bbc54f392f31fdddf91ced218b",
+    "experiments/complementarity/analyze_pilot.py": "48a40f290a656f6187883e10849499f50ff7a51c31e5e9ef8436f80a10ab7ba7",
+    "experiments/local_allocator/environment.py": "2de647e796e13ccccf3a5b0ce6a3eb3857b860b98f34d6de20eec03070e9c00f",
+    "experiments/local_allocator/protocol.py": "2f23fdc68def52ae940553a2be97381f978668e0825dda7d41961b4d77a6a5e6",
+    "experiments/local_allocator/runner.py": "f1da6ef4b48bc0958760c3fb5d7b62e43303a4d5e735020cf75f96c0ba5b4d86"
+  }
+}

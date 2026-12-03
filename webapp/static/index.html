@@ -177,7 +177,7 @@ const FIELDS=[
     if(ty==='bool') h+=`<label><span>${lab}</span><input type="checkbox" id="f_${k}" ${dv?'checked':''}></label>`;
     else if(ty==='sel') h+=`<label><span>${lab}</span><select id="f_${k}"><option value="heuristic"${
       dv==='heuristic'?' selected':''}>启发式</option><option value="llm"${
-      dv==='llm'?' selected':''}>大模型</option><option value="agent">Codex 联合规划</option></select></label>`;
+      dv==='llm'?' selected':''}>大模型</option><option value="rl">强化学习任务分配（公共目标规则）</option><option value="rl_labels">强化学习任务分配（仅任务标签）</option><option value="agent">Codex 联合规划</option></select></label>`;
     else if(ty==='wide') h+=`<label style="display:block"><span>${lab}</span><input type="${k==='api_key'?'password':'text'}" class="wide" id="f_${k}" value="${dv}" autocomplete="off"></label>`;
     else h+=`<label><span>${lab}</span><input id="f_${k}" value="${dv}"></label>`;
   }
@@ -554,7 +554,7 @@ function show(n){
   $('#seek').max=ST.frames.length-1;$('#seek').value=ST.cur;
   $('#bar div').style.width=(100*(ST.cur+1)/ST.frames.length)+'%';
   $('#tinfo').textContent=`t=${f.t}/${ST.init.steps} · 帧 ${ST.cur+1}/${ST.frames.length}`;
-  $('#tmeta').textContent=`${ST.init.policy} · 大脑 ${ST.init.brain==='agent'?'Codex 人机联合规划':ST.init.brain} · 重规划/${ST.init.replan_every}步${ST.init.brain==='llm'?' · '+ST.init.llm_input_mode:''}`;
+  $('#tmeta').textContent=`${ST.init.policy} · 大脑 ${ST.init.brain==='agent'?'Codex 人机联合规划':ST.init.brain==='rl'?'强化学习（公共目标规则）':ST.init.brain==='rl_labels'?'强化学习（仅任务标签）':ST.init.brain} · 重规划/${ST.init.replan_every}步${ST.init.brain==='llm'?' · '+ST.init.llm_input_mode:''}`;
 }
 async function poll(){
   if(!ST)return;

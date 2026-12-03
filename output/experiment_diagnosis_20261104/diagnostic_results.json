@@ -1,0 +1,244 @@
+[
+  {
+    "seed": 19001000,
+    "variant": "original",
+    "burned_cells": 588,
+    "exploration_pct": 59.98936666666667,
+    "coverage_pct": 76.98333333333332,
+    "fusion_pct": 68.48635,
+    "matching_physical_steps": 600,
+    "person_step_states": {
+      "active": 719,
+      "waiting_information": 5,
+      "auto": 4863,
+      "completed": 22,
+      "working": 4,
+      "blocked": 51,
+      "expired": 336
+    },
+    "charge_aborted_without_replenishment": []
+  },
+  {
+    "seed": 19001000,
+    "variant": "release_terminal",
+    "burned_cells": 676,
+    "exploration_pct": 59.25736666666668,
+    "coverage_pct": 96.21666666666667,
+    "fusion_pct": 77.73701666666668,
+    "matching_physical_steps": 38,
+    "person_step_states": {
+      "active": 710,
+      "waiting_information": 5,
+      "auto": 5249,
+      "completed": 3,
+      "working": 1,
+      "blocked": 32
+    },
+    "charge_aborted_without_replenishment": []
+  },
+  {
+    "seed": 19001001,
+    "variant": "original",
+    "burned_cells": 741,
+    "exploration_pct": 46.31316666666666,
+    "coverage_pct": 92.26666666666668,
+    "fusion_pct": 69.28991666666666,
+    "matching_physical_steps": 600,
+    "person_step_states": {
+      "active": 374,
+      "auto": 5435,
+      "completed": 191
+    },
+    "charge_aborted_without_replenishment": [
+      {
+        "t": 120,
+        "uav": 0,
+        "pos": [
+          17.0,
+          47.0
+        ],
+        "energy": 390.0,
+        "next": {
+          "task": "relay",
+          "rescuer_id": 5
+        }
+      },
+      {
+        "t": 160,
+        "uav": 0,
+        "pos": [
+          17.0,
+          48.0
+        ],
+        "energy": 290.0,
+        "next": {
+          "task": "relay",
+          "rescuer_id": 5
+        }
+      },
+      {
+        "t": 340,
+        "uav": 3,
+        "pos": [
+          93.0,
+          51.0
+        ],
+        "energy": 360.0,
+        "next": {
+          "task": "relay",
+          "rescuer_id": 8
+        }
+      }
+    ]
+  },
+  {
+    "seed": 19001001,
+    "variant": "refresh_explore",
+    "burned_cells": 622,
+    "exploration_pct": 64.56421666666668,
+    "coverage_pct": 85.83333333333333,
+    "fusion_pct": 75.19877500000001,
+    "matching_physical_steps": 0,
+    "person_step_states": {
+      "active": 374,
+      "auto": 5460,
+      "completed": 166
+    },
+    "charge_aborted_without_replenishment": [
+      {
+        "t": 120,
+        "uav": 0,
+        "pos": [
+          12.0,
+          49.0
+        ],
+        "energy": 407.5,
+        "next": {
+          "task": "relay",
+          "rescuer_id": 5
+        }
+      },
+      {
+        "t": 460,
+        "uav": 2,
+        "pos": [
+          90.0,
+          52.0
+        ],
+        "energy": 502.5,
+        "next": {
+          "task": "explore",
+          "mode": "explore",
+          "target": [
+            10.0,
+            10.0
+          ]
+        }
+      },
+      {
+        "t": 540,
+        "uav": 2,
+        "pos": [
+          16.0,
+          11.0
+        ],
+        "energy": 402.5,
+        "next": {
+          "task": "explore",
+          "mode": "explore",
+          "target": [
+            10.0,
+            10.0
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "seed": 19001001,
+    "variant": "release_terminal",
+    "burned_cells": 737,
+    "exploration_pct": 45.73945,
+    "coverage_pct": 92.98333333333333,
+    "fusion_pct": 69.36139166666666,
+    "matching_physical_steps": 30,
+    "person_step_states": {
+      "active": 328,
+      "auto": 5662,
+      "completed": 10
+    },
+    "charge_aborted_without_replenishment": [
+      {
+        "t": 120,
+        "uav": 0,
+        "pos": [
+          24.0,
+          47.0
+        ],
+        "energy": 385.0,
+        "next": {
+          "task": "relay",
+          "rescuer_id": 5
+        }
+      },
+      {
+        "t": 160,
+        "uav": 0,
+        "pos": [
+          24.0,
+          47.0
+        ],
+        "energy": 285.0,
+        "next": {
+          "task": "relay",
+          "rescuer_id": 5
+        }
+      }
+    ]
+  },
+  {
+    "seed": 19001002,
+    "variant": "original",
+    "burned_cells": 558,
+    "exploration_pct": 58.28873333333333,
+    "coverage_pct": 75.14999999999999,
+    "fusion_pct": 66.71936666666667,
+    "matching_physical_steps": 600,
+    "person_step_states": {
+      "auto": 5149,
+      "active": 647,
+      "completed": 204
+    },
+    "charge_aborted_without_replenishment": []
+  },
+  {
+    "seed": 19001002,
+    "variant": "refresh_explore",
+    "burned_cells": 554,
+    "exploration_pct": 61.52786666666666,
+    "coverage_pct": 84.55,
+    "fusion_pct": 73.03893333333333,
+    "matching_physical_steps": 0,
+    "person_step_states": {
+      "auto": 5574,
+      "active": 418,
+      "completed": 8
+    },
+    "charge_aborted_without_replenishment": []
+  },
+  {
+    "seed": 19001002,
+    "variant": "release_terminal",
+    "burned_cells": 536,
+    "exploration_pct": 58.393649999999994,
+    "coverage_pct": 74.1,
+    "fusion_pct": 66.246825,
+    "matching_physical_steps": 104,
+    "person_step_states": {
+      "auto": 5180,
+      "active": 817,
+      "completed": 3
+    },
+    "charge_aborted_without_replenishment": []
+  }
+]

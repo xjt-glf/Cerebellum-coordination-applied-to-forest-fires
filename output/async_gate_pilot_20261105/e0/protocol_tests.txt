@@ -1,0 +1,12 @@
+test_actual_cycles_frozen_observation_and_legality_fallback (experiments.async_gate.test_protocol.ProtocolTests.test_actual_cycles_frozen_observation_and_legality_fallback) ... ok
+test_complete_snapshot_restores_and_replays_each_step (experiments.async_gate.test_protocol.ProtocolTests.test_complete_snapshot_restores_and_replays_each_step) ... ok
+test_depleted_aircraft_cannot_sense_or_exchange_maps_or_cover (experiments.async_gate.test_protocol.ProtocolTests.test_depleted_aircraft_cannot_sense_or_exchange_maps_or_cover) ... ok
+test_fixed_comparators_and_unconstrained_gate (experiments.async_gate.test_protocol.ProtocolTests.test_fixed_comparators_and_unconstrained_gate) ... ok
+test_hidden_changes_do_not_change_highlevel_inputs (experiments.async_gate.test_protocol.ProtocolTests.test_hidden_changes_do_not_change_highlevel_inputs) ... ok
+test_old_plan_continuation_does_not_reissue_people (experiments.async_gate.test_protocol.ProtocolTests.test_old_plan_continuation_does_not_reissue_people) ... ok
+test_timing_timeout_rejection_and_truncation (experiments.async_gate.test_protocol.ProtocolTests.test_timing_timeout_rejection_and_truncation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.787s
+
+OK

@@ -1,0 +1,1 @@
+{"plan": {"uavs": [{"task": "explore", "target": [30, 10]}, {"task": "explore", "target": [90, 30]}, {"task": "relay", "rescuer_id": 1}, {"task": "explore", "target": [50, 50]}], "people": [], "review": "No public fire yet; preserve the relay and spread scouts across unobserved lower-west, east and central corridors."}}

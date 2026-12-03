@@ -1,0 +1,61 @@
+大小脑协同论文框架图 / 2026-11-05
+
+交付内容
+1. brain_cerebellum_framework_cn / en.pdf：中文 / 英文矢量论文图，字体嵌入。
+2. 同名 .png：6000 × 3840 像素，300 dpi。
+3. 同名 .svg：文字与矢量模块可编辑；中文使用 STHeiti，英文使用 Arial。
+4. 同名 _outlined.svg：文字转曲版本，便于跨机器保持字形和排版。
+5. figure_caption_cn.txt：中文图注；figure_latex_en.tex：英文通栏图插入代码与图注。
+6. build_figure.py：完整可修改生成源代码；依赖 Python 与 Matplotlib。
+
+设计范围
+本图依据当前工程与 2026-11-04 异步协同研究方案重绘。完整统一连接属于设计结构，并非声称所有模块已完成联调。现有模块用实线框，拟议门控与异步管理器用橙色虚线框；不加入未落实的 RAG、GNN、Transformer、学习型反馈归因器或门控精确网络层数。
+
+已依据代码确认的结构
+- 决策小脑 obs_v3：队友 24→64、人员 16→64、探索区域 12→64，分别做 masked mean/max pooling，并带数量和空集标志；加入自身 24 维和团队上下文 22 维得到 436 维，MLP 436→256→128→3，输出 explore / relay / charge。图中为概括表示，pooling 内未逐项画出数量与空集标志。
+- 任务分配初始协议为每 20 个物理步；冻结运动 Actor 每物理步输出 9 个动作（八方向与悬停）。
+- 低层的任务条件输入、目标管理与充电保护独立于高层任务分配。RL 标签需规则解析目标，LLM 显式目标经过校验后保留。
+- 当前 Codex 联合闭环已支持 UAV 任务/目标与人员命令；API LLM 分支不能默认等同于自动联合人员规划。图中的 LLM 联合规划指已验证接口和研究闭环，不声称所有 API 后端均具备相同能力。
+- 地面指令经通信交付与人员控制器执行，不经过 UAV Actor。
+
+拟议设计的边界
+- 门控输出 LOCAL / REQUEST_LLM，决策是否发起新请求。LOCAL 不是立即切换至 RL，也不覆盖有效的 LLM 计划。
+- 五类输入均来自请求时刻可获得的高层公共观测、策略/计划反馈及请求资源状态；图中未把未来标签、真实隐藏火图或事后指标作为在线输入。
+- 门控网络结构、训练方法及参数尚未冻结；“特征聚合→轻量触发策略→请求掩码”为概念接口。
+- 最多一个请求在途；PENDING 期间持续控制，快速 RL 仍保持每 20 步更新。等待策略可比较 RL / 旧计划 / H3；图中展示本地策略等待的目标设计。
+- 返回校验、接受/修复/拒绝、最短生效期是共享协议，不是已经训练的第二个门控模型。
+- 现有固定模拟延迟闭环不等于已实现实时异步 API。门控收益与真实异步收益均待验证。
+- 高层公共观测边界不意味着整个低层环境已消除所有历史真值派生输入。
+- 主门控实验固定人员自动策略；显式人员联合规划单列评估，避免混淆请求时机与动作空间差异。
+
+本地依据（路径相对于项目根目录 /Users/xiangjutao/Desktop/brain）
+- workspace_snapshot/experiments/local_allocator/model.py:11,20,68,85
+- workspace_snapshot/experiments/local_allocator/OBS_V3.md:1
+- workspace_snapshot/experiments/local_allocator/protocol.py:15
+- lowlevel/models.py:42
+- lowlevel/obs_builder.py:32
+- workspace_snapshot/experiments/complementarity/closed_loop.py:22,103,154,203
+- workspace_snapshot/docs/异步大小脑协同_自适应调用实验方案_20261104.md:25,35,98
+- output/closed_loop_v2_20261104/README.md:1,76
+
+参考图（已查看原图，仅参考构图语法，没有复制其图形或算法）
+1. Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models, Figure 2.
+   https://arxiv.org/html/2502.19417v1
+   原图 https://arxiv.org/html/2502.19417v1/block_diagram_v2.png
+   借鉴：高层低频规划、低层高频执行、显式中间接口与共享观测分支。
+2. RT-H: Action Hierarchies Using Language, Figure 2.
+   https://arxiv.org/abs/2403.01823
+   作者项目 https://rt-hierarchy.github.io/
+   借鉴：主架构与机制细节分区，训练与在线流程分离。
+3. Inner Monologue: Embodied Reasoning through Planning with Language Models, Figures 1–2.
+   https://proceedings.mlr.press/v205/huang23c/huang23c.pdf
+   借鉴：将场景、执行状态与成功/失败反馈作为明确通道回流。
+4. Do As I Can, Not As I Say: Grounding Language in Robotic Affordances (SayCan), project Approach figure.
+   https://say-can.github.io/
+   借鉴：选择机制的证据输入、决策与执行分开表达；不借用概率乘积作为本项目公式。
+
+排版与检查
+- 白底、深灰文字、蓝/青两类现有模块、橙色拟议模块；三子图说明在线主流程、门控内部接口和异步时间轴。
+- 按论文双栏通栏宽度插图；复杂图不建议压缩到单栏。
+- PDF 为单页全矢量文件，SVG 提供可编辑文字版与转曲版；PNG 用于快速预览或 Word 插入。
+- 已进行代码边界核验、独立架构审阅、PNG 与 PDF 渲染检查。

@@ -1,0 +1,1 @@
+{"gate": "L", "reason": "Only ten steps remain, so a new ten-step-delayed plan cannot execute before the horizon; use the local policy."}

@@ -1,0 +1,981 @@
+[
+  {
+    "seed": 19001000,
+    "arm": "RL",
+    "physical_task_counts": {
+      "comm_relay": 520,
+      "fire_sensing": 1800,
+      "recharge": 80
+    },
+    "sensing_orders": 90,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 0,
+    "unique_targets": 22,
+    "top_targets": [
+      [
+        [
+          90.0,
+          90.0
+        ],
+        16
+      ],
+      [
+        [
+          10.0,
+          90.0
+        ],
+        15
+      ],
+      [
+        [
+          10.0,
+          10.0
+        ],
+        13
+      ],
+      [
+        [
+          90.0,
+          10.0
+        ],
+        10
+      ]
+    ],
+    "person_states_at_requests": {},
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 3519,
+        "coverage": 1.0
+      },
+      {
+        "start": 100,
+        "new_cells": 2759,
+        "coverage": 0.8
+      },
+      {
+        "start": 200,
+        "new_cells": 1051,
+        "coverage": 0.945
+      },
+      {
+        "start": 300,
+        "new_cells": 783,
+        "coverage": 0.545
+      },
+      {
+        "start": 400,
+        "new_cells": 387,
+        "coverage": 0.29
+      },
+      {
+        "start": 500,
+        "new_cells": 205,
+        "coverage": 0.16
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001000,
+    "arm": "H3",
+    "physical_task_counts": {
+      "comm_relay": 600,
+      "fire_sensing": 1680,
+      "recharge": 120
+    },
+    "sensing_orders": 84,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 0,
+    "unique_targets": 22,
+    "top_targets": [
+      [
+        [
+          10.0,
+          10.0
+        ],
+        15
+      ],
+      [
+        [
+          90.0,
+          10.0
+        ],
+        13
+      ],
+      [
+        [
+          90.0,
+          90.0
+        ],
+        13
+      ],
+      [
+        [
+          10.0,
+          90.0
+        ],
+        12
+      ]
+    ],
+    "person_states_at_requests": {},
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 3519,
+        "coverage": 1.0
+      },
+      {
+        "start": 100,
+        "new_cells": 3054,
+        "coverage": 0.8140000000000001
+      },
+      {
+        "start": 200,
+        "new_cells": 944,
+        "coverage": 1.0
+      },
+      {
+        "start": 300,
+        "new_cells": 285,
+        "coverage": 1.0
+      },
+      {
+        "start": 400,
+        "new_cells": 723,
+        "coverage": 0.975
+      },
+      {
+        "start": 500,
+        "new_cells": 215,
+        "coverage": 0.86
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001000,
+    "arm": "Codex0",
+    "physical_task_counts": {
+      "comm_relay": 940,
+      "fire_sensing": 1180,
+      "recharge": 280
+    },
+    "sensing_orders": 59,
+    "zero_unknown_target": 2,
+    "very_low_unknown_target": 8,
+    "unique_targets": 17,
+    "top_targets": [
+      [
+        [
+          70,
+          30
+        ],
+        6
+      ],
+      [
+        [
+          90,
+          90
+        ],
+        6
+      ],
+      [
+        [
+          10,
+          70
+        ],
+        6
+      ],
+      [
+        [
+          30,
+          70
+        ],
+        6
+      ]
+    ],
+    "person_states_at_requests": {
+      "auto": 252,
+      "active": 30,
+      "blocked": 3,
+      "expired": 15
+    },
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 4160,
+        "coverage": 0.977
+      },
+      {
+        "start": 100,
+        "new_cells": 1093,
+        "coverage": 0.9620000000000001
+      },
+      {
+        "start": 200,
+        "new_cells": 1335,
+        "coverage": 0.637
+      },
+      {
+        "start": 300,
+        "new_cells": 848,
+        "coverage": 0.577
+      },
+      {
+        "start": 400,
+        "new_cells": 307,
+        "coverage": 0.68
+      },
+      {
+        "start": 500,
+        "new_cells": 108,
+        "coverage": 0.7859999999999999
+      }
+    ],
+    "zero_unknown_examples": [
+      [
+        420,
+        1,
+        [
+          30,
+          70
+        ],
+        280
+      ],
+      [
+        520,
+        1,
+        [
+          30,
+          70
+        ],
+        280
+      ]
+    ]
+  },
+  {
+    "seed": 19001000,
+    "arm": "Codex10",
+    "physical_task_counts": {
+      "fire_sensing": 1190,
+      "comm_relay": 890,
+      "recharge": 320
+    },
+    "sensing_orders": 39,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 3,
+    "unique_targets": 17,
+    "top_targets": [
+      [
+        [
+          70,
+          30
+        ],
+        5
+      ],
+      [
+        [
+          90,
+          90
+        ],
+        4
+      ],
+      [
+        [
+          10,
+          70
+        ],
+        3
+      ],
+      [
+        [
+          30,
+          70
+        ],
+        3
+      ]
+    ],
+    "person_states_at_requests": {
+      "auto": 155,
+      "active": 37,
+      "blocked": 5,
+      "expired": 3
+    },
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 3730,
+        "coverage": 0.993
+      },
+      {
+        "start": 100,
+        "new_cells": 1042,
+        "coverage": 0.863
+      },
+      {
+        "start": 200,
+        "new_cells": 1241,
+        "coverage": 0.925
+      },
+      {
+        "start": 300,
+        "new_cells": 786,
+        "coverage": 0.7559999999999999
+      },
+      {
+        "start": 400,
+        "new_cells": 170,
+        "coverage": 0.5880000000000001
+      },
+      {
+        "start": 500,
+        "new_cells": 367,
+        "coverage": 0.83
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001001,
+    "arm": "RL",
+    "physical_task_counts": {
+      "fire_sensing": 1600,
+      "comm_relay": 620,
+      "recharge": 180
+    },
+    "sensing_orders": 80,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 0,
+    "unique_targets": 22,
+    "top_targets": [
+      [
+        [
+          10.0,
+          10.0
+        ],
+        16
+      ],
+      [
+        [
+          90.0,
+          90.0
+        ],
+        15
+      ],
+      [
+        [
+          10.0,
+          90.0
+        ],
+        12
+      ],
+      [
+        [
+          90.0,
+          10.0
+        ],
+        8
+      ]
+    ],
+    "person_states_at_requests": {},
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 3752,
+        "coverage": 1.0
+      },
+      {
+        "start": 100,
+        "new_cells": 2624,
+        "coverage": 0.828
+      },
+      {
+        "start": 200,
+        "new_cells": 1438,
+        "coverage": 0.997
+      },
+      {
+        "start": 300,
+        "new_cells": 484,
+        "coverage": 0.997
+      },
+      {
+        "start": 400,
+        "new_cells": 126,
+        "coverage": 0.998
+      },
+      {
+        "start": 500,
+        "new_cells": 122,
+        "coverage": 1.0
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001001,
+    "arm": "H3",
+    "physical_task_counts": {
+      "comm_relay": 600,
+      "fire_sensing": 1640,
+      "recharge": 160
+    },
+    "sensing_orders": 82,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 0,
+    "unique_targets": 23,
+    "top_targets": [
+      [
+        [
+          10.0,
+          90.0
+        ],
+        19
+      ],
+      [
+        [
+          10.0,
+          10.0
+        ],
+        18
+      ],
+      [
+        [
+          90.0,
+          10.0
+        ],
+        8
+      ],
+      [
+        [
+          90.0,
+          90.0
+        ],
+        7
+      ]
+    ],
+    "person_states_at_requests": {},
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 3386,
+        "coverage": 1.0
+      },
+      {
+        "start": 100,
+        "new_cells": 3069,
+        "coverage": 0.8290000000000001
+      },
+      {
+        "start": 200,
+        "new_cells": 1356,
+        "coverage": 0.9540000000000001
+      },
+      {
+        "start": 300,
+        "new_cells": 471,
+        "coverage": 0.857
+      },
+      {
+        "start": 400,
+        "new_cells": 234,
+        "coverage": 0.235
+      },
+      {
+        "start": 500,
+        "new_cells": 51,
+        "coverage": 0.847
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001001,
+    "arm": "Codex0",
+    "physical_task_counts": {
+      "comm_relay": 860,
+      "fire_sensing": 1200,
+      "recharge": 340
+    },
+    "sensing_orders": 60,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 10,
+    "unique_targets": 17,
+    "top_targets": [
+      [
+        [
+          90,
+          50
+        ],
+        13
+      ],
+      [
+        [
+          70,
+          70
+        ],
+        10
+      ],
+      [
+        [
+          30,
+          70
+        ],
+        7
+      ],
+      [
+        [
+          10,
+          70
+        ],
+        7
+      ]
+    ],
+    "person_states_at_requests": {
+      "auto": 275,
+      "active": 15,
+      "completed": 10
+    },
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 4012,
+        "coverage": 1.0
+      },
+      {
+        "start": 100,
+        "new_cells": 812,
+        "coverage": 0.536
+      },
+      {
+        "start": 200,
+        "new_cells": 436,
+        "coverage": 1.0
+      },
+      {
+        "start": 300,
+        "new_cells": 0,
+        "coverage": 1.0
+      },
+      {
+        "start": 400,
+        "new_cells": 1,
+        "coverage": 1.0
+      },
+      {
+        "start": 500,
+        "new_cells": 0,
+        "coverage": 1.0
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001001,
+    "arm": "Codex10",
+    "physical_task_counts": {
+      "fire_sensing": 1250,
+      "comm_relay": 790,
+      "recharge": 360
+    },
+    "sensing_orders": 41,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 1,
+    "unique_targets": 17,
+    "top_targets": [
+      [
+        [
+          90,
+          50
+        ],
+        8
+      ],
+      [
+        [
+          30,
+          70
+        ],
+        5
+      ],
+      [
+        [
+          70,
+          70
+        ],
+        5
+      ],
+      [
+        [
+          10,
+          70
+        ],
+        4
+      ]
+    ],
+    "person_states_at_requests": {
+      "auto": 175,
+      "active": 10,
+      "completed": 15
+    },
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 3414,
+        "coverage": 1.0
+      },
+      {
+        "start": 100,
+        "new_cells": 1859,
+        "coverage": 0.6459999999999999
+      },
+      {
+        "start": 200,
+        "new_cells": 467,
+        "coverage": 0.6629999999999999
+      },
+      {
+        "start": 300,
+        "new_cells": 76,
+        "coverage": 0.8
+      },
+      {
+        "start": 400,
+        "new_cells": 133,
+        "coverage": 0.858
+      },
+      {
+        "start": 500,
+        "new_cells": 25,
+        "coverage": 0.858
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001002,
+    "arm": "RL",
+    "physical_task_counts": {
+      "fire_sensing": 1360,
+      "comm_relay": 860,
+      "recharge": 180
+    },
+    "sensing_orders": 68,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 0,
+    "unique_targets": 19,
+    "top_targets": [
+      [
+        [
+          90.0,
+          90.0
+        ],
+        19
+      ],
+      [
+        [
+          10.0,
+          90.0
+        ],
+        13
+      ],
+      [
+        [
+          10.0,
+          10.0
+        ],
+        7
+      ],
+      [
+        [
+          70.0,
+          90.0
+        ],
+        4
+      ]
+    ],
+    "person_states_at_requests": {},
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 3678,
+        "coverage": 0.9670000000000001
+      },
+      {
+        "start": 100,
+        "new_cells": 1170,
+        "coverage": 0.8490000000000001
+      },
+      {
+        "start": 200,
+        "new_cells": 1884,
+        "coverage": 0.7639999999999999
+      },
+      {
+        "start": 300,
+        "new_cells": 409,
+        "coverage": 0.718
+      },
+      {
+        "start": 400,
+        "new_cells": 167,
+        "coverage": 0.8689999999999999
+      },
+      {
+        "start": 500,
+        "new_cells": 387,
+        "coverage": 0.755
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001002,
+    "arm": "H3",
+    "physical_task_counts": {
+      "fire_sensing": 1680,
+      "comm_relay": 600,
+      "recharge": 120
+    },
+    "sensing_orders": 84,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 0,
+    "unique_targets": 19,
+    "top_targets": [
+      [
+        [
+          90.0,
+          10.0
+        ],
+        15
+      ],
+      [
+        [
+          90.0,
+          90.0
+        ],
+        14
+      ],
+      [
+        [
+          10.0,
+          90.0
+        ],
+        13
+      ],
+      [
+        [
+          10.0,
+          10.0
+        ],
+        6
+      ]
+    ],
+    "person_states_at_requests": {},
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 4015,
+        "coverage": 0.9990000000000001
+      },
+      {
+        "start": 100,
+        "new_cells": 2197,
+        "coverage": 0.961
+      },
+      {
+        "start": 200,
+        "new_cells": 1186,
+        "coverage": 0.97
+      },
+      {
+        "start": 300,
+        "new_cells": 633,
+        "coverage": 0.833
+      },
+      {
+        "start": 400,
+        "new_cells": 435,
+        "coverage": 0.875
+      },
+      {
+        "start": 500,
+        "new_cells": 173,
+        "coverage": 0.91
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001002,
+    "arm": "Codex0",
+    "physical_task_counts": {
+      "fire_sensing": 1500,
+      "comm_relay": 500,
+      "recharge": 400
+    },
+    "sensing_orders": 75,
+    "zero_unknown_target": 0,
+    "very_low_unknown_target": 3,
+    "unique_targets": 22,
+    "top_targets": [
+      [
+        [
+          90,
+          70
+        ],
+        10
+      ],
+      [
+        [
+          70,
+          90
+        ],
+        9
+      ],
+      [
+        [
+          90,
+          10
+        ],
+        9
+      ],
+      [
+        [
+          90,
+          50
+        ],
+        9
+      ]
+    ],
+    "person_states_at_requests": {
+      "auto": 260,
+      "active": 27,
+      "completed": 13
+    },
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 4280,
+        "coverage": 1.0
+      },
+      {
+        "start": 100,
+        "new_cells": 1253,
+        "coverage": 0.965
+      },
+      {
+        "start": 200,
+        "new_cells": 1184,
+        "coverage": 0.552
+      },
+      {
+        "start": 300,
+        "new_cells": 406,
+        "coverage": 0.68
+      },
+      {
+        "start": 400,
+        "new_cells": 16,
+        "coverage": 0.711
+      },
+      {
+        "start": 500,
+        "new_cells": 43,
+        "coverage": 0.601
+      }
+    ],
+    "zero_unknown_examples": []
+  },
+  {
+    "seed": 19001002,
+    "arm": "Codex10",
+    "physical_task_counts": {
+      "fire_sensing": 1510,
+      "comm_relay": 530,
+      "recharge": 360
+    },
+    "sensing_orders": 50,
+    "zero_unknown_target": 1,
+    "very_low_unknown_target": 5,
+    "unique_targets": 22,
+    "top_targets": [
+      [
+        [
+          90,
+          70
+        ],
+        6
+      ],
+      [
+        [
+          90,
+          10
+        ],
+        6
+      ],
+      [
+        [
+          70,
+          90
+        ],
+        5
+      ],
+      [
+        [
+          90,
+          50
+        ],
+        4
+      ]
+    ],
+    "person_states_at_requests": {
+      "auto": 175,
+      "active": 15,
+      "completed": 10
+    },
+    "chunks": [
+      {
+        "start": 0,
+        "new_cells": 3849,
+        "coverage": 1.0
+      },
+      {
+        "start": 100,
+        "new_cells": 1986,
+        "coverage": 0.899
+      },
+      {
+        "start": 200,
+        "new_cells": 628,
+        "coverage": 0.675
+      },
+      {
+        "start": 300,
+        "new_cells": 576,
+        "coverage": 0.49700000000000005
+      },
+      {
+        "start": 400,
+        "new_cells": 324,
+        "coverage": 0.5760000000000001
+      },
+      {
+        "start": 500,
+        "new_cells": 214,
+        "coverage": 0.8690000000000001
+      }
+    ],
+    "zero_unknown_examples": [
+      [
+        580,
+        1,
+        [
+          30,
+          70
+        ],
+        229
+      ]
+    ]
+  }
+]

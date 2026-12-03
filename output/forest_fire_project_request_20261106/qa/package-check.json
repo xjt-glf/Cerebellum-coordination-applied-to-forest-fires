@@ -1,0 +1,17 @@
+{
+  "changed_parts": [
+    "word/document.xml"
+  ],
+  "reference_sha256": "8c4f551e338c4efe1ff6c37be1b093106df099b0bcb61ea48f60341c91eab7e6",
+  "output_sha256": "d623524e99a26bfdef61ccde4fb107b9dfdd8671cdfc40887142590a48a850c5",
+  "characters_by_cell": [
+    19,
+    10,
+    8,
+    374,
+    374,
+    164,
+    190,
+    353
+  ]
+}

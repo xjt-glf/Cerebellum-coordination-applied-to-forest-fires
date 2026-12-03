@@ -1,0 +1,22 @@
+% Requires \usepackage{graphicx}. Copy the companion PDF beside this file,
+% or adjust its relative path. Use figure* for a two-column manuscript.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{brain_cerebellum_framework_en.pdf}
+  \caption{Gated brain--cerebellum collaboration for aerial--ground wildfire response.
+  (a) Public observations and execution feedback connect a fast MAPPO task allocator,
+  an LLM joint planner, and a shared execution pipeline. The fast policy assigns
+  exploration, relay, or recharge tasks every 20 physical steps, while a frozen
+  task-conditioned actor executes UAV actions at each step. Ground personnel use
+  a separate communication, path-planning, and suppression pipeline.
+  (b) The proposed gate combines situation, progress, policy, plan, request, and
+  budget information to decide whether to submit an LLM request. LOCAL means no
+  new request and does not override a still-valid plan.
+  (c) The proposed asynchronous manager maintains continuous control while awaiting
+  a response, validates the returned plan, and enforces its minimum execution period.
+  Solid boxes denote existing modules; orange dashed boxes denote proposed modules.
+  Connections describe the overall design. Joint ground commands are optional:
+  primary gate comparisons fix the automatic ground policy, with joint personnel
+  planning evaluated separately.}
+  \label{fig:gated-brain-cerebellum}
+\end{figure*}

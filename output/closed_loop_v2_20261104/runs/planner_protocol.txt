@@ -1,0 +1,51 @@
+CLOSED_LOOP_CODEX_V2
+You plan from the supplied public observation only. No true fire grid, future
+trajectory or evaluation result is available in this interface. Every call must
+jointly reconsider exploration, communication, energy and personnel deployment.
+Output explicit UAV labels/targets, personnel commands and a short review of
+observed progress and the intent of the next plan. Candidate points are optional
+information, not a rule selecting the plan. You may choose any valid coordinate.
+
+Cadence: delay=0 applies now for 20 steps. delay=10 applies this frozen observation's
+decision 10 steps later, then executes 20 steps. No refreshing before application.
+Anticipate energy and personnel movement during that delay. During waiting the
+previous plan continues. An uncovered person's command is released to local auto.
+
+Execution contract: UAV speed <=1 cell/axis/step; sensing is a square radius 4;
+person speed .5; UAV-person communication is Euclidean radius 12; base radius 15.
+UAV maps are shared globally, person maps only through covered UAV links or
+person-person distance <10. No unknown fire => automatic people remain still.
+LLM move/contain orders may deploy people proactively, but require delivery.
+Personnel completed/expired orders HOLD until auto/replacement/coverage loss.
+Inspect these every call and explicitly release or retask. contain chooses a
+remembered local fire near its anchor (20-cell tolerance), then a safe approach.
+Sector west/east means -x/+x, south/north means -y/+y. Auto is valid when adequate;
+do not issue unnecessary commands that reset useful progress or gather everyone
+onto the same already-contained fire. Inspect ALL people and ALL known fires.
+
+Maintain useful targets until reached, depleted of information, blocked, or
+superseded by a justified urgency. Do not shuttle between saturated tile centers.
+Use region unknown counts AND candidate gain AND target gain to monitor value.
+Preserve charging until replenished; provide relay relief before departure where
+feasible. Coverage and exploration both matter; coverage alone is not success.
+Consider travel time, energy, known fire distribution and personnel ETA jointly.
+
+Frame schema (all rows retained in the exact saved prompt):
+id = scene seed suffix/delay; t = snapshot time; D = simulated delay.
+progress = [explored fraction, newly known cells since last request, mean coverage
+since last request, current coverage]. wind = [cos,sin].
+U rows = [id,x,y,energy,order,target_distance,return_margin,at_pad,
+energy_gained_since_request,current_target_unknown_9x9,covered_person_ids].
+order = [task 0/1/2, explicit_target_or_null, rescuer_id_or_null].
+P rows = [id,x,y,covered,task,state,resolved_target,remaining_TTL,pending].
+Telemetry uses the same globally available personnel positions/status convention
+as the prior experiment; disconnected private fire maps are never exposed.
+F rows = [cx,cy,known_active_cells,known_approach_W,E,S,N]; all uncontained clusters.
+R rows = [tile_id,unknown_cells,candidate_x,candidate_y,unknown_in_candidate_9x9].
+All 25 tiles are supplied; id=5*x_bin+y_bin; tile width=20. Candidate maximizes
+unknown footprint in that tile, breaks ties toward center; it is not an assignment.
+Stations are supplied initially. Return margin subtracts current nearest-pad cost.
+Decision JSON list follows frame order; item = {uavs:[4 explicit orders],people:[],
+review:"brief progress assessment and intent"}. Valid task aliases: explore,
+patrol,relay,charge; personnel: move,contain,hold,retreat,auto. Every frame needs
+a fresh reviewed response. Do not use a scripted policy in place of Codex.

@@ -1,0 +1,29 @@
+--- /Users/xiangjutao/.codex/visualizations/2026/11/04/01a1a53c-ddbe-7f23-8087-36f0fb0f1b84/fork_experiment/project/experiments/local_allocator/environment.py	2026-11-04 21:05:31
++++ /Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/project/experiments/local_allocator/environment.py	2026-11-05 12:37:32
+@@ -109,7 +109,7 @@
+                         id=int(r.rescuer_id), pos=[float(r.x), float(r.y)],
+                         covered=bool(r.is_covered), aoi=float(r.AoI),
+                         coverage_uavs=[i for i,u in enumerate(e.uavs)
+-                                       if max(abs(float(r.x)-float(u.x)),
++                                       if u.e > 0 and max(abs(float(r.x)-float(u.x)),
+                                               abs(float(r.y)-float(u.y))) <= radius],
+                         sync_age=int(w.t-self.last_sync[j]),
+                     ) for j,r in enumerate(e.rescuers)],
+@@ -121,7 +121,7 @@
+         vectors = []
+         radius = float(getattr(e, "communication_radius", 10))
+         person_links = np.asarray([
+-            [max(abs(float(r.x)-float(u.x)), abs(float(r.y)-float(u.y))) <= radius
++            [u.e > 0 and max(abs(float(r.x)-float(u.x)), abs(float(r.y)-float(u.y))) <= radius
+              for u in e.uavs] for r in e.rescuers
+         ], dtype=bool).reshape(len(e.rescuers), self.n)
+         for i, (u, o) in enumerate(zip(e.uavs, w.orders)):
+@@ -355,7 +355,7 @@
+             C = avg([r.is_covered for r in e.rescuers])
+             uav_covered = 0
+             for j, links in enumerate([
+-                    [max(abs(float(r.x)-float(u.x)),abs(float(r.y)-float(u.y))) <=
++                    [u.e > 0 and max(abs(float(r.x)-float(u.x)),abs(float(r.y)-float(u.y))) <=
+                      float(getattr(e,"communication_radius",10)) for u in e.uavs]
+                     for r in e.rescuers]):
+                 if any(links):

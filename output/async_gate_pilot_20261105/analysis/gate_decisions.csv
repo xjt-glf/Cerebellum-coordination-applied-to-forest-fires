@@ -1,0 +1,69 @@
+seed,t,choice,reason
+19001000,0,L,The initial map contains no actionable fire. RL has a sensible relay plus three scouts and no personnel coordination is yet justified. Immediate local sensing has greater immediate information value than a request based on an empty map.
+19001000,20,QR,A newly observed fire creates a personnel-allocation decision that label-only RL cannot express. Use the request to assign a limited suppression crew and retain a covered reserve while continuing broad sensing; the local relay can bridge the waiting interval.
+19001000,50,L,No new fire and full coverage; RL preserves the three informative unfinished UAV goals and existing escort. Accept local personnel autonomy for this interval instead of paying another delay to retain a reserve.
+19001000,70,L,Coverage remains complete and personnel are progressing toward the only observed fire. RL retains the escort and replaces completed sensing targets with fresh regions; no joint intervention is currently needed.
+19001000,90,QR,A new northern fire is visible while all people still converge south. Request a second escorted deployment; the RL candidate only changes sensing routes and cannot assign the rear personnel north.
+19001000,120,QR,New eastern fire and a much larger observed northern front require preserving the two team assignments. The southern relay is nearing recharge while the northern UAV is still far ahead of its crew; coordinate the relay swap and use shorter useful scouting legs.
+19001000,150,QR,Half the personnel are disconnected and their last reports show blocked orders. RL would send the newly charged UAV away without covering the northbound team; request two explicit coverage roles and a repaired southern approach.
+19001000,180,QR,"Three southern workers remain blocked, and the northern team still needs its distinct deployment. Request a healthy opening on the smaller adjacent cluster; local release would abandon that separation without repairing a chosen approach."
+19001000,210,QR,All southern workers remain blocked and their remaining cluster has no observed healthy approach. Request redeployment to the eastern fire and a relay handover while preserving the northern crew; repeated local execution cannot express that reassignment.
+19001000,240,QR,Two eastern-bound workers are disconnected and their only escort is about to charge. RL would send the newly charged UAV scouting instead of relieving it; request the handover while retaining the northern deployment.
+19001000,270,QR,"The eastbound team has split into two disconnected subgroups with different autonomous destinations. Request three coverage roles: keep the northern crew, reconnect the west-side workers, and intercept the two continuing east."
+19001000,300,QR,The fixed eastern coverage point would be replaced by a scouting task even though two workers still depend on it. Request a persistent person-indexed eastern relay and charge the northern escort at the adjacent pad while preserving the third subgroup link.
+19001000,330,QR,Coverage fell to one half and the RL proposal abandons the eastern team; restore the disconnected northern team.
+19001000,360,QR,Eight personnel have blocked southern approaches; change to the observed eastern approach while keeping all three groups connected.
+19001000,390,QR,All three subteams report blocked containment; the two fronts now require different approach sectors.
+19001000,420,QR,RL would remove eastern coverage and charge the central escort; retain the eastern team and consolidate northern crews before that recharge.
+19001000,450,QR,Two aircraft need recharge and the eastern pair is blocked; use the charged northern scout for handover and refresh eastern access.
+19001000,480,QR,The eastern pair has reached another blocked approach; retain its relay and route around the eastern edge to the healthy south.
+19001000,510,QR,"The eastern pair has nearly reached the only healthy approach, but RL would remove its escort; preserve it and direct containment."
+19001000,540,QR,The eastern team completed its target but a nearby small front remains; redirect it and preserve the northern interior approach.
+19001000,570,QR,Keep the established northern interior approach and the idle eastern pair connected; RL would unnecessarily remove the eastern link.
+19001001,0,L,"No observed fire, no mission progress failure, full energy and personnel at mission-known spawn. The local candidate already supplies a relay and distributed sensing; collect fresh information before paying the request delay."
+19001001,20,L,"Coverage is complete, sensing has added547 cells, there is no observed fire, and RL has replaced reached targets with three informative new ones. Routine local exploration is progressing; no coordinated intervention justifies a delayed request."
+19001001,40,L,RL proposes fresh western and southeastern sweeps while retaining the relay; no observed fire or personnel coordination issue requires a request.
+19001001,60,QR,The first observed fire has all ten people converging on one target. Request explicit five-person suppression and a reserve while keeping the relay and separating scouts.
+19001001,90,QR,"A second fire is now observed far east, while the reserve is still at base. RL cannot explicitly send a separate personnel team there or assign its escort; request coordinated deployment."
+19001001,120,QR,"RL would send the only southern escort to charge without relief, while two personnel teams need distinct assignments. Request a staged handover and restore the southern link after the fixed waiting interval."
+19001001,150,QR,A newly observed northern fire is substantially closer to the rear team than its eastern assignment. A request can redirect that team and finish the southern escort handover; RL cannot make the personnel reassignment.
+19001001,180,QR,"Four southern people report blocked orders and RL would repurpose the rear-team relay, leaving its northbound mission unsupported. Repair the approach and explicitly swap the southern relay with the charged UAV."
+19001001,210,QR,The RL proposal would retarget the northbound-team relay to the already covered southern crew. Request a stable person-indexed northern escort and preserve the two distinct missions.
+19001001,240,QR,All southern workers are blocked and that cluster now has no observed healthy opening. Request a new eastern mission and relieve the northern escort before charging; these changes need explicit personnel and handover control.
+19001001,270,QR,"The northern team has reverted to autonomy and is moving back toward the old inaccessible fire, so its mission is stagnating despite current coverage. Request an explicit staging move and forward coverage rather than repeat the same containment order."
+19001001,300,QR,Both RL relay proposals point to the southern team and would remove the only link supporting the northern staging move. Request person-indexed roles to retain separate coverage and continue the observed staging progress.
+19001001,330,QR,The low-energy southern relay needs a staged handover; cancelling the ongoing northward personnel move would return crews to an exhausted front.
+19001001,360,L,"No new fire, full coverage, and both RL relay assignments match the advancing teams; use the local policy for this interval."
+19001001,380,QR,The southern team reversed toward a front with no healthy approach during the local interval; redirect it to the active eastern fire.
+19001001,410,QR,A relay recharge would leave the northern team without coverage; the nearby scout can replace it.
+19001001,440,QR,The northern fire expanded and the southern team still needs the long-distance destination maintained; issue updated flank assignments.
+19001001,470,QR,Both team escorts require recharge and the northern team is blocked; use the two scouts for explicit coverage handovers.
+19001001,500,QR,Coverage dropped by half during recharge handovers; retain and complete both relay approaches instead of sending recovered aircraft away immediately.
+19001001,530,QR,The northern eastern approach is blocked; an explicit north-sector correction is needed while retaining the southern deployment.
+19001001,560,QR,The northern team is blocked again; use its remaining healthy western approach while preserving the southern deployment.
+19001001,590,L,"Only ten steps remain, so a new ten-step-delayed plan cannot execute before the horizon; use the local policy."
+19001002,0,L,"The whole map is unknown, all aircraft are replenished, and no fire or personnel coordination problem has been observed. The four local sensing proposals provide immediate information; defer a request until that information reveals a decision needing broader coordination."
+19001002,20,L,"No known fire, complete coverage, and all four RL proposals enter unexplored regions. No personnel coordination change warrants delayed advice."
+19001002,40,QR,"Two newly observed fires require choosing personnel priorities; RL proposes three redundant relays around the same still-colocated crew. A full plan can allocate six people to the near fire, preserve a reserve and use one escort plus three scouts."
+19001002,70,L,"The near-fire team is progressing with complete coverage, and RL keeps its escort and unfinished sensing routes. Local autonomy can continue attacking this nearby cluster; no blocked approach or urgent handover justifies another delayed plan yet."
+19001002,90,L,No new fire or coverage loss; the nearby crew is progressing and RL retains its relay while opening a western pad route and an eastern sweep. Continue local execution.
+19001002,110,L,The only active nearby engagement is progressing with full coverage and little new fire. RL keeps the escort and supplies fresh scouting targets; a personnel intervention has no clear immediate benefit.
+19001002,130,QR,Two additional eastern fronts are now observed while all people remain on the western fire. Request a separate four-person deployment and escort; also stagger charging of the lower-energy scout.
+19001002,160,QR,The western team reports its task completed. Request an explicit six-person southern assignment while keeping four people on the upper eastern front; RL labels cannot control that split.
+19001002,190,L,"Both crews are now spatially separated toward their nearby assigned fronts, coverage is complete, and RL retains both person-indexed escorts. Local autonomy can preserve those routes; another request offers little immediate value."
+19001002,210,QR,"The southern escort is approaching recharge and the upper escort will follow. RL retains both but sends the charged aircraft on long sensing routes, leaving no relief; request advance handovers before coverage breaks."
+19001002,240,QR,"The southern relay now needs to charge and the upper relief is close enough to take over. RL assigns that relief back to the southern team, so request explicit handover roles and separate pad returns."
+19001002,270,QR,Blocked southern approach requires a new sector; retain the two communication escorts while completing recharge.
+19001002,300,QR,Northern crews are blocked and the southern relay is due for replacement; update the sector and hand over before charging.
+19001002,330,L,Both current teams remain covered and RL preserves their escorts; autonomous local movement can release the blocked sector while scouts survey the west.
+19001002,350,QR,The northern relay must charge but RL allocates both remaining relays to the southern group; explicitly hand over northern coverage.
+19001002,380,L,There is only one observed front and RL preserves both team escorts with adequate energy; let local autonomy release the blocked eastern sector.
+19001002,400,QR,No observed active fire remains; consolidate the two idle teams into one relay footprint before the southern relay recharges.
+19001002,430,L,No new fire and most personnel have consolidated; the local relay proposal directly targets the missing report while two scouts continue their routes.
+19001002,450,L,"No observed fire, full coverage, and RL retains the single effective relay; continue locally while scouts finish their routes."
+19001002,470,QR,The only relay is about to recharge; the nearby charged aircraft must replace it to retain team coverage.
+19001002,500,L,"No observed fire, full coverage, and a charged relay retained by RL; use the local policy while three scouts survey."
+19001002,520,QR,Coverage fell to one half because following person 1 leaves the western subgroup outside the radio footprint; center the relay and bring both groups together.
+19001002,550,L,"The consolidation move completed, all ten personnel fit within one relay footprint, and no active fire is observed; RL can preserve coverage and continue surveys."
+19001002,570,L,"The consolidated team remains stationary and fully covered, no fire is observed, and RL keeps its escort; no coordinated change is needed."
+19001002,590,L,"Stable full coverage with no observed fire; a new delayed plan would arrive at the terminal horizon, so use RL for the remaining ten steps."
