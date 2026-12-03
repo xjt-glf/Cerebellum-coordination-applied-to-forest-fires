@@ -1,0 +1,43 @@
+{
+  "gate_validator": {
+    "requests": 55,
+    "delay_mean": 12.290909090909091,
+    "delay_p50": 10.0,
+    "delay_p90": 22.0,
+    "delay_range": [
+      6,
+      34
+    ],
+    "wait_total": 676,
+    "status": {
+      "success": 53,
+      "failure": 2
+    },
+    "delay_le_15": 45,
+    "delay_ge_20": 9,
+    "network_mean": 3.72727843280312,
+    "compute_mean": 8.04347811094166,
+    "gateway_distance_mean": 40.622140316209254
+  },
+  "llm_old": {
+    "requests": 188,
+    "delay_mean": 12.686170212765957,
+    "delay_p50": 10.0,
+    "delay_p90": 22.0,
+    "delay_range": [
+      7,
+      33
+    ],
+    "wait_total": 2345,
+    "status": {
+      "success": 182,
+      "failure": 4,
+      "terminal": 2
+    },
+    "delay_le_15": 143,
+    "delay_ge_20": 40,
+    "network_mean": 5.012109182614098,
+    "compute_mean": 7.153326224007006,
+    "gateway_distance_mean": 41.174075696434784
+  }
+}

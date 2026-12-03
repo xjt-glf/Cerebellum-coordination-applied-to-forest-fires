@@ -1,0 +1,18 @@
+{
+  "name": "ranked2",
+  "sha256": "89073bbec2766052e64e643c9e47e0b229088c5ca6a1d1fc918f78cfcc3fd426",
+  "seeds": [
+    19241201,
+    19241202,
+    19241203,
+    19241204,
+    19241205,
+    19241206,
+    19241207,
+    19241208
+  ],
+  "strict_primary_wins_for_advance": 7,
+  "mean_gain_required": true,
+  "selection": "Both frozen PPO candidates won 8/8 on the first development panel. Ranked2 had a smaller mean coverage loss. Registered a fresh scene panel prior to baseline or candidate simulation. Prior ranked1 confirmation is separate.",
+  "formal_seeds_unopened": true
+}

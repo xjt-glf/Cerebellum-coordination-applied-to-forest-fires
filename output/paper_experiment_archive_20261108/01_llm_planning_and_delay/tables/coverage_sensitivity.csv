@@ -1,0 +1,5 @@
+seed,policy,raw_coverage_pct,audited_coverage_pct,raw_fusion_pct,audited_fusion_pct,extra_person_steps,scope
+19001001,instant,96.68333333333334,96.68333333333334,79.802975,79.802975,0,same-trajectory statistic only; not a corrected-environment run
+19001001,delay10,94.21666666666665,94.21666666666665,74.31374166666666,74.31374166666667,0,same-trajectory statistic only; not a corrected-environment run
+19001002,instant,98.68333333333334,96.26666666666667,81.78424166666667,80.57590833333333,145,same-trajectory statistic only; not a corrected-environment run
+19001002,delay10,93.8,93.80000000000001,76.0601,76.0601,0,same-trajectory statistic only; not a corrected-environment run

@@ -1,0 +1,16 @@
+{
+  "README.md": "09a55eacb9962eec5f25cac5cb0ab269ecb97a44bbf3a0417e9af2d2e183efb1",
+  "preregistered_config.json": "1c90a12130915584d41967dc19eff6055a037ba29be0cd0c02cbd00016085453",
+  "replay/audit.json": "8eb736aefbecb4c01f257ce1df34090ee50823dad5f2c3813691bd4b970d83e4",
+  "analysis/audit.json": "5d379c804fe36501ba6273cb83240e2175d759c8a026a46aef69c58452630eab",
+  "analysis/execution_diagnostics.json": "72e839bf23df83311bc62884ac7791a5ac9272659cf64bf04141f162b36feff6",
+  "analysis/fusion_and_requests.pdf": "5849dc9d2633850e8e976d8fe51f43536cf306bfe57afe82ac11b3ce05c8c807",
+  "analysis/fusion_and_requests.png": "2698c82c86fb752acbb77e40c45f84ce63b38b1a8f64242a8798de0b05040513",
+  "analysis/gate_decisions.csv": "340d8dd20cd0d1c71fa2ff76214f5e13b67870f06d5f4e54774fdca51b702721",
+  "analysis/means.csv": "df0832222b2e0f9b8d1ab09cbbd7e101e1bf11e8626e77337bdf1830e552d409",
+  "analysis/metrics.csv": "15cb511b7ef32e26fedf46d9edba702df929a94f2612516446f08f6b3ace6c5e",
+  "analysis/paired_comparisons.csv": "fc1fac1cb628ba4ac2f3dac19354c161a00c54fd7bb370808696d9e1957e6e9f",
+  "analysis/process_metrics.csv": "0e0573610aaa888702b963a789d5be2aad54acf0dd75ac91e8bfb94dbb2c271f",
+  "analysis/seven_arm_3x3.pdf": "b5c8cb77bc1c1cc8617ff31d6a62a50eb065b06ffc6cc25345ee4c9a99d7d95a",
+  "analysis/seven_arm_3x3.png": "30382bb7adb970c8b8aa7f1dbb6bbd9f99a64d703039ab7cab7d01fea7efef6d"
+}

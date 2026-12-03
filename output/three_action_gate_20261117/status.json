@@ -1,0 +1,1 @@
+{"phase":"complete","ppo_updates":4,"optimizer_steps":38,"completed_policy_training":8,"completed_reference_training":8,"completed_evaluation":6,"completed_steps":13200,"pending":0,"new_training":true}

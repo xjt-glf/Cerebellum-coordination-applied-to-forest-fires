@@ -1,0 +1,169 @@
+{
+  "features": 77,
+  "policy": {
+    "margin": 0.25,
+    "uncertainty": 0.5
+  },
+  "validation": {
+    "mean_return_gain": 1.6851489120370369,
+    "mean_fire_gain": 1.7555555555555555,
+    "rejects": 22,
+    "worst_seed_fire_gain": 0.0,
+    "scenes": [
+      {
+        "seed": 19020012,
+        "gain": 0.0,
+        "fire_gain": 0.0,
+        "rejected": 0
+      },
+      {
+        "seed": 19020013,
+        "gain": 3.7270117777777783,
+        "fire_gain": 3.7333333333333334,
+        "rejected": 7
+      },
+      {
+        "seed": 19020014,
+        "gain": 2.5883137037037036,
+        "fire_gain": 2.5555555555555554,
+        "rejected": 2
+      },
+      {
+        "seed": 19020015,
+        "gain": 0.42527016666666584,
+        "fire_gain": 0.7333333333333333,
+        "rejected": 13
+      }
+    ]
+  },
+  "fit": {
+    "mean_return_gain": 0.706612614601705,
+    "mean_fire_gain": 0.7381944444444447,
+    "rejects": 53,
+    "worst_seed_fire_gain": -2.5416666666666665,
+    "scenes": [
+      {
+        "seed": 19020000,
+        "gain": 5.127115432098768,
+        "fire_gain": 5.111111111111111,
+        "rejected": 8
+      },
+      {
+        "seed": 19020001,
+        "gain": -0.01604250000000001,
+        "fire_gain": 0.0,
+        "rejected": 6
+      },
+      {
+        "seed": 19020002,
+        "gain": 0.06576659722222229,
+        "fire_gain": 0.08333333333333333,
+        "rejected": 4
+      },
+      {
+        "seed": 19020003,
+        "gain": 8.599366597222222,
+        "fire_gain": 8.708333333333334,
+        "rejected": 4
+      },
+      {
+        "seed": 19020004,
+        "gain": 0.4086545138888882,
+        "fire_gain": 0.5,
+        "rejected": 5
+      },
+      {
+        "seed": 19020005,
+        "gain": -0.031041888888888917,
+        "fire_gain": 0.0,
+        "rejected": 1
+      },
+      {
+        "seed": 19020006,
+        "gain": -1.8878930092592592,
+        "fire_gain": -1.6944444444444444,
+        "rejected": 8
+      },
+      {
+        "seed": 19020007,
+        "gain": -0.13927333333333333,
+        "fire_gain": -0.2916666666666667,
+        "rejected": 5
+      },
+      {
+        "seed": 19020008,
+        "gain": 0.5904701666666667,
+        "fire_gain": 0.65,
+        "rejected": 3
+      },
+      {
+        "seed": 19020009,
+        "gain": -1.726095138888888,
+        "fire_gain": -1.6666666666666667,
+        "rejected": 2
+      },
+      {
+        "seed": 19020010,
+        "gain": -2.5284620138888885,
+        "fire_gain": -2.5416666666666665,
+        "rejected": 5
+      },
+      {
+        "seed": 19020011,
+        "gain": 0.01678595238095239,
+        "fire_gain": 0.0,
+        "rejected": 2
+      }
+    ]
+  },
+  "alpha": 3.0,
+  "horizons": [
+    "80",
+    "160"
+  ],
+  "fit_advantage_correlation": 0.5128444821649342,
+  "selection_advantage_correlation": -0.01762952644808498,
+  "architecture": "linear action-value network on public geometric features",
+  "method": "Offline paired Monte Carlo action-value reinforcement learning; ridge-regularized value fitting; no human action labels; not PPO",
+  "fit_seeds": [
+    19020000,
+    19020001,
+    19020002,
+    19020003,
+    19020004,
+    19020005,
+    19020006,
+    19020007,
+    19020008,
+    19020009,
+    19020010,
+    19020011
+  ],
+  "selection_seeds": [
+    19020012,
+    19020013,
+    19020014,
+    19020015
+  ],
+  "fresh_test_seeds": [
+    19024003,
+    19024017,
+    19024041
+  ],
+  "samples": 359,
+  "fit_samples": 275,
+  "selection_samples": 84,
+  "ensemble_size": 3,
+  "optimizer_steps": 0,
+  "selected_epoch": null,
+  "gate_frozen": true,
+  "development": "Two horizon choices x six regularization strengths; three scene-bootstrap members. Threshold selection requires positive fit and development task/burn gains; no negative development scene mean burn gain.",
+  "limits": [
+    "Fixed RL continuation differs from future PPO/LLM",
+    "Four development scenes; correlated variants",
+    "Not a calibrated correctness probability"
+  ],
+  "checkpoint_sha256": "5bbe877259739d096a0336c13d6505a0303acf84b95847fd1eb17e4bb0507994",
+  "linear_fits": 36,
+  "metadata_note": "The immutable checkpoint used the legacy field optimizer_steps=36 to count closed-form ridge solves. These are 36 linear fits, not gradient optimizer updates. The checkpoint and all evaluated model weights remain unchanged."
+}

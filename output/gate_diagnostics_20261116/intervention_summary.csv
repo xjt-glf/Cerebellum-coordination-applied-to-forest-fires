@@ -1,0 +1,4 @@
+experiment,pairs,mean_delta,better,tie,worse
+verifier_veto,2,1.5,1,0,1
+waiting_strategy,42,0.09523809523809523,3,35,4
+post_formal_handover,50,-0.18,7,40,3

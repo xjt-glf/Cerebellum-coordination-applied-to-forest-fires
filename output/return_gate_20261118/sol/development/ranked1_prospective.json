@@ -1,0 +1,18 @@
+{
+  "name": "ranked1",
+  "sha256": "324222b2da89beaf005153ccd5eddd339c4b50395356a3e048e417427d18cf29",
+  "selection": "Chosen for prospective independent natural-latency development check after first four main development pairs; includes all eight predefined consecutive scenes on stream 0.",
+  "seeds": [
+    19241101,
+    19241102,
+    19241103,
+    19241104,
+    19241105,
+    19241106,
+    19241107,
+    19241108
+  ],
+  "mean_gain_required": true,
+  "strict_primary_wins_for_advance": 7,
+  "formal_seeds_unopened": true
+}

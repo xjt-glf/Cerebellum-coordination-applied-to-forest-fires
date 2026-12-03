@@ -1,0 +1,19 @@
+{
+  "source": "/Users/xiangjutao/Desktop/brain/output/forest_fire_request_20261109/森林火场通导随动部署与大小脑协同_项目需求表_教师意见修订版.docx",
+  "source_sha256": "89c918114916e3ddc2750b8db9db284d97e3a4c577f25445b535b04504739ec3",
+  "output": "/Users/xiangjutao/Desktop/brain/output/forest_fire_request_20261109/森林扑火调度与通导随动组网智能平台_项目需求表.docx",
+  "output_sha256": "9ad8d59e761fd8d3d172a7cb994572710ac07a869a10069a12fc9a6df48c7b96",
+  "changed_parts": [
+    "word/document.xml"
+  ],
+  "characters_by_field": [
+    17,
+    14,
+    8,
+    299,
+    328,
+    322,
+    174,
+    505
+  ]
+}

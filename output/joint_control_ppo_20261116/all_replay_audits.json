@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "total_physical_steps": 2400,
+  "trajectories": [
+    {
+      "seed": 19042000,
+      "mode": "learned",
+      "steps": 600,
+      "requests": 13,
+      "canonical_terminal_sha256": "be7998d68c7c135e2c4925b0ffaef745c029daa1bb749dffa8ab2cafc0c6a182",
+      "exact": true
+    },
+    {
+      "seed": 19042000,
+      "mode": "always_llm",
+      "steps": 600,
+      "requests": 17,
+      "canonical_terminal_sha256": "b8db8452e90ad36b7f94f29ced0627e6376a96ecdb7e9f5b782ec7f40f505e2d",
+      "exact": true
+    },
+    {
+      "seed": 19030001,
+      "mode": "learned",
+      "steps": 600,
+      "requests": 12,
+      "canonical_terminal_sha256": "7bb5fcb25c80b5f47e0d347689ec1f58ef36902d782427c7bb2a12d5f31ba106",
+      "exact": true
+    },
+    {
+      "seed": 19030001,
+      "mode": "always_llm",
+      "steps": 600,
+      "requests": 18,
+      "canonical_terminal_sha256": "ec857e6fca70a362fb3b2bae13218c1e5b9bcf7d21c6ba100a7f776777982102",
+      "exact": true
+    }
+  ],
+  "gate_hash": "f7d25e5ac1390b6b25a2acc35a5a98f9c2bd33a04ec033a62c694693b6e890c6",
+  "validator_hash": "fa4974b74ee95cc7de54d5990c061ebc776f3f925bd800f4beabd745631c8e1a"
+}

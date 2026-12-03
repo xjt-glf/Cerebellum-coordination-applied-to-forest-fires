@@ -2,6 +2,12 @@
 
 项目模拟森林火场中的无人机与地面人员协同。高层规划器分配任务；低层采用任务条件 MAPPO Actor 输出无人机动作；地面人员按任务选择作业点并使用现有寻路与灭火逻辑。提供网页可视化和启发式高层基线。
 
+## 可变延迟门控与论文数据
+
+[100 个种子的四组结果与实验口径](data/paper_experiments/front40_validator_v1/README.md) · [论文冻结数据包](data/paper_experiments/archives/2026-12-03_100seeds_paper.zip) · [论文大纲与图表索引](workspace_snapshot/docs/可变延迟大小脑协同_论文大纲.md)
+
+冻结的三动作 PPO 门控根据预计时延和公开态势选择是否请求远端规划及等待策略。收到指令后可以采纳，或退回本地 RL。验证器在同一批种子的分叉轨迹上拟合并复跑。运行依赖历史轨迹的脚本前，按[实验记录还原说明](data/experiment_evidence/README.md)恢复原相对路径。
+
 ## 快速启动
 
 推荐 Python 3.10–3.13，在项目根目录执行：

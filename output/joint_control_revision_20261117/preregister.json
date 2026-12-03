@@ -1,0 +1,1 @@
+{"seed_selection":[19030001,19030008,19030000],"seed_selection_reason":"Known failures fixed before revised training; regression tests, not unseen generalization."}

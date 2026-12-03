@@ -1,0 +1,10 @@
+{
+  "phase": "aborted_development_implementation_fix",
+  "completed": 0,
+  "total": 2,
+  "completed_seeds": 0,
+  "visible_pending": 1,
+  "gate_unchanged": true,
+  "validator_unchanged": true,
+  "reason": "Charge orders store target=None; supervisor incorrectly required explicit target. Restart from t0, retain partial trace; no outcome-based exclusion."
+}

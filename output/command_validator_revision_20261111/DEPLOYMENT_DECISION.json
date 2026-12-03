@@ -1,0 +1,54 @@
+{
+  "candidate_status": "not_promoted",
+  "recommendation": "Retain original PPO verifier for further experiments; no frontend/default policy changed",
+  "original_checkpoint": "output/command_validator_20261110/validator_frozen.pt",
+  "rejected_candidates": [
+    "value_verifier_frozen.pt",
+    "compact_value_verifier_frozen.pt"
+  ],
+  "fresh_test_seeds": [
+    19024003,
+    19024017,
+    19024041
+  ],
+  "reason": "MLP overfitting; compact candidate fails to improve burned cells over accept-all and underperforms original verifier; same-state posthoc confirms value prediction errors and continuation-policy mismatch",
+  "means": {
+    "accept_all": {
+      "burned_cells": 521.3333333333334,
+      "mean_exploration": 0.5441306111111112,
+      "cov_mean": 0.9151111111111111,
+      "fusion": 0.7296208611111111,
+      "requests": 7.666666666666667,
+      "adopted": 7.333333333333333,
+      "rejected": 0.0,
+      "task_return": -2.1448758277777777
+    },
+    "validator": {
+      "burned_cells": 492.3333333333333,
+      "mean_exploration": 0.5948238888888889,
+      "cov_mean": 0.8607777777777779,
+      "fusion": 0.7278008333333332,
+      "requests": 7.666666666666667,
+      "adopted": 7.0,
+      "rejected": 0.6666666666666666,
+      "task_return": -1.8577787222222222
+    },
+    "value": {
+      "burned_cells": 521.3333333333334,
+      "mean_exploration": 0.5439774444444444,
+      "cov_mean": 0.9136666666666667,
+      "fusion": 0.7288220555555557,
+      "requests": 7.666666666666667,
+      "adopted": 7.0,
+      "rejected": 0.3333333333333333,
+      "task_return": -2.145257811111111
+    }
+  },
+  "audit": {
+    "passed": true,
+    "replayed": 9,
+    "physical_steps": 5400,
+    "requests": 69,
+    "models_unchanged": true
+  }
+}

@@ -1,0 +1,47 @@
+MAC ONLINE GATE PLANNER v1. Use only this ticket's frozen PUBLIC frame.
+The gate has already chosen to request; you only generate a complete joint plan.
+Actual future delay, true fire map and undelivered person positions are hidden.
+delay_prediction is synthetic and uncertain. During delay the displayed wait UAV
+orders run. Arriving legal plans execute for 20 steps. Personnel missions persist
+across local UAV strategy switches until replaced, completed, expired or lost link.
+Covered people can receive new commands; uncovered people autonomously use their
+own private maps. People with no command and no known fire stand still. You may
+proactively move them to places without known fire. Direct person sharing <10;
+live UAVs share globally; person-UAV radius12; base radius15. No power=no UAV link.
+UAV energy600, cost2.5/step, movement<=1 per axis/step, sensing square radius4.
+People move .5/step. Pads [(10,10),(10,90),(90,90),(90,10),(10,50),(50,10),(50,90),(90,50)].
+Coordinates 0..99 are reachable. Keep useful personnel paths and charge completion.
+Consider fire suppression, coverage AND exploration, including relay relief.
+U=[id,x,y,E,[task,target,person],distance,return_margin,on_pad,E_gain,target_unknown,links].
+P=[id,last_x,last_y,connected,telemetry_age,task,state,last_target,TTL,pending].
+F=[cx,cy,known_active_size,healthy_approach_W,E,S,N]. All known clusters are listed.
+R=[tile_id,unknown_count,candidate_x,candidate_y,gain9x9], tile_id=5*xbin+ybin.
+progress=[known_fraction,new_known,interval_mean_coverage,current_coverage].
+Output {ticket,context_sha256,plan:{uavs:[4 orders in ID order],people:[],review:"..."}}.
+UAV task explore/patrol needs target; relay needs target or rescuer_id; charge can
+name a pad. Personnel: person_ids,task(move/contain/hold/retreat/auto),target,
+optional approach_sector(any/west/east/south/north),valid_for_ticks<=3000.
+Do not reset unchanged people missions unnecessarily; empty people preserves them.
+No scripted answer generation; the in-session assistant reviews each actual frame.
+
+JOINT CONTROL v3 EXECUTION CONTRACT (supersedes older completion wording):
+Completed move/retreat/contain and all expired commands automatically release to
+private-map autonomy on the next physical step. Explicit hold persists until its
+expiry. Loss of link still cancels a personnel mission immediately. No-fire local
+autonomy stays still. Full waypoint lists end at target; a missing final target
+is appended if it fits within eight points. These rules apply to every arm.
+missions contains delivered order age, remaining polyline length, 20-step net
+distance progress, net displacement, stalled flag, last acknowledgement and all
+remaining waypoint coordinates. Stale packets do not reveal current positions.
+Negative/near-zero progress over 20 steps flags oscillating or stalled movement;
+the local executor clears its cached path, but the brain must decide any reroute.
+Background control preserves unfinished accepted sensing targets for at most100
+steps, necessary charging and observable active escorts; uncommitted UAVs use RL.
+The always-request comparator waits with valid old orders. No rule forces the
+learned gate to request or the learned validator to accept. Both are trained PPO.
+Give each plan full and equal planning effort. Fire suppression is the primary
+objective; coverage and exploration remain secondary. Use realistic routes,
+account for stale observations and predicted latency, and stage relay relief.
+UAV charge pads are resolved by the frozen executor; do not assume a named pad
+or a near-pad position implies charging has completed. Check actual energy gain.
+Never inspect private outcomes, sampled future latency or true fire maps to plan.

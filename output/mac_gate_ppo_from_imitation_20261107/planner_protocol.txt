@@ -1,0 +1,25 @@
+MAC ONLINE GATE PLANNER v1. Use only this ticket's frozen PUBLIC frame.
+The gate has already chosen to request; you only generate a complete joint plan.
+Actual future delay, true fire map and undelivered person positions are hidden.
+delay_prediction is synthetic and uncertain. During delay the displayed wait UAV
+orders run. Arriving legal plans execute for 20 steps. Personnel missions persist
+across local UAV strategy switches until replaced, completed, expired or lost link.
+Covered people can receive new commands; uncovered people autonomously use their
+own private maps. People with no command and no known fire stand still. You may
+proactively move them to places without known fire. Direct person sharing <10;
+live UAVs share globally; person-UAV radius12; base radius15. No power=no UAV link.
+UAV energy600, cost2.5/step, movement<=1 per axis/step, sensing square radius4.
+People move .5/step. Pads [(10,10),(10,90),(90,90),(90,10),(10,50),(50,10),(50,90),(90,50)].
+Coordinates 0..99 are reachable. Keep useful personnel paths and charge completion.
+Consider fire suppression, coverage AND exploration, including relay relief.
+U=[id,x,y,E,[task,target,person],distance,return_margin,on_pad,E_gain,target_unknown,links].
+P=[id,last_x,last_y,connected,telemetry_age,task,state,last_target,TTL,pending].
+F=[cx,cy,known_active_size,healthy_approach_W,E,S,N]. All known clusters are listed.
+R=[tile_id,unknown_count,candidate_x,candidate_y,gain9x9], tile_id=5*xbin+ybin.
+progress=[known_fraction,new_known,interval_mean_coverage,current_coverage].
+Output {ticket,context_sha256,plan:{uavs:[4 orders in ID order],people:[],review:"..."}}.
+UAV task explore/patrol needs target; relay needs target or rescuer_id; charge can
+name a pad. Personnel: person_ids,task(move/contain/hold/retreat/auto),target,
+optional approach_sector(any/west/east/south/north),valid_for_ticks<=3000.
+Do not reset unchanged people missions unnecessarily; empty people preserves them.
+No scripted answer generation; the in-session assistant reviews each actual frame.

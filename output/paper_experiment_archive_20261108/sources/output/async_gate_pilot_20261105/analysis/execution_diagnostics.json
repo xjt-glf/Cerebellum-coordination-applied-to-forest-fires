@@ -1,0 +1,67 @@
+{
+  "boundary_goal_reproducer": {
+    "start": [
+      98.5,
+      50
+    ],
+    "integer_goal": [
+      99,
+      50
+    ],
+    "steps": 25,
+    "positions_unchanged": true,
+    "interior_goal": [
+      97,
+      50
+    ],
+    "interior_position_after4": [
+      97.0,
+      50.0
+    ],
+    "cause": "BFS may target grid index 99, but ordinary movement is clamped to H-1.5 = 98.5. The goal cannot be reached; the escape branch can also place people at index99 before the clamp."
+  },
+  "observed_local_reversal": {
+    "seed": 19001001,
+    "arm": "E",
+    "t0": 360,
+    "t1": 380,
+    "person_id": 3,
+    "before": [
+      3,
+      45.0,
+      16.0,
+      true,
+      1,
+      "contain",
+      "active",
+      [
+        79,
+        50
+      ],
+      200,
+      null
+    ],
+    "after": [
+      3,
+      37.5,
+      12.0,
+      true,
+      1,
+      "auto",
+      "auto",
+      [
+        24,
+        12
+      ],
+      null,
+      null
+    ],
+    "east_target": [
+      79,
+      50
+    ],
+    "distance_before": 48.08326112068523,
+    "distance_after": 56.26944108483752
+  },
+  "scope": "Diagnostic only. Boundary issue is proven for this controlled state; its aggregate contribution to these outcomes is not established. No original-run source edits or selective reruns."
+}

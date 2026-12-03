@@ -1,0 +1,1 @@
+{"passed":true,"trajectories":[{"variant":"verifier_argmax","exact":true,"steps":600,"terminal_sha256":"bd567c2f7641df520bbb2f0f1c73879825e643648b9547bd0447a5436f1c84eb"},{"variant":"accept_all","exact":true,"steps":600,"terminal_sha256":"bd567c2f7641df520bbb2f0f1c73879825e643648b9547bd0447a5436f1c84eb"}],"variants_identical_metric_trajectory":true,"weights_unchanged":true}

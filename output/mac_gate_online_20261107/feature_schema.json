@@ -1,0 +1,31 @@
+{
+  "dimension": 415,
+  "normalization": "fixed divisions and final clip to [-3,3]; see model.features",
+  "blocks": [
+    {
+      "name": "global/history/delay",
+      "start": 0,
+      "end": 25
+    },
+    {
+      "name": "four UAVs and RL candidates",
+      "start": 25,
+      "end": 105
+    },
+    {
+      "name": "ten personnel public telemetry and missions",
+      "start": 105,
+      "end": 265
+    },
+    {
+      "name": "25 exploration tiles",
+      "start": 265,
+      "end": 365
+    },
+    {
+      "name": "25 known fire tiles, two channels",
+      "start": 365,
+      "end": 415
+    }
+  ]
+}

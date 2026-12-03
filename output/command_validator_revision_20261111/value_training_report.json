@@ -1,0 +1,179 @@
+{
+  "shapes": [
+    [
+      217
+    ],
+    [
+      2,
+      4,
+      46
+    ],
+    [
+      2,
+      10,
+      57
+    ],
+    [
+      2,
+      10
+    ]
+  ],
+  "policy": {
+    "margin": 0.0,
+    "uncertainty": 0.0
+  },
+  "selected_epoch": 25,
+  "method": "Offline Monte Carlo action-value reinforcement learning; both actions have simulated returns; no human action labels; not on-policy PPO",
+  "reward": "Same physical task reward as original verifier, represented in 0.01-return units",
+  "fit_seeds": [
+    19020000,
+    19020001,
+    19020002,
+    19020003,
+    19020004,
+    19020005,
+    19020006,
+    19020007,
+    19020008,
+    19020009,
+    19020010,
+    19020011
+  ],
+  "selection_seeds": [
+    19020012,
+    19020013,
+    19020014,
+    19020015
+  ],
+  "fresh_test_seeds": [
+    19024003,
+    19024017,
+    19024041
+  ],
+  "samples": 359,
+  "fit_samples": 275,
+  "selection_samples": 84,
+  "optimizer_steps": 1500,
+  "ensemble_size": 3,
+  "loss": "scene-bootstrap, impact-weighted Huber loss on paired advantage",
+  "validation": {
+    "mean_return_gain": 0.3076478842592594,
+    "mean_fire_gain": 0.5,
+    "rejects": 4,
+    "worst_seed_fire_gain": 0.0,
+    "scenes": [
+      {
+        "seed": 19020012,
+        "gain": 0.0,
+        "fire_gain": 0.0,
+        "rejected": 0
+      },
+      {
+        "seed": 19020013,
+        "gain": 0.9068598611111113,
+        "fire_gain": 1.4666666666666666,
+        "rejected": 2
+      },
+      {
+        "seed": 19020014,
+        "gain": 0.29806037037037075,
+        "fire_gain": 0.5,
+        "rejected": 1
+      },
+      {
+        "seed": 19020015,
+        "gain": 0.025671305555555562,
+        "fire_gain": 0.03333333333333333,
+        "rejected": 1
+      }
+    ]
+  },
+  "fit": {
+    "mean_return_gain": -0.31241385127314825,
+    "mean_fire_gain": -0.43402777777777773,
+    "rejects": 20,
+    "worst_seed_fire_gain": -5.208333333333333,
+    "scenes": [
+      {
+        "seed": 19020000,
+        "gain": 0.0,
+        "fire_gain": 0.0,
+        "rejected": 0
+      },
+      {
+        "seed": 19020001,
+        "gain": 0.01728069444444443,
+        "fire_gain": 0.0,
+        "rejected": 2
+      },
+      {
+        "seed": 19020002,
+        "gain": -0.03445652777777781,
+        "fire_gain": 0.0,
+        "rejected": 4
+      },
+      {
+        "seed": 19020003,
+        "gain": 0.0,
+        "fire_gain": 0.0,
+        "rejected": 0
+      },
+      {
+        "seed": 19020004,
+        "gain": -3.6925695833333343,
+        "fire_gain": -5.208333333333333,
+        "rejected": 3
+      },
+      {
+        "seed": 19020005,
+        "gain": 0.0,
+        "fire_gain": 0.0,
+        "rejected": 0
+      },
+      {
+        "seed": 19020006,
+        "gain": 0.00015215277777777536,
+        "fire_gain": 0.0,
+        "rejected": 4
+      },
+      {
+        "seed": 19020007,
+        "gain": -0.025047673611111123,
+        "fire_gain": 0.0,
+        "rejected": 1
+      },
+      {
+        "seed": 19020008,
+        "gain": -0.00022104166666666512,
+        "fire_gain": 0.0,
+        "rejected": 4
+      },
+      {
+        "seed": 19020009,
+        "gain": 0.0026498611111111098,
+        "fire_gain": 0.0,
+        "rejected": 1
+      },
+      {
+        "seed": 19020010,
+        "gain": -0.01675409722222222,
+        "fire_gain": 0.0,
+        "rejected": 1
+      },
+      {
+        "seed": 19020011,
+        "gain": 0.0,
+        "fire_gain": 0.0,
+        "rejected": 0
+      }
+    ]
+  },
+  "gate_frozen": true,
+  "limits": [
+    "RL-only continuation approximates future PPO/LLM",
+    "scene-correlated delay variants",
+    "selection is development, not final evaluation"
+  ],
+  "checkpoint_sha256": "d8e6c1a154be44e64f36c0a5147b85e6497cab8be3b69d91a413b414a8407c4a",
+  "initial_to_final_prediction_l1": 1.2565487623214722
+}

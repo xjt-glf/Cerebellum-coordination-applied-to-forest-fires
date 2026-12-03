@@ -1,0 +1,441 @@
+{
+  "status": "Share with caveats",
+  "unique_evaluation_trajectories": 71,
+  "physical_steps_checked": 42600,
+  "checks": [
+    {
+      "run_id": "01_19001000_RL_baseline",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001001_RL_baseline",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001002_RL_baseline",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001000_H3_baseline",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001001_H3_baseline",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001002_H3_baseline",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001000_instant_v1",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001000_delay10_v1",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001001_instant_v1",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001001_delay10_v1",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001002_instant_v1",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001002_delay10_v1",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001001_instant_v2",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001001_delay10_v2",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001002_instant_v2",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "01_19001002_delay10_v2",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001000_RL_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001000_H3_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001000_A_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001000_B_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001000_C_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001000_D_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001000_human_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001001_RL_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001001_H3_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001001_A_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001001_B_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001001_C_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001001_D_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001001_human_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001002_RL_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001002_H3_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001002_A_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001002_B_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001002_C_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001002_D_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "02_19001002_human_fixed10",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013000_RL_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013000_H3_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013000_BC_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013000_PPO_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013000_B_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013001_RL_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013001_H3_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013001_PPO_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013001_BC_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013001_B_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013002_H3_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013002_RL_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013002_PPO_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013002_BC_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013002_B_anchored",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013000_human_original",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013001_human_original",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "03_19013002_human_original",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "04_19013001_human_new_revised",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011000_RL_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011000_H3_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011000_PPO_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011000_BC_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011000_B_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011001_RL_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011001_H3_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011001_PPO_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011001_BC_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011001_B_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011002_RL_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011002_H3_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011002_PPO_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011002_BC_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    },
+    {
+      "run_id": "05_19011002_B_first_ppo",
+      "checked_physical_steps": 600,
+      "metric_endpoint_match": true,
+      "continuous_time": true
+    }
+  ],
+  "corrections": [
+    "E1 old plot table assigned default calls=30 to RL/H3; normalized LLM request counts are 0",
+    "E1 mixed planner revisions are displayed with explicit labels, never pooled in mean tables",
+    "E1 depleted-link coverage audit is separate, not substituted as a new simulation",
+    "historical PPO clip_fraction omitted because diagnostic threshold differed from actual PPO clipping"
+  ],
+  "no_simulation_or_training": true,
+  "source_sha256_verified": true
+}

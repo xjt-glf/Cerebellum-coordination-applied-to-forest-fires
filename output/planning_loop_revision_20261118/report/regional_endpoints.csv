@@ -1,0 +1,13 @@
+seed,mode,region,origin_x,origin_y,initial,final_affected,first_extinguished_step
+19200008,reference_eval,0,70,15,90,133,158
+19200008,reference_eval,1,8,79,92,119,372
+19200008,reference_eval,2,71,65,100,137,139
+19200008,policy_eval,0,70,15,90,131,167
+19200008,policy_eval,1,8,79,92,119,411
+19200008,policy_eval,2,71,65,100,146,145
+19200009,reference_eval,0,82,78,107,179,288
+19200009,reference_eval,1,46,25,101,145,131
+19200009,reference_eval,2,66,43,100,189,198
+19200009,policy_eval,0,82,78,107,177,242
+19200009,policy_eval,1,46,25,101,142,131
+19200009,policy_eval,2,66,43,100,167,192

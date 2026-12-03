@@ -1,0 +1,22 @@
+{
+  "reason": "User reduced evaluation to three pairs: completed first, current second, old failed seed last; unstarted 19200005 removed before observing it.",
+  "original_eval_seeds": [
+    19200003,
+    19200004,
+    19200005,
+    19030000
+  ],
+  "revised_eval_seeds": [
+    19200003,
+    19200004,
+    19030000
+  ],
+  "completed_eval_seed": 19200003,
+  "current_eval_seed": 19200004,
+  "old_failure_episode_index": 902,
+  "frozen_checkpoint_sha256": "54a054691e1212ea01ac22fdb2275770558cef9841a88cff4ee1e193115fee98",
+  "source_sha256_before": "7d482bc3ffd0965a84a6395a763ec56545a83ea37f1dedb6ae6fd1633a916413",
+  "source_sha256_after": "2d2f3209487f29447c4365a9690cea45d944a931f7f5f00a006136315435133c",
+  "time": "2026-11-17T22:35:05.624353+08:00",
+  "training_and_model_unchanged": true
+}

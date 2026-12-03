@@ -1,0 +1,18 @@
+{
+  "source_sha256": "4fd43a4beefad2aa5cbdc905980098a983ef1f2fa98a1ce7ca5b6b7fe49c1cfc",
+  "output_sha256": "89c918114916e3ddc2750b8db9db284d97e3a4c577f25445b535b04504739ec3",
+  "changed_parts": [
+    "word/_rels/document.xml.rels",
+    "word/document.xml"
+  ],
+  "content_characters": [
+    27,
+    14,
+    8,
+    409,
+    383,
+    330,
+    175,
+    499
+  ]
+}

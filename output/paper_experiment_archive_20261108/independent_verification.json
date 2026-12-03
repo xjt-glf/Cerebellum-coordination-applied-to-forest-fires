@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "source_files_sha256_verified": 252,
+  "unique_evaluation_trajectories": 71,
+  "physical_steps_checked": 42600,
+  "identical_reused_baselines": 6,
+  "tables_independently_checked": 11,
+  "training_updates_checked": 20,
+  "figures_checked": 13,
+  "figure_exports_checked": 39,
+  "local_document_links_checked": 155,
+  "simulation_or_training_invoked": false,
+  "scope": "Archive integrity and numerical correctness only; does not erase documented experimental limitations."
+}

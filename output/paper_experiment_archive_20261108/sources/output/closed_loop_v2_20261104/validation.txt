@@ -1,0 +1,8 @@
+Unit tests: 3/3 passed.
+- Frozen delayed frame remains unchanged.
+- Public frame ignores true fire map and disconnected personnel maps.
+- Invalid decision batch is rejected before physical stepping.
+Plot validation: 100 decisions; 30 instant / 20 delayed calls per seed; 600 steps per episode; application time = request time + delay; exact prompt hashes checked; reconstructed curves equal direct evaluation; endpoints equal episode metrics.
+Visual inspection: both PNG figures inspected for layout, labels, series and axes.
+Exact replay: all four public frame sequences and all 2400 physical steps matched. Fields: t, pos, C, X, L, actual orders, station targets, notes, reward.
+Coverage audit uses the communication-update phase, before personnel movement; the full geometric link mask equals the recorded coverage flags at that phase.
