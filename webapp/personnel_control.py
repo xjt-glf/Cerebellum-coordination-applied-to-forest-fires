@@ -94,6 +94,11 @@ class PersonnelController:
         """Called AFTER legacy coverage update, before automatic assignment."""
         for person in self.env.rescuers:
             rid = person.rescuer_id
+            if not person.is_covered and rid in self.active:
+                old = self.active.pop(rid)
+                person.target_pos, person.status, person.cluster_anchor = None, "idle", None
+                person.cached_path = person.cached_path_target = None
+                self.event(tick, rid, "coverage_fallback", order_id=old["order_id"])
             cmd = self.pending.get(rid)
             if cmd is not None:
                 if tick >= cmd["expires"]:
@@ -121,28 +126,27 @@ class PersonnelController:
                 self.event(tick, rid, "expired", order_id=cmd["order_id"])
         return set(self.active)
 
-    def _safe_goal(self, goal):
+    def _safe_goal(self, goal, person):
         """Choose a known unburned alternative when the requested goal burns.
 
-        Navigation itself retains the legacy BFS's map assumptions in this
-        incremental version. No new wireless or perception model is introduced.
+        Only the receiving person's remembered map is used.
         """
         e = self.env
         x, y = map(lambda v: int(round(v)), goal)
-        if not e.is_blocked_for_people(x, y):
+        if person.map_info[x, y] <= 0:
             return tuple(goal)
-        M = e.rescuers_map_info
+        M = person.map_info
         candidates = []
         for xx in range(max(1, x-5), min(e.grid_size[0]-1, x+6)):
             for yy in range(max(1, y-5), min(e.grid_size[1]-1, y+6)):
-                if M[xx, yy] == 0 and not e.is_blocked_for_people(xx, yy):
+                if M[xx, yy] == 0:
                     candidates.append((xx, yy))
         return min(candidates, key=lambda q: math.hypot(q[0]-x, q[1]-y)) if candidates else None
 
     def _contain_goal(self, person, cmd):
         e = self.env
         anchor = cmd["target"] or cmd["waypoints"][-1]
-        clusters = e.known_fire_clusters(map_info=e.rescuers_map_info)
+        clusters = e.known_fire_clusters(map_info=person.map_info)
         if not clusters:
             return None, "completed" if cmd.get("seen_region") else "waiting_information"
         cluster = min(clusters, key=lambda c: math.hypot(c["centroid"][0]-anchor[0], c["centroid"][1]-anchor[1]))
@@ -159,14 +163,14 @@ class PersonnelController:
                     or sector == "east" and dx >= 0 and abs(dx) >= abs(dy)
                     or sector == "north" and dy >= 0 and abs(dy) >= abs(dx)
                     or sector == "south" and dy <= 0 and abs(dy) >= abs(dx))
-        candidates = [q for q in cluster["approach"] if inside(q) and not e.is_blocked_for_people(*q)]
+        candidates = [q for q in cluster["approach"] if inside(q) and person.map_info[q[0], q[1]] <= 0]
         if not candidates:
             # A spreading front can invalidate all remembered work positions.
             # Keep the assigned region/sector, but find a nearby safe approach
             # instead of falling back to another fire or waiting forever.
             old_ring = sorted((q for q in cluster["approach"] if inside(q)),
                               key=lambda q: math.hypot(q[0]-person.x, q[1]-person.y))[:12]
-            candidates = [p for q in old_ring if (p := self._safe_goal(q)) is not None and inside(p)]
+            candidates = [p for q in old_ring if (p := self._safe_goal(q, person)) is not None and inside(p)]
         if not candidates:
             return None, "blocked"
         goal = min(candidates, key=lambda q: math.hypot(q[0]-person.x, q[1]-person.y))
@@ -175,7 +179,7 @@ class PersonnelController:
     def before_move(self, tick):
         def hold(person):
             # Keep the existing local escape branch reachable even while holding.
-            if self.env.is_blocked_for_people(int(round(person.x)), int(round(person.y))):
+            if person.map_info[int(round(person.x)), int(round(person.y))] > 0:
                 person.target_pos, person.status = (person.x, person.y), "commanded"
             else:
                 person.target_pos, person.status = None, "idle"
@@ -202,7 +206,7 @@ class PersonnelController:
                         cmd["state"] = "holding" if cmd["task"] == "hold" else "completed"
                         hold(person)
                         continue
-                goal, state = self._safe_goal(goal), "active"
+                goal, state = self._safe_goal(goal, person), "active"
                 if goal is None:
                     state = "blocked"
             cmd["state"] = state

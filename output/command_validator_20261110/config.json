@@ -1,0 +1,118 @@
+{
+  "environment_version": "mac_gate_cycle_v1_personnel_persistence_boundary_fix",
+  "gate_checkpoint": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/gate_frozen_evaluation.pt",
+  "gate_hash": "5dec8e81b2c60ac5b49b0a65f7d9aa795dc4e88186269ecbbde7297d428d6802",
+  "train_seeds": [
+    19020000,
+    19020001,
+    19020002,
+    19020003,
+    19020004,
+    19020005,
+    19020006,
+    19020007,
+    19020008,
+    19020009,
+    19020010,
+    19020011,
+    19020012,
+    19020013,
+    19020014,
+    19020015
+  ],
+  "validation_seeds": [
+    19021000,
+    19021001
+  ],
+  "test_seeds": [
+    19022000,
+    19022001,
+    19022002
+  ],
+  "model": "shared temporal encoder + structured plan encoder / actor2 critic1 branchQ2",
+  "actions": [
+    "reject_continue_RL",
+    "accept_complete_plan"
+  ],
+  "reward": "-delta_burn/100 + .1*(coverage+exploration)/600 - new_depleted - .1*long_disconnect_fraction/600",
+  "waiting_cost": "sunk at arrival; no reward for already elapsed waiting and no duplicate request fee",
+  "training": "on-policy PPO + auxiliary policy/value learning from paired 80-step environment rollouts",
+  "branch_horizon": 80,
+  "lr": 0.0003,
+  "clip": 0.15,
+  "epochs": 8,
+  "entropy": 0.02,
+  "paired_policy_coefficient": 0.5,
+  "branch_q_coefficient": 0.2,
+  "gamma": 1,
+  "gae_lambda_physical": 0.997,
+  "evaluation": "final checkpoint frozen before validation; separate new test seeds; accept-all baseline rerun with same planner protocol",
+  "planner": "in-session assistant authors every actual frozen public request; no automatic scripted planner",
+  "limitations": [
+    "binary whole-plan acceptance",
+    "policy probability is not calibrated correctness confidence",
+    "branch continuation uses RL for 80-step auxiliary horizon",
+    "legacy lowlevel privileged features unchanged",
+    "common initial RNG is not a synchronized action-independent exogenous event tape",
+    "one training initialization"
+  ],
+  "training_revisions": [
+    {
+      "after_update": 3,
+      "reason": "Training-only audit: mean acceptance remains about 0.79, narrow state variation and KL <= 0.00034 after eight epochs. No validation or test used.",
+      "epochs": 48,
+      "kl_stop": 0.02,
+      "earlier_epochs": 8,
+      "earlier_kl_stop": 0.08
+    }
+  ],
+  "post_ppo_refinement": {
+    "method": "offline expected action-return policy gradient after PPO; no human action labels",
+    "fit_seeds": [
+      19020000,
+      19020001,
+      19020002,
+      19020003,
+      19020004,
+      19020005,
+      19020006,
+      19020007,
+      19020008,
+      19020009,
+      19020010,
+      19020011
+    ],
+    "refinement_control_seeds": [
+      19020012,
+      19020013,
+      19020014,
+      19020015
+    ],
+    "new_validation_test_used": false,
+    "scope": "80-step paired environment returns; control split is internal to original PPO training data",
+    "scale": 0.01,
+    "kl_coefficient": 0.1,
+    "lr": 0.0001,
+    "weight_decay": 0.001,
+    "epochs": 400,
+    "selection": "highest control paired return, no worse control burned cells, nontrivial rejection; otherwise retain PPO",
+    "original_hash": "fa2cc5b960e1a8f67aa71ca792d6cbbc57c2922e8906fa42cffab37353b4847b",
+    "selected_hash": "fa2cc5b960e1a8f67aa71ca792d6cbbc57c2922e8906fa42cffab37353b4847b",
+    "selected_epoch": 0,
+    "baseline": {
+      "fit_gain": -0.06462046504020691,
+      "control_gain": 0.005174040794372559,
+      "control_burn_reduction": 0,
+      "fit_rejects": 6,
+      "control_rejects": 3
+    },
+    "selected": {
+      "fit_gain": -0.06462046504020691,
+      "control_gain": 0.005174040794372559,
+      "control_burn_reduction": 0,
+      "fit_rejects": 6,
+      "control_rejects": 3
+    }
+  },
+  "final_model_hash": "fa2cc5b960e1a8f67aa71ca792d6cbbc57c2922e8906fa42cffab37353b4847b"
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "experiment": "01_llm_planning_and_delay",
+    "name": "fig01_four_arm_3x3",
+    "caption": "One 600-step rollout per curve; rates average steps 1–t, including waits. No smoothing or confidence bands.\nRow 1: archived planner v1; rows 2–3: revised planner v2. Do not pool planner versions.\nLegacy coverage includes depleted UAVs: seed 19001002 instant = 98.68%; same-trajectory audit = 96.27%.",
+    "png": "01_llm_planning_and_delay/figures/fig01_four_arm_3x3.png"
+  },
+  {
+    "experiment": "01_llm_planning_and_delay",
+    "name": "fig01b_v2_two_scenes",
+    "caption": "One 600-step rollout per curve; rates average steps 1–t, including waits. No smoothing or confidence bands.\nDevelopment scenarios; 30 instant calls vs. 20 delayed calls. Legacy coverage caveat: 98.68% raw vs. 96.27% audited for seed 19001002 instant.",
+    "png": "01_llm_planning_and_delay/figures/fig01b_v2_two_scenes.png"
+  },
+  {
+    "experiment": "01_llm_planning_and_delay",
+    "name": "fig01c_feedback_revision",
+    "caption": "One 600-step rollout per curve; rates average steps 1–t, including waits. No smoothing or confidence bands.\nSame two development seeds; v1 and v2 are separate planning-system revisions, not independent model-training replications.\nRaw legacy coverage shown; the depleted-link audit is provided separately.",
+    "png": "01_llm_planning_and_delay/figures/fig01c_feedback_revision.png"
+  },
+  {
+    "experiment": "01_llm_planning_and_delay",
+    "name": "fig01d_original_v1_all_scenes",
+    "caption": "One 600-step rollout per curve; rates average steps 1–t, including waits. No smoothing or confidence bands.\nHistorical developmental evidence; retains two adverse instant-planner cases. Do not present only the successful first row as a general result.",
+    "png": "01_llm_planning_and_delay/figures/fig01d_original_v1_all_scenes.png"
+  },
+  {
+    "experiment": "01_llm_planning_and_delay",
+    "name": "fig01e_coverage_sensitivity",
+    "caption": "Read-only correction of 145 extra person-steps; no changed communication or map-sharing dynamics were simulated.\nCoverage: 98.68% → 96.27%; fusion: 81.78% → 80.58%. Burned cells and exploration are unchanged.",
+    "png": "01_llm_planning_and_delay/figures/fig01e_coverage_sensitivity.png"
+  },
+  {
+    "experiment": "02_human_gate_fixed_delay",
+    "name": "fig02_trajectories_3x3",
+    "caption": "One 600-step rollout per curve; rates average steps 1–t, including waits. No smoothing or confidence bands.\nSame fixed-delay protocol within this figure; human gate has no request quota. RL intervals cancel personnel commands.\nHuman gate has the lowest mean burned area, but H3 burns fewer cells in seed 19001001; budgets differ.",
+    "png": "02_human_gate_fixed_delay/figures/fig02_trajectories_3x3.png"
+  },
+  {
+    "experiment": "02_human_gate_fixed_delay",
+    "name": "fig02_mean_outcomes_and_requests",
+    "caption": "Equal-weight means over 3 scenarios; each method has one rollout per scenario. No inferential intervals.\nSame fixed-delay protocol within this figure; human gate has no request quota. RL intervals cancel personnel commands.",
+    "png": "02_human_gate_fixed_delay/figures/fig02_mean_outcomes_and_requests.png"
+  },
+  {
+    "experiment": "03_ppo_gate_variable_delay",
+    "name": "fig03_trajectories_3x3",
+    "caption": "One 600-step rollout per curve; rates average steps 1–t, including waits. No smoothing or confidence bands.\nThree evaluation seeds; one rollout per method and seed. Personnel missions persist across RL intervals.\nHuman gate uses the original planner. Revised human planning is a separate one-scene case study.",
+    "png": "03_ppo_gate_variable_delay/figures/fig03_trajectories_3x3.png"
+  },
+  {
+    "experiment": "03_ppo_gate_variable_delay",
+    "name": "fig03_mean_outcomes_and_requests",
+    "caption": "Equal-weight means over 3 scenarios; each method has one rollout per scenario. No inferential intervals.\nThree evaluation seeds; one rollout per method and seed. Personnel missions persist across RL intervals.",
+    "png": "03_ppo_gate_variable_delay/figures/fig03_mean_outcomes_and_requests.png"
+  },
+  {
+    "experiment": "05_ppo_training_and_negative_result",
+    "name": "fig05b_trajectories_3x3",
+    "caption": "One 600-step rollout per curve; rates average steps 1–t, including waits. No smoothing or confidence bands.\nDifferent evaluation seeds from frozen anchored PPO. The first PPO requests too rarely and does not improve mean fusion over imitation.",
+    "png": "05_ppo_training_and_negative_result/figures/fig05b_trajectories_3x3.png"
+  },
+  {
+    "experiment": "05_ppo_training_and_negative_result",
+    "name": "fig05b_mean_outcomes_and_requests",
+    "caption": "Equal-weight means over 3 scenarios; each method has one rollout per scenario. No inferential intervals.\nDifferent evaluation seeds from frozen anchored PPO. The first PPO requests too rarely and does not improve mean fusion over imitation.",
+    "png": "05_ppo_training_and_negative_result/figures/fig05b_mean_outcomes_and_requests.png"
+  },
+  {
+    "experiment": "04_revised_human_case",
+    "name": "fig04_revised_human_single_scene",
+    "caption": "One 600-step rollout per curve; rates average steps 1–t, including waits. No smoothing or confidence bands.\nSeed 19013001 only; six comparator runs are reused from experiment 03. Both gate decisions and LLM plans changed.\nThis is a development-case study, not independent evidence of generalization or a new PPO checkpoint.",
+    "png": "04_revised_human_case/figures/fig04_revised_human_single_scene.png"
+  },
+  {
+    "experiment": "05_ppo_training_and_negative_result",
+    "name": "fig05_training_diagnostics",
+    "caption": "Different training seeds and configurations; these are training diagnostics, not matched validation learning curves.\nFirst PPO recalibrated its value head after update 4; anchored PPO calibrated before training. Historical clip_fraction is omitted (threshold mismatch).",
+    "png": "05_ppo_training_and_negative_result/figures/fig05_training_diagnostics.png"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "input": "/Users/xiangjutao/Desktop/brain/output/forest_fire_request_20261109/\u68ee\u6797\u6251\u706b\u8c03\u5ea6\u4e0e\u901a\u5bfc\u968f\u52a8\u7ec4\u7f51\u667a\u80fd\u5e73\u53f0_\u9879\u76ee\u9700\u6c42\u8868.docx",
+  "fonts_by_char_count": {
+    "\u4eff\u5b8b_GB2312": 1629,
+    "\u5fae\u8f6f\u96c5\u9ed1": 63
+  },
+  "direct_run_formatting_runs": 35,
+  "direct_paragraph_formatting_paragraphs": 27,
+  "heading_like_paragraphs_not_heading_style": [],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "\u91cd\u70b9\u79d1\u6280\u8ba1\u5212\u9879\u76ee\u9700\u6c42\u8868",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "\u9700\u6c42\u540d\u79f0",
+        "style": "Normal"
+      },
+      {
+        "para_index": 6,
+        "text": "\u4e1a\u52a1\u9886\u57df",
+        "style": "Normal"
+      },
+      {
+        "para_index": 8,
+        "text": "\u9700\u6c42\u7c7b\u578b",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "\u91cd\u70b9\u79d1\u6280\u8ba1\u5212\u9879\u76ee\u9700\u6c42\u8868",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "run_text": "\u9700\u6c42\u540d\u79f0",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "\u68ee\u6797\u6251\u706b\u8c03\u5ea6\u4e0e\u901a\u5bfc\u968f\u52a8\u7ec4\u7f51\u667a\u80fd\u5e73\u53f0",
+        "style": "Table Text"
+      },
+      {
+        "para_index": 6,
+        "run_text": "\u4e1a\u52a1\u9886\u57df",
+        "style": "Normal"
+      },
+      {
+        "para_index": 7,
+        "run_text": "\u68ee\u6797\u9632\u706d\u706b\u4e0e\u5e94\u6025\u901a\u4fe1\u5bfc\u822a\u4fdd\u969c",
+        "style": "Table Text"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

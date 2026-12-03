@@ -1,0 +1,4 @@
+seed,cohort,policy_burned,reference_burned,burned_difference,burned_change_pct,coverage_difference_pp,exploration_difference_pp,fusion_difference_pp,request_difference,coverage_guardrail_pass
+19200003,new_development,448,451,-3,-0.6651884700665134,-2.649999999999997,2.4767833333333322,-0.08660833333332674,-1,True
+19200004,new_development,469,469,0,0.0,-3.7999999999999923,-0.3178499999999973,-2.0589249999999892,-1,True
+19030000,old_failure,588,592,-4,-0.6756756756756799,-3.7833333333333496,2.7275666666666587,-0.5278833333333455,-2,True

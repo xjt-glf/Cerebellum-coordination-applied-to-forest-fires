@@ -1,0 +1,19 @@
+{
+  "source": "/Users/xiangjutao/Desktop/brain/output/forest_fire_project_request_20261106/森林火场人机协同智能决策_重点科技计划项目需求表.docx",
+  "source_sha256": "d623524e99a26bfdef61ccde4fb107b9dfdd8671cdfc40887142590a48a850c5",
+  "output": "/Users/xiangjutao/Desktop/brain/output/forest_fire_project_request_20261106/森林火场人机协同_重点科技计划项目需求表_大小脑协同研究版.docx",
+  "output_sha256": "9913b5ef76edf7f39df148cdcbb9fa895b4123e7cfedcf3b91161fdd6eb24179",
+  "changed_parts": [
+    "word/document.xml"
+  ],
+  "characters_by_cell": [
+    24,
+    10,
+    8,
+    396,
+    390,
+    173,
+    187,
+    374
+  ]
+}

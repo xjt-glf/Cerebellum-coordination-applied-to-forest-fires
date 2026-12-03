@@ -1,0 +1,23 @@
+{
+  "foundation_document": "/Users/xiangjutao/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/wxid_hllq7hmfh08522_40e4/temp/drag/第三部分  申报单位研究基础.docx",
+  "foundation_document_sha256": "e71df972a653868dc4d9e063db670fc54fc8cc83de8786c084e8b2899cec2450",
+  "foundation_evidence": {
+    "platforms": "source rendered page 13",
+    "projects_and_counts": "pages 4 and 9",
+    "awards": "page 10",
+    "follow_person_network_and_equipment": "pages 10 and 11",
+    "forest_demonstrations": "page 7"
+  },
+  "external_sources": {
+    "FirstNet": "https://firstnet.gov/newsroom/blog/firstnet-deployables-provide-demand-coverage-public-safety",
+    "RESPOND-A": "https://cordis.europa.eu/project/id/883371",
+    "《关于加强极端场景应急通信能力建设的意见》": "https://sdca.miit.gov.cn/zwgk/zcwj/wjfb/art/2025/art_84ba5783df894978990c53708f998572.html"
+  },
+  "cross_check_award": "https://www.china-cic.cn/upload/202505/12/75de2c4fa0f44aeda07b02048f77786a.pdf",
+  "source_boundaries": [
+    "Foundation statistics are taken from the supplied proposal, not presented as a new institutional census.",
+    "No claims of international priority or superiority.",
+    "Navigation is proposed service scope; it is not claimed to have been measured in the existing forest-fire simulator.",
+    "Five percentage-point coverage and twenty-percent outage reduction are drafting targets, not completed results."
+  ]
+}

@@ -1,0 +1,5 @@
+seed,method,burned_cells,mean_exploration,mean_coverage,requests,adopted,rejected,first_adoption,max_request_gap,source
+19030000,Original stochastic verifier,772,0.6366175000000001,0.9781666666666669,12,6,6,138,69,/Users/xiangjutao/Desktop/brain/output/joint_control_revision_20261117/private/4c25fe5094
+19030000,Verifier argmax,691,0.5399461666666666,0.9618333333333333,13,13,0,21,68,/Users/xiangjutao/Desktop/brain/output/joint_control_ablation_20261117/private/4c25fe5094-verifier_argmax
+19030000,Accept all legal returns,691,0.5399461666666666,0.9618333333333333,13,13,0,21,68,/Users/xiangjutao/Desktop/brain/output/joint_control_ablation_20261117/private/4c25fe5094-accept_all
+19030000,Always request LLM,581,0.49002233333333334,0.9851666666666667,19,18,0,8,44,/Users/xiangjutao/Desktop/brain/output/joint_control_revision_20261117/private/874b69ea79

@@ -1,0 +1,7 @@
+seed,region,initial,reference,gate,delta,first_suppression_reference,first_suppression_gate
+19200008,South,90,158,213,55,232,435
+19200008,West,92,129,129,0,,
+19200008,North,100,156,143,-13,213,167
+19200009,Northeast,107,179,176,-3,335,254
+19200009,Southwest,101,169,155,-14,169,169
+19200009,Middle,100,183,201,18,197,316

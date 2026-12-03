@@ -1,0 +1,45 @@
+{
+  "fit_seeds": [
+    19020000,
+    19020001,
+    19020002,
+    19020003,
+    19020004,
+    19020005,
+    19020006,
+    19020007,
+    19020008,
+    19020009,
+    19020010,
+    19020011
+  ],
+  "selection_seeds": [
+    19020012,
+    19020013,
+    19020014,
+    19020015
+  ],
+  "fresh_test_seeds": [
+    19024003,
+    19024017,
+    19024041
+  ],
+  "source": "Only original 16 training scenes and original human-authored frozen plans",
+  "variants": [
+    "actual observed wait",
+    "counterfactual 5-step actual waiting",
+    "counterfactual 30-step actual waiting"
+  ],
+  "continuation": "Both actions: first 20 steps selected action, then same frozen RL every 20 steps until t=600",
+  "horizons": [
+    20,
+    80,
+    160,
+    "remaining episode"
+  ],
+  "feature_constraint": "request/arrival public state, plan, actual elapsed; no hidden state or return as input",
+  "method": "paired Monte Carlo action-value offline reinforcement learning, no teacher acceptance labels",
+  "historical_followup_used_for_fitting": false,
+  "selection": "Scene-disjoint last four original training seeds; fresh tests not used for weight or threshold selection",
+  "caveat": "A fixed RL continuation approximates future PPO/LLM decisions; fresh closed-loop testing remains necessary"
+}

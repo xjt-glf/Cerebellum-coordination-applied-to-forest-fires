@@ -1,0 +1,5 @@
+﻿panel,population,deliveries,no_observed_fire,three_plus_relays_no_fire,scout_orders_with_fire,scout_within_8_of_centroid,directional_person_orders_evaluable,chosen_edge_over_8_extra
+previous,all_ten,273,165,99,167,142,857,138
+previous,previous_seven_losses,182,112,62,96,79,586,114
+reviewed,all_ten,233,114,0,305,6,16,0
+reviewed,previous_seven_losses,156,65,0,231,6,3,0

@@ -1,0 +1,23 @@
+{
+  "runs": 21,
+  "physical_rows": 12600,
+  "public_frames": 260,
+  "requests": 238,
+  "accepted": 238,
+  "failures": 0,
+  "source_hashes_checked": 85,
+  "source_hash_mismatches": [],
+  "initial_state_matched": true,
+  "continuous_clock": true,
+  "all_delays_10": true,
+  "all_returns_accepted": true,
+  "metric_recomputed": true,
+  "all_trajectories_retained": true,
+  "full_replay": {
+    "runs": 21,
+    "physical_rows_exact": 12600,
+    "public_frames_exact": 260,
+    "cycles_exact": true,
+    "personnel_events_exact": true
+  }
+}

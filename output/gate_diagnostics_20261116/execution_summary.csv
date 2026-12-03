@@ -1,0 +1,3 @@
+mode,activated,coverage_fallback,fallback_fraction,fallback_before_logged_move_completion,median_lifetime_before_fallback,local_fallback,waiting_fallback,formal_fallback
+gate_validator,142,120,0.8450704225352113,108,26.0,58,25,37
+llm_old,304,68,0.2236842105263158,63,40.0,0,39,29

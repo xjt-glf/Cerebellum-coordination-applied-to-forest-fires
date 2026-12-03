@@ -1,0 +1,99 @@
+{
+  "losing_seeds": [
+    19030000,
+    19030001,
+    19030003,
+    19030004,
+    19030006,
+    19030007,
+    19030008,
+    19030009
+  ],
+  "original_replays": 10,
+  "original_replay_steps": 6000,
+  "intervention_rollouts": 188,
+  "intervention_summary": [
+    {
+      "experiment": "verifier_veto",
+      "pairs": 2,
+      "mean_delta": 1.5,
+      "better": 1,
+      "tie": 0,
+      "worse": 1
+    },
+    {
+      "experiment": "waiting_strategy",
+      "pairs": 42,
+      "mean_delta": 0.09523809523809523,
+      "better": 3,
+      "tie": 35,
+      "worse": 4
+    },
+    {
+      "experiment": "post_formal_handover",
+      "pairs": 50,
+      "mean_delta": -0.18,
+      "better": 7,
+      "tie": 40,
+      "worse": 3
+    }
+  ],
+  "execution_summary": [
+    {
+      "mode": "gate_validator",
+      "activated": 142,
+      "coverage_fallback": 120,
+      "fallback_fraction": 0.8450704225352113,
+      "fallback_before_logged_move_completion": 108,
+      "median_lifetime_before_fallback": 26.0,
+      "local_fallback": 58,
+      "waiting_fallback": 25,
+      "formal_fallback": 37
+    },
+    {
+      "mode": "llm_old",
+      "activated": 304,
+      "coverage_fallback": 68,
+      "fallback_fraction": 0.2236842105263158,
+      "fallback_before_logged_move_completion": 63,
+      "median_lifetime_before_fallback": 40.0,
+      "local_fallback": 0,
+      "waiting_fallback": 39,
+      "formal_fallback": 29
+    }
+  ],
+  "queue_probe_states": 271,
+  "queue_probability_mean_delta": -0.0839676676366162,
+  "queue_decision_flips": 20,
+  "development_results": [
+    {
+      "seed": 19030001,
+      "original_gate": 603,
+      "candidate": 505,
+      "always_llm": 488,
+      "candidate_minus_original": -98,
+      "old_requests": 3,
+      "new_requests": 11,
+      "adopted": 9,
+      "rejected": 2,
+      "mean_exploration": 0.63363,
+      "mean_coverage": 0.8876666666666665,
+      "fusion": 0.7606483333333333
+    },
+    {
+      "seed": 19030008,
+      "original_gate": 479,
+      "candidate": 496,
+      "always_llm": 431,
+      "candidate_minus_original": 17,
+      "old_requests": 2,
+      "new_requests": 9,
+      "adopted": 8,
+      "rejected": 1,
+      "mean_exploration": 0.5790998333333334,
+      "mean_coverage": 0.9561666666666667,
+      "fusion": 0.76763325
+    }
+  ],
+  "waypoint_coordinates_missing": true
+}

@@ -1,0 +1,5 @@
+seed,actions_L_QH_QR,mode_QH,legal_QH,gate_minus_always_every_100_steps,policy_first_adopt,policy_adopted,policy_max_gap_including_endpoints,policy_timeouts,reference_first_adopt,reference_adopted,reference_max_gap_including_endpoints,reference_timeouts
+19220409,"[10, 5, 6]",15,20,"[1, 5, 3, 21, 21, 18]",66,10,102,0,48,16,72,0
+19220410,"[4, 10, 6]",16,19,"[0, 1, 9, 33, 37, 37]",10,16,69,0,10,19,53,0
+19220411,"[8, 5, 7]",17,19,"[0, 2, -9, -22, -21, -18]",12,11,113,0,12,9,111,4
+19220412,"[6, 8, 3]",11,16,"[0, 12, 17, 23, 17, 10]",51,7,129,3,15,13,90,1

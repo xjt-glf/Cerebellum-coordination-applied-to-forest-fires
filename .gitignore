@@ -8,3 +8,8 @@ __pycache__/
 .env.*
 !.env.example
 node_modules/
+# Also ignore local dependency symlinks named node_modules.
+node_modules
+# Office editor lock files.
+.~*
+~$*

@@ -1,0 +1,110 @@
+[
+  {
+    "part": "[Content_Types].xml",
+    "size": 1564,
+    "sha256": "ec69de3eb5b43ef1d9462f3ba79faa4f2a9875cd094e5e7ea3be67e527897c8d",
+    "role": "preserve-only"
+  },
+  {
+    "part": "_rels/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "preserve-only"
+  },
+  {
+    "part": "_rels/.rels",
+    "size": 737,
+    "sha256": "514e1846381cb6bcfff105a4b0a17d666cf0ed1f0c120bff73b82226ab7ed977",
+    "role": "preserve-only"
+  },
+  {
+    "part": "docProps/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "preserve-only"
+  },
+  {
+    "part": "docProps/app.xml",
+    "size": 625,
+    "sha256": "b246488136a728f86551f7166a41ff25594e76b71617ef2cd52139db3228a9c1",
+    "role": "preserve-only"
+  },
+  {
+    "part": "docProps/core.xml",
+    "size": 639,
+    "sha256": "4b8075233cf60c6e4eaf9e5f585cead241c7d59e9254da0fd4e682c52f9a1107",
+    "role": "preserve-only"
+  },
+  {
+    "part": "docProps/custom.xml",
+    "size": 529,
+    "sha256": "d48da81b04c0e253ad31f8217e5cffb59c7ed5e66f227152385da898b3b96afd",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/_rels/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/_rels/document.xml.rels",
+    "size": 944,
+    "sha256": "7a3b2bb000dbc8e3b725f9e1e882e325583607993d91a7f40d6c63aaae925ce7",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/document.xml",
+    "size": 30586,
+    "sha256": "9aea430dbe3f66ceb9f7809056e4502d1b21d1174926e617a1961ddddde81a0c",
+    "role": "editable content and row flow"
+  },
+  {
+    "part": "word/endnotes.xml",
+    "size": 1596,
+    "sha256": "0bb3317d3770f08a4713efc1ec7e2cd753cfbe7b8d4e5eebfd957501cd005ec9",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/fontTable.xml",
+    "size": 3310,
+    "sha256": "5b8b810e4e41473d11406e76bdb2117fac59a617e0b54e2eb964c574850dc862",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/footnotes.xml",
+    "size": 1602,
+    "sha256": "abb381826c731c13b7c06787e51749a7b4d46c2a4586688b820d3aca61260730",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/settings.xml",
+    "size": 2820,
+    "sha256": "5cf1d3af95c05e11c89d4a01e8231544571335cfce0f3be3a001b892e583675f",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/styles.xml",
+    "size": 27341,
+    "sha256": "e6161ac6e2ce7747f536a20559d9346821ffe0a75934b69b8e13d4c8cb68d822",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/theme/",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "preserve-only"
+  },
+  {
+    "part": "word/theme/theme1.xml",
+    "size": 6331,
+    "sha256": "2d0a537fb4385187eea1c9cc3edb792ecb1b00a850a7ecb7a3c77e5ab0802957",
+    "role": "preserve-only"
+  }
+]

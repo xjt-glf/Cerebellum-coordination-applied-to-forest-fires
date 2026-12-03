@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-08",
+  "method": "Visual inspection of all 13 PNG plots; PDF and SVG exported from the same Matplotlib figures.",
+  "status": "passed",
+  "repairs": [
+    "Separated the single-scene legend from subplot titles and increased footer space.",
+    "Added headroom above 100% to keep top-boundary curves and markers visible.",
+    "Escaped planner-version underscores in LaTeX table text."
+  ],
+  "checks": [
+    "Legend labels and series correspondence",
+    "Scenario labels, units and physical time axes",
+    "Visible notes and readable labels",
+    "Consistent policy colors, line styles and marker shapes",
+    "No smoothing, fabricated intervals or pooled cross-version means"
+  ],
+  "original_source_files_unchanged": 252,
+  "figures": [
+    {
+      "png": "01_llm_planning_and_delay/figures/fig01_four_arm_3x3.png",
+      "sha256": "a28567c2ec42266ea0044201a8a2a2d0f0822b0626f4276c0be8635ee4e1477e"
+    },
+    {
+      "png": "01_llm_planning_and_delay/figures/fig01b_v2_two_scenes.png",
+      "sha256": "4c611a5fdf5aa70c6484031fe1750241728009c80fb473abb834364e95923f9f"
+    },
+    {
+      "png": "01_llm_planning_and_delay/figures/fig01c_feedback_revision.png",
+      "sha256": "35a310d147967ff5c5fa0dbda9cdf0216d98e6df1e774d1e80a67014517f3c39"
+    },
+    {
+      "png": "01_llm_planning_and_delay/figures/fig01d_original_v1_all_scenes.png",
+      "sha256": "c643a0a11cd6cfbddb5f34bcded635d0eced1cfdcecd6f4512f4b9f883070c23"
+    },
+    {
+      "png": "01_llm_planning_and_delay/figures/fig01e_coverage_sensitivity.png",
+      "sha256": "3b96b5036cb3c82d5db4142ccb5605e05dcdd1841f79963d379d6e5c552389f8"
+    },
+    {
+      "png": "02_human_gate_fixed_delay/figures/fig02_trajectories_3x3.png",
+      "sha256": "16d9661dae03d60287c463aa60dd00cf2613741f95749b91e0d2b1a17a984d07"
+    },
+    {
+      "png": "02_human_gate_fixed_delay/figures/fig02_mean_outcomes_and_requests.png",
+      "sha256": "cd03782703c2b039ad4ef775b525abac5907e79e4fc9245e0a24528c1ac2c43c"
+    },
+    {
+      "png": "03_ppo_gate_variable_delay/figures/fig03_trajectories_3x3.png",
+      "sha256": "a004e3ef26a18bcc1e2220c94188541da78fddf2ae13ea47f355976c810d4cb9"
+    },
+    {
+      "png": "03_ppo_gate_variable_delay/figures/fig03_mean_outcomes_and_requests.png",
+      "sha256": "bd7d1a545fd9fe6b4b70554e6a114d031511aff13bbaee8334d8f8ab1ee98512"
+    },
+    {
+      "png": "05_ppo_training_and_negative_result/figures/fig05b_trajectories_3x3.png",
+      "sha256": "fca1aaecbba348258393a7d3c4fe3890fb15446818e8709b896e36366d742959"
+    },
+    {
+      "png": "05_ppo_training_and_negative_result/figures/fig05b_mean_outcomes_and_requests.png",
+      "sha256": "49600cec7d412724f2f500f1512b8428c2ab7f8311ffe9b893fceebc0fe73780"
+    },
+    {
+      "png": "04_revised_human_case/figures/fig04_revised_human_single_scene.png",
+      "sha256": "122beeb939f01111b896d6822d99695ad72ac498d733d3efc3e742ca7871c324"
+    },
+    {
+      "png": "05_ppo_training_and_negative_result/figures/fig05_training_diagnostics.png",
+      "sha256": "134408f8fadd338ed0297f0d9ad18cd8d49575d55581d4ca2574a7de57378689"
+    }
+  ]
+}

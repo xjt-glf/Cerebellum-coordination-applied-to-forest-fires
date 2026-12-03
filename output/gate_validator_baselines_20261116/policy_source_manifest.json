@@ -1,0 +1,12 @@
+{
+  "scope": "Existing policy and timing implementations reused unchanged throughout this evaluation; UI/audit helpers are separate.",
+  "files": {
+    "workspace_snapshot/experiments/mac_gate/run.py": "63f1e3f9acfbf8c85f45c78340057bffc006d2f8d65d5b402be70b71e1fe9b56",
+    "workspace_snapshot/experiments/mac_gate/runtime.py": "c5408261c2b77ca19831b029eb5b44fc01bcb11a6c3760473dfffc0352090358",
+    "workspace_snapshot/experiments/mac_gate/latency.py": "a201b4b796c3ab7c17b3cdb6dcd81eff431dcc0c23c3cfa4e6c539e557f6b9cb",
+    "workspace_snapshot/experiments/mac_gate/model.py": "40497a54df2a7d17d5c990c8247888a149e0b443b3349c04e246a86c5fba461f",
+    "workspace_snapshot/experiments/command_validator/followup.py": "51cdf2b559f6a1df6a6096b356981364a177c9c1033ea74a6226ecc123240df6",
+    "workspace_snapshot/experiments/command_validator/runner.py": "de5fe1c2078392ff31e8993f8e7b7e58ccb869086975455d40c27f7e050123c0",
+    "workspace_snapshot/experiments/command_validator/model.py": "a10bb6ae56644d09dcf96f73eeebb9fd9e4a288b6aeaf12ece1fe2240bea8753"
+  }
+}

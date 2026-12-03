@@ -1,0 +1,110 @@
+--- /Users/xiangjutao/.codex/visualizations/2026/11/04/01a1a53c-ddbe-7f23-8087-36f0fb0f1b84/fork_experiment/project/Env/低层环境.py	2026-11-04 21:38:05
++++ /Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/project/Env/低层环境.py	2026-11-05 12:37:32
+@@ -993,6 +993,8 @@
+ 
+ 
+     def write_local_fire_to_uav_map(self, uav):
++        if uav.e <= 0:
++            return
+         r = int(self.sense_radius)
+         x, y = uav.x, uav.y
+         H, W = self.grid["burning_state"].shape
+@@ -1676,13 +1678,14 @@
+         规划（一次性给出所有无人机的任务与目标），共享观测才与之自洽。
+         置为 False 时退回原来的"距离 <= radius 才交换"的部分可通信模型。
+         """
+-        if not self.uavs:
++        live_uavs = [u for u in self.uavs if u.e > 0]
++        if not live_uavs:
+             return
+         if getattr(self, "share_all_observations", True):
+-            team = self.uavs[0].map_info.copy()
+-            for uav in self.uavs[1:]:
++            team = live_uavs[0].map_info.copy()
++            for uav in live_uavs[1:]:
+                 np.maximum(team, uav.map_info, out=team)
+-            for uav in self.uavs:
++            for uav in live_uavs:
+                 uav.map_info[...] = team
+             self.team_map_info = team
+             return
+@@ -1691,10 +1694,10 @@
+         r2 = radius * radius
+ 
+         # 复制一份地图，避免就地更新带来的顺序依赖
+-        maps = [uav.map_info.copy() for uav in self.uavs]
+-        positions = [(float(u.x), float(u.y)) for u in self.uavs]
++        maps = [uav.map_info.copy() for uav in live_uavs]
++        positions = [(float(u.x), float(u.y)) for u in live_uavs]
+ 
+-        n = len(self.uavs)
++        n = len(live_uavs)
+         for i in range(n):
+             xi, yi = positions[i]
+             for j in range(i + 1, n):
+@@ -1706,7 +1709,7 @@
+                     maps[i][...] = fused
+                     maps[j][...] = fused
+ 
+-        for uav, m in zip(self.uavs, maps):
++        for uav, m in zip(live_uavs, maps):
+             uav.map_info[...] = m
+ 
+     def update_communication_coverage(self):
+@@ -1751,6 +1754,8 @@
+             #    于是火势地图传不过去；而人员拿不到火情就不会离开基站 —— 死锁。
+             #    是否"被覆盖"和"能不能收到无人机的地图"是两件事。
+             for uav_idx, uav in enumerate(self.uavs):
++                if uav.e <= 0:
++                    continue
+                 ux, uy = uav.x, uav.y
+                 dist_sq = (rx - ux) ** 2 + (ry - uy) ** 2
+                 if dist_sq <= R_comm_sq:
+@@ -1774,17 +1779,18 @@
+         
+         # UAVs share their maps without distance limits. Person-UAV exchange
+         # requires coverage; person-person exchange requires distance strictly <10.
+-        if self.uavs:
+-            team = np.maximum.reduce([u.map_info for u in self.uavs])
++        live_uavs = [u for u in self.uavs if u.e > 0]
++        if live_uavs:
++            team = np.maximum.reduce([u.map_info for u in live_uavs])
+             for person in self.rescuers:
+-                for uav in self.uavs:
++                for uav in live_uavs:
+                     if (person.x-uav.x)**2 + (person.y-uav.y)**2 <= R_comm_sq:
+                         team = np.maximum(team, person.map_info)
+                         break
+-            for uav in self.uavs:
++            for uav in live_uavs:
+                 uav.map_info[...] = team
+             for person in self.rescuers:
+-                if any((person.x-u.x)**2 + (person.y-u.y)**2 <= R_comm_sq for u in self.uavs):
++                if any((person.x-u.x)**2 + (person.y-u.y)**2 <= R_comm_sq for u in live_uavs):
+                     person.map_info[...] = np.maximum(person.map_info, team)
+         original = [p.map_info.copy() for p in self.rescuers]
+         for i, person in enumerate(self.rescuers):
+@@ -1808,6 +1814,9 @@
+         self.cur_max_AoI = int(max_aoi)
+         if self.max_AoI < max_aoi:
+             self.max_AoI = max_aoi
++        callback = getattr(self, "_telemetry_callback", None)
++        if callback is not None:
++            callback()
+ 
+     def _compute_target_score(self, candidate_point, rescuer_pos, point_type, chosen_points):
+         """
+@@ -1921,7 +1930,12 @@
+         # 1. 将所有救援人员的列表打乱随机排序
+         import random
+         rescuers_shuffled = self.rescuers.copy()
+-        random.shuffle(rescuers_shuffled)
++        if hasattr(self, "_experiment_scene_seed"):
++            import hashlib
++            rescuers_shuffled.sort(key=lambda r: hashlib.sha256(
++                f"{self._experiment_scene_seed}:{self.fire_update_counter}:{r.rescuer_id}".encode()).digest())
++        else:
++            random.shuffle(rescuers_shuffled)
+         
+         # 2. 按顺序依次为每个人分配目标点
+         chosen_points = []  # 记录已经被选中的目标点

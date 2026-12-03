@@ -1,0 +1,108 @@
+{
+  "train_seeds": [
+    19040000,
+    19040001,
+    19040002,
+    19040003,
+    19040004,
+    19040005,
+    19040006,
+    19040007,
+    19040008,
+    19040009,
+    19040010,
+    19040011,
+    19040012,
+    19040013,
+    19040014,
+    19040015
+  ],
+  "validation_seeds": [
+    19041000,
+    19041001
+  ],
+  "test_seeds": [
+    19042000,
+    19042001,
+    19042002
+  ],
+  "horizon": 600,
+  "batch_episodes": 2,
+  "planned_updates": 8,
+  "gate_dim": 1021,
+  "validator_dim": 3693,
+  "gate": "PPO request/local; no heuristic triggers",
+  "validator": "PPO whole-plan accept/reject; no rule overrides",
+  "gate_action_interval": 5,
+  "formal_window": 20,
+  "timeout": 40,
+  "reward": "-new_burn/100 + .025*(coverage+exploration)/600 - .5*new_depletion - .05*long_disconnect_fraction/600",
+  "request_cost": 0.0001,
+  "training": "joint on-policy full-episode PPO; no imitation labels; no artificial RL-only continuation labels",
+  "optimizer": {
+    "type": "Adam",
+    "lr": 0.0003,
+    "epochs": 12,
+    "clip": 0.15,
+    "kl_stop": 0.025,
+    "entropy": 0.015,
+    "value_coefficient": 0.5,
+    "max_grad_norm": 0.5,
+    "gamma_physical": 1,
+    "gae_lambda_physical": 0.997
+  },
+  "inference": "seeded categorical at training and frozen evaluation, without argmax conversion",
+  "environment_version": "joint_control_v3_completion_progress_causal_telemetry",
+  "latency": "unchanged synthetic variable distance/queue/server latency",
+  "comparator": "Always request LLM, keep valid old assignments while waiting, accept legal successful returns",
+  "planner": "Same in-session assistant, public immutable requests, full UAV and personnel plans, equal effort",
+  "source_sha256": {
+    "workspace_snapshot/experiments/joint_control/execution.py": "f7541f725a7b6735244f4587d25b4b6ae949a6b0478ef808234ecdf9a709ed65",
+    "workspace_snapshot/experiments/joint_control/models.py": "e6c4333dae23a5aad3e004b68d8be96fc4ae566495e21648d1bc8e284a91537b",
+    "workspace_snapshot/experiments/joint_control/__init__.py": "648eae39af4d292e4e4bf9ce225ed57869d27c7330f46145e4e4f47b82a2bd2d",
+    "workspace_snapshot/experiments/joint_control/test_joint_control.py": "a06faca4278c806beac712d12e21f97581f762e31767ab8d5796a3f746f7aa58",
+    "workspace_snapshot/experiments/joint_control/train.py": "1974f6c8e2482150f1ff3b2473e94f1f38944d1a460f0af470842bcae3d36bdd"
+  },
+  "runtime_manifest_sha256": "27657a507bbf3a985c93471dac65d7e3f2a8e73830b7851e960fd6e524bd100e",
+  "exclusions": [],
+  "test_selection": "Three consecutive new seeds fixed before training; retain every result",
+  "limitations": [
+    "single training initialization",
+    "three test scenes",
+    "legacy lowlevel privileged inputs unchanged",
+    "common initial RNG is not an action-independent event tape",
+    "assistant planner not independently blinded",
+    "5-step free gate checks, not every physical step; formal 20-step lock shared with comparator"
+  ],
+  "source_revisions": [
+    {
+      "path": "workspace_snapshot/experiments/joint_control/execution.py",
+      "old": "7d2becedf3d99dae1bd1eb502239fe23782d5f0de54db2e10e744c621874da21",
+      "new": "f7541f725a7b6735244f4587d25b4b6ae949a6b0478ef808234ecdf9a709ed65",
+      "reason": "Bounded reacquisition toward last public position; complete existing prefix unchanged",
+      "prefix_replay": [
+        {
+          "seed": 19040000,
+          "t": 137,
+          "state_sha": "2653b62416ed2f6c1eb02ba6461b98c00123a02e8ada404be040b4556e166687",
+          "exact": true
+        },
+        {
+          "seed": 19040001,
+          "t": 226,
+          "state_sha": "5b7f5248fb9b4e8819569bb040e04fb7d8ad2e1433e1ba0aa11688ec1c61ff56",
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "effective_evaluation": {
+    "new_test_seeds": [
+      19042000
+    ],
+    "known_failure_regression_seeds": [
+      19030001
+    ],
+    "validation": "interrupted by user budget reduction; retained archive; no checkpoint selection"
+  }
+}

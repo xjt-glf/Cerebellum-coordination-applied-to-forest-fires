@@ -1,0 +1,234 @@
+{
+  "method": "behavior cloning; not PPO",
+  "epochs_run": 155,
+  "best_epoch": 95,
+  "learning_rate": 0.0003,
+  "validation_early_stopping": true,
+  "history": [
+    {
+      "epoch": 5,
+      "train_loss": 0.6909646987915039,
+      "validation_loss": 0.6908994317054749,
+      "validation_accuracy": 0.5416666865348816
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6885002851486206,
+      "validation_loss": 0.6884079575538635,
+      "validation_accuracy": 0.5416666865348816
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.6858409643173218,
+      "validation_loss": 0.685662031173706,
+      "validation_accuracy": 0.5416666865348816
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.6818109154701233,
+      "validation_loss": 0.6811671853065491,
+      "validation_accuracy": 0.5416666865348816
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.6748672127723694,
+      "validation_loss": 0.6734839081764221,
+      "validation_accuracy": 0.4583333432674408
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.6650465726852417,
+      "validation_loss": 0.6623072028160095,
+      "validation_accuracy": 0.5833333134651184
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.6514614820480347,
+      "validation_loss": 0.6470205783843994,
+      "validation_accuracy": 0.5833333134651184
+    },
+    {
+      "epoch": 40,
+      "train_loss": 0.6354390978813171,
+      "validation_loss": 0.6287897825241089,
+      "validation_accuracy": 0.5833333134651184
+    },
+    {
+      "epoch": 45,
+      "train_loss": 0.6174893379211426,
+      "validation_loss": 0.6101022362709045,
+      "validation_accuracy": 0.625
+    },
+    {
+      "epoch": 50,
+      "train_loss": 0.5965666174888611,
+      "validation_loss": 0.5903194546699524,
+      "validation_accuracy": 0.625
+    },
+    {
+      "epoch": 55,
+      "train_loss": 0.5710862278938293,
+      "validation_loss": 0.5716753005981445,
+      "validation_accuracy": 0.625
+    },
+    {
+      "epoch": 60,
+      "train_loss": 0.5401396751403809,
+      "validation_loss": 0.5544705986976624,
+      "validation_accuracy": 0.6666666865348816
+    },
+    {
+      "epoch": 65,
+      "train_loss": 0.5045708417892456,
+      "validation_loss": 0.5415802001953125,
+      "validation_accuracy": 0.75
+    },
+    {
+      "epoch": 70,
+      "train_loss": 0.4676940143108368,
+      "validation_loss": 0.5343164205551147,
+      "validation_accuracy": 0.75
+    },
+    {
+      "epoch": 75,
+      "train_loss": 0.43031156063079834,
+      "validation_loss": 0.519520103931427,
+      "validation_accuracy": 0.75
+    },
+    {
+      "epoch": 80,
+      "train_loss": 0.39177656173706055,
+      "validation_loss": 0.49741849303245544,
+      "validation_accuracy": 0.7916666865348816
+    },
+    {
+      "epoch": 85,
+      "train_loss": 0.3545168340206146,
+      "validation_loss": 0.48834359645843506,
+      "validation_accuracy": 0.7916666865348816
+    },
+    {
+      "epoch": 90,
+      "train_loss": 0.3196027874946594,
+      "validation_loss": 0.4909941256046295,
+      "validation_accuracy": 0.7916666865348816
+    },
+    {
+      "epoch": 95,
+      "train_loss": 0.2873254716396332,
+      "validation_loss": 0.47257688641548157,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 100,
+      "train_loss": 0.2575303018093109,
+      "validation_loss": 0.48819366097450256,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 105,
+      "train_loss": 0.22999030351638794,
+      "validation_loss": 0.4901513159275055,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 110,
+      "train_loss": 0.20432071387767792,
+      "validation_loss": 0.5026422142982483,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 115,
+      "train_loss": 0.18043462932109833,
+      "validation_loss": 0.5198677778244019,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 120,
+      "train_loss": 0.15859445929527283,
+      "validation_loss": 0.5327706933021545,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 125,
+      "train_loss": 0.1388123333454132,
+      "validation_loss": 0.5443264245986938,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 130,
+      "train_loss": 0.12152493000030518,
+      "validation_loss": 0.5652730464935303,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 135,
+      "train_loss": 0.10613063722848892,
+      "validation_loss": 0.5788179636001587,
+      "validation_accuracy": 0.875
+    },
+    {
+      "epoch": 140,
+      "train_loss": 0.09301122277975082,
+      "validation_loss": 0.5914495587348938,
+      "validation_accuracy": 0.875
+    },
+    {
+      "epoch": 145,
+      "train_loss": 0.0817863941192627,
+      "validation_loss": 0.6084789633750916,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 150,
+      "train_loss": 0.07204533368349075,
+      "validation_loss": 0.6310319304466248,
+      "validation_accuracy": 0.8333333134651184
+    },
+    {
+      "epoch": 155,
+      "train_loss": 0.06379666179418564,
+      "validation_loss": 0.654553234577179,
+      "validation_accuracy": 0.8333333134651184
+    }
+  ],
+  "train_seeds": [
+    19006000,
+    19006002,
+    19006003,
+    19006004,
+    19006005,
+    19006006
+  ],
+  "validation_seed": 19006001,
+  "validation_partial": false,
+  "training": {
+    "n": 142,
+    "accuracy": 0.9014084339141846,
+    "labels": {
+      "0": 77,
+      "1": 65
+    },
+    "predictions": {
+      "0": 81,
+      "1": 61
+    },
+    "request_probability_min": 0.021915726363658905,
+    "request_probability_max": 0.9850142598152161
+  },
+  "validation": {
+    "n": 24,
+    "accuracy": 0.8333333134651184,
+    "labels": {
+      "0": 13,
+      "1": 11
+    },
+    "predictions": {
+      "0": 17,
+      "1": 7
+    },
+    "request_probability_min": 0.02131669968366623,
+    "request_probability_max": 0.9479443430900574
+  },
+  "caveat": "Provisional early fit; validation contains one correlated trajectory; no claims of learned delay tradeoff or deployment readiness."
+}

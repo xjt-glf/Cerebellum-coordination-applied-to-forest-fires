@@ -1,0 +1,4326 @@
+[
+  {
+    "name": "text_1",
+    "geometry": "textbox",
+    "position": {
+      "left": 30,
+      "top": 15,
+      "width": 1100,
+      "height": 43
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "(a) 可变延迟下的大小脑协同闭环",
+    "style": {
+      "fontSize": 30,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_2",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1370,
+      "top": 28,
+      "width": 25,
+      "height": 20
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_3",
+    "geometry": "textbox",
+    "position": {
+      "left": 1407,
+      "top": 20,
+      "width": 130,
+      "height": 36
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "现有模块",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_4",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1550,
+      "top": 28,
+      "width": 25,
+      "height": 20
+    },
+    "borderRadius": 8,
+    "fill": "#fff7ec",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "dashed"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_5",
+    "geometry": "textbox",
+    "position": {
+      "left": 1587,
+      "top": 20,
+      "width": 130,
+      "height": 36
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "拟议模块",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_6",
+    "geometry": "textbox",
+    "position": {
+      "left": 1750,
+      "top": 20,
+      "width": 220,
+      "height": 36
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "连线表示整体设计",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_7",
+    "geometry": "roundRect",
+    "position": {
+      "left": 30,
+      "top": 85,
+      "width": 260,
+      "height": 280
+    },
+    "borderRadius": 8,
+    "fill": "#f5f7f8",
+    "line": {
+      "fill": "#233747",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_8",
+    "geometry": "textbox",
+    "position": {
+      "left": 48,
+      "top": 97,
+      "width": 224,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "动态森林火场",
+    "style": {
+      "fontSize": 26,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "kind": "image",
+    "path": "/Users/xiangjutao/Desktop/brain/output/paper_framework_20261110/source_map.png",
+    "position": {
+      "left": 48,
+      "top": 153,
+      "width": 224,
+      "height": 149
+    },
+    "fit": "contain"
+  },
+  {
+    "name": "text_9",
+    "geometry": "textbox",
+    "position": {
+      "left": 45,
+      "top": 318,
+      "width": 235,
+      "height": 32
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "火势 · 通信 · 能量 · 灭火",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_10",
+    "geometry": "roundRect",
+    "position": {
+      "left": 30,
+      "top": 410,
+      "width": 260,
+      "height": 300
+    },
+    "borderRadius": 8,
+    "fill": "#f5f7f8",
+    "line": {
+      "fill": "#233747",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_11",
+    "geometry": "textbox",
+    "position": {
+      "left": 48,
+      "top": 422,
+      "width": 224,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "公共观测与执行反馈",
+    "style": {
+      "fontSize": 26,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_12",
+    "geometry": "textbox",
+    "position": {
+      "left": 48,
+      "top": 466,
+      "width": 225,
+      "height": 34
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "已知火图 / 未知区域",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_13",
+    "geometry": "textbox",
+    "position": {
+      "left": 48,
+      "top": 510,
+      "width": 225,
+      "height": 34
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "UAV 位置 / 能量余量",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_14",
+    "geometry": "textbox",
+    "position": {
+      "left": 48,
+      "top": 554,
+      "width": 225,
+      "height": 34
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "人员覆盖 / 信息年龄",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_15",
+    "geometry": "textbox",
+    "position": {
+      "left": 48,
+      "top": 598,
+      "width": 225,
+      "height": 34
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "目标进展 / 阻塞 / 过期",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_16",
+    "geometry": "textbox",
+    "position": {
+      "left": 48,
+      "top": 642,
+      "width": 225,
+      "height": 34
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "公共状态  oₜ",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_17",
+    "kind": "straight",
+    "position": {
+      "left": 137.5,
+      "top": 387.5,
+      "width": 45,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "box_18",
+    "geometry": "roundRect",
+    "position": {
+      "left": 335,
+      "top": 85,
+      "width": 330,
+      "height": 280
+    },
+    "borderRadius": 8,
+    "fill": "#fff7ec",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "dashed"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_19",
+    "geometry": "textbox",
+    "position": {
+      "left": 353,
+      "top": 97,
+      "width": 294,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "延迟感知三动作门控",
+    "style": {
+      "fontSize": 26,
+      "typeface": "PingFang SC",
+      "color": "#bc7736",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_20",
+    "geometry": "textbox",
+    "position": {
+      "left": 353,
+      "top": 137,
+      "width": 294,
+      "height": 28
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "正式执行窗口结束时决策",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_21",
+    "geometry": "roundRect",
+    "position": {
+      "left": 352,
+      "top": 170,
+      "width": 296,
+      "height": 48
+    },
+    "borderRadius": 8,
+    "fill": "#ffffff",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_22",
+    "geometry": "textbox",
+    "position": {
+      "left": 359,
+      "top": 174,
+      "width": 282,
+      "height": 40
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "输入：预估延迟 D̂ + 当前状态",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_23",
+    "geometry": "textbox",
+    "position": {
+      "left": 355,
+      "top": 232,
+      "width": 290,
+      "height": 31
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "L    本地 RL 执行 20 步",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#38887c",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_24",
+    "geometry": "textbox",
+    "position": {
+      "left": 355,
+      "top": 271,
+      "width": 295,
+      "height": 31
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "QH  请求 LLM，等待沿用旧计划",
+    "style": {
+      "fontSize": 18.5,
+      "typeface": "PingFang SC",
+      "color": "#bc7736",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_25",
+    "geometry": "textbox",
+    "position": {
+      "left": 355,
+      "top": 310,
+      "width": 295,
+      "height": 31
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "QR  请求 LLM，等待使用本地 RL",
+    "style": {
+      "fontSize": 18.5,
+      "typeface": "PingFang SC",
+      "color": "#bc7736",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_26",
+    "geometry": "roundRect",
+    "position": {
+      "left": 720,
+      "top": 85,
+      "width": 590,
+      "height": 280
+    },
+    "borderRadius": 8,
+    "fill": "#edf4fa",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_27",
+    "geometry": "textbox",
+    "position": {
+      "left": 738,
+      "top": 97,
+      "width": 554,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "大脑：大模型联合规划",
+    "style": {
+      "fontSize": 26,
+      "typeface": "PingFang SC",
+      "color": "#386c98",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_28",
+    "geometry": "textbox",
+    "position": {
+      "left": 738,
+      "top": 137,
+      "width": 554,
+      "height": 28
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "请求时刻冻结观测 + 执行约束 + 近期反馈",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_29",
+    "geometry": "roundRect",
+    "position": {
+      "left": 740,
+      "top": 180,
+      "width": 165,
+      "height": 76
+    },
+    "borderRadius": 8,
+    "fill": "#ffffff",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_30",
+    "geometry": "textbox",
+    "position": {
+      "left": 747,
+      "top": 184,
+      "width": 151,
+      "height": 68
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "态势理解\n约束分析",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_31",
+    "geometry": "roundRect",
+    "position": {
+      "left": 931,
+      "top": 180,
+      "width": 165,
+      "height": 76
+    },
+    "borderRadius": 8,
+    "fill": "#ffffff",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_32",
+    "geometry": "textbox",
+    "position": {
+      "left": 938,
+      "top": 184,
+      "width": 151,
+      "height": 68
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "任务分配\n目标建议",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_33",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1122,
+      "top": 180,
+      "width": 168,
+      "height": 76
+    },
+    "borderRadius": 8,
+    "fill": "#ffffff",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_34",
+    "geometry": "textbox",
+    "position": {
+      "left": 1129,
+      "top": 184,
+      "width": 154,
+      "height": 68
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "联合计划\n结构化输出",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_35",
+    "kind": "straight",
+    "position": {
+      "left": 905,
+      "top": 218,
+      "width": 26,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#386c98",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_36",
+    "kind": "straight",
+    "position": {
+      "left": 1096,
+      "top": 218,
+      "width": 26,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#386c98",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_37",
+    "geometry": "textbox",
+    "position": {
+      "left": 742,
+      "top": 278,
+      "width": 540,
+      "height": 30
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "UAV：任务标签 + 目标建议",
+    "style": {
+      "fontSize": 22,
+      "typeface": "PingFang SC",
+      "color": "#386c98",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_38",
+    "geometry": "textbox",
+    "position": {
+      "left": 742,
+      "top": 315,
+      "width": 540,
+      "height": 30
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "人员：作业点 / 移动 / 灭火等联合指令",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#386c98",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_39",
+    "kind": "straight",
+    "position": {
+      "left": 665,
+      "top": 140,
+      "width": 55,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_40",
+    "geometry": "textbox",
+    "position": {
+      "left": 667,
+      "top": 102,
+      "width": 52,
+      "height": 30
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "请求",
+    "style": {
+      "fontSize": 17,
+      "typeface": "PingFang SC",
+      "color": "#bc7736",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_41",
+    "geometry": "roundRect",
+    "position": {
+      "left": 335,
+      "top": 432,
+      "width": 530,
+      "height": 278
+    },
+    "borderRadius": 8,
+    "fill": "#edf7f3",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_42",
+    "geometry": "textbox",
+    "position": {
+      "left": 353,
+      "top": 444,
+      "width": 494,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "决策小脑：共享 MAPPO Actor",
+    "style": {
+      "fontSize": 26,
+      "typeface": "PingFang SC",
+      "color": "#38887c",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_43",
+    "geometry": "textbox",
+    "position": {
+      "left": 353,
+      "top": 484,
+      "width": 494,
+      "height": 28
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "本地窗口开始时更新 · 参数共享 / 逐机选任务",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_44",
+    "geometry": "roundRect",
+    "position": {
+      "left": 353,
+      "top": 524,
+      "width": 170,
+      "height": 41
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_45",
+    "geometry": "textbox",
+    "position": {
+      "left": 360,
+      "top": 528,
+      "width": 156,
+      "height": 33
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "队友编码 24→64",
+    "style": {
+      "fontSize": 18,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_46",
+    "geometry": "roundRect",
+    "position": {
+      "left": 353,
+      "top": 574,
+      "width": 170,
+      "height": 41
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_47",
+    "geometry": "textbox",
+    "position": {
+      "left": 360,
+      "top": 578,
+      "width": 156,
+      "height": 33
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "人员编码 16→64",
+    "style": {
+      "fontSize": 18,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_48",
+    "geometry": "roundRect",
+    "position": {
+      "left": 353,
+      "top": 624,
+      "width": 170,
+      "height": 41
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_49",
+    "geometry": "textbox",
+    "position": {
+      "left": 360,
+      "top": 628,
+      "width": 156,
+      "height": 33
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "区域编码 12→64",
+    "style": {
+      "fontSize": 18,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_50",
+    "geometry": "roundRect",
+    "position": {
+      "left": 555,
+      "top": 524,
+      "width": 122,
+      "height": 141
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_51",
+    "geometry": "textbox",
+    "position": {
+      "left": 562,
+      "top": 528,
+      "width": 108,
+      "height": 133
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "集合掩码\n均值 / 最大\n池化",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_52",
+    "geometry": "roundRect",
+    "position": {
+      "left": 710,
+      "top": 524,
+      "width": 136,
+      "height": 141
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_53",
+    "geometry": "textbox",
+    "position": {
+      "left": 717,
+      "top": 528,
+      "width": 122,
+      "height": 133
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "自身 + 上下文\nMLP\n436→256\n→128→3",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_54",
+    "kind": "straight",
+    "position": {
+      "left": 523,
+      "top": 544,
+      "width": 15,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_55",
+    "kind": "straight",
+    "position": {
+      "left": 512.5,
+      "top": 569.5,
+      "width": 51,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_56",
+    "kind": "straight",
+    "position": {
+      "left": 538,
+      "top": 595,
+      "width": 17,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_57",
+    "kind": "straight",
+    "position": {
+      "left": 523,
+      "top": 595,
+      "width": 32,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_58",
+    "kind": "straight",
+    "position": {
+      "left": 523,
+      "top": 645,
+      "width": 15,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_59",
+    "kind": "straight",
+    "position": {
+      "left": 513,
+      "top": 620,
+      "width": 50,
+      "height": 0,
+      "rotation": -90
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_60",
+    "kind": "straight",
+    "position": {
+      "left": 677,
+      "top": 595,
+      "width": 33,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_61",
+    "geometry": "textbox",
+    "position": {
+      "left": 353,
+      "top": 670,
+      "width": 492,
+      "height": 31
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "三类任务：探索 / 中继 / 充电",
+    "style": {
+      "fontSize": 23,
+      "typeface": "PingFang SC",
+      "color": "#38887c",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_62",
+    "geometry": "roundRect",
+    "position": {
+      "left": 905,
+      "top": 432,
+      "width": 405,
+      "height": 278
+    },
+    "borderRadius": 8,
+    "fill": "#fff7ec",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "dashed"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_63",
+    "geometry": "textbox",
+    "position": {
+      "left": 923,
+      "top": 444,
+      "width": 369,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "指令校验器",
+    "style": {
+      "fontSize": 26,
+      "typeface": "PingFang SC",
+      "color": "#bc7736",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_64",
+    "geometry": "textbox",
+    "position": {
+      "left": 923,
+      "top": 484,
+      "width": 369,
+      "height": 28
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "回答返回时触发 · 整份联合计划二选一",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_65",
+    "geometry": "roundRect",
+    "position": {
+      "left": 922,
+      "top": 519,
+      "width": 371,
+      "height": 43
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_66",
+    "geometry": "textbox",
+    "position": {
+      "left": 929,
+      "top": 523,
+      "width": 357,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "输入：真实延迟 D = 返回时刻 − 请求时刻",
+    "style": {
+      "fontSize": 17.5,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_67",
+    "geometry": "roundRect",
+    "position": {
+      "left": 922,
+      "top": 573,
+      "width": 371,
+      "height": 43
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_68",
+    "geometry": "textbox",
+    "position": {
+      "left": 929,
+      "top": 577,
+      "width": 357,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "返回指令 + 最新态势 + 等待期执行进展",
+    "style": {
+      "fontSize": 18,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_69",
+    "geometry": "roundRect",
+    "position": {
+      "left": 922,
+      "top": 629,
+      "width": 180,
+      "height": 54
+    },
+    "borderRadius": 8,
+    "fill": "#edf4fa",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_70",
+    "geometry": "textbox",
+    "position": {
+      "left": 929,
+      "top": 633,
+      "width": 166,
+      "height": 46
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "采纳\n新 LLM 计划 20 步",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_71",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1113,
+      "top": 629,
+      "width": 180,
+      "height": 54
+    },
+    "borderRadius": 8,
+    "fill": "#edf7f3",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_72",
+    "geometry": "textbox",
+    "position": {
+      "left": 1120,
+      "top": 633,
+      "width": 166,
+      "height": 46
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "拒绝\n重算本地 RL 20 步",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_73",
+    "kind": "straight",
+    "position": {
+      "left": 1073.5,
+      "top": 398.5,
+      "width": 67,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#386c98",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_74",
+    "geometry": "textbox",
+    "position": {
+      "left": 1121,
+      "top": 380,
+      "width": 185,
+      "height": 31
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "延迟返回，测得真实 D",
+    "style": {
+      "fontSize": 17,
+      "typeface": "PingFang SC",
+      "color": "#386c98",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_75",
+    "kind": "straight",
+    "position": {
+      "left": 865,
+      "top": 595,
+      "width": 40,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_76",
+    "geometry": "textbox",
+    "position": {
+      "left": 866,
+      "top": 559,
+      "width": 39,
+      "height": 26
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "候选",
+    "style": {
+      "fontSize": 16,
+      "typeface": "PingFang SC",
+      "color": "#38887c",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_77",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1360,
+      "top": 85,
+      "width": 610,
+      "height": 350
+    },
+    "borderRadius": 8,
+    "fill": "#edf7f3",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_78",
+    "geometry": "textbox",
+    "position": {
+      "left": 1378,
+      "top": 97,
+      "width": 574,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "执行小脑：冻结的任务条件 MAPPO",
+    "style": {
+      "fontSize": 26,
+      "typeface": "PingFang SC",
+      "color": "#38887c",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_79",
+    "geometry": "textbox",
+    "position": {
+      "left": 1378,
+      "top": 137,
+      "width": 574,
+      "height": 28
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "每物理步执行 · 任务与运动动作分层",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_80",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1380,
+      "top": 179,
+      "width": 570,
+      "height": 77
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_81",
+    "geometry": "textbox",
+    "position": {
+      "left": 1387,
+      "top": 183,
+      "width": 556,
+      "height": 69
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "公共目标接口 + 充电保护\nRL 标签：解析目标    LLM 目标：校验后保留",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_82",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1380,
+      "top": 286,
+      "width": 228,
+      "height": 82
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_83",
+    "geometry": "textbox",
+    "position": {
+      "left": 1387,
+      "top": 290,
+      "width": 214,
+      "height": 74
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "局部 / 粗粒度地图\n自身状态 + 任务 / 目标",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_84",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1636,
+      "top": 286,
+      "width": 170,
+      "height": 82
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_85",
+    "geometry": "textbox",
+    "position": {
+      "left": 1643,
+      "top": 290,
+      "width": 156,
+      "height": 74
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "LayerNorm\nMLP × 2",
+    "style": {
+      "fontSize": 23,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_86",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1834,
+      "top": 286,
+      "width": 116,
+      "height": 82
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_87",
+    "geometry": "textbox",
+    "position": {
+      "left": 1841,
+      "top": 290,
+      "width": 102,
+      "height": 74
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "9 动作\nlogits",
+    "style": {
+      "fontSize": 23,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_88",
+    "kind": "straight",
+    "position": {
+      "left": 1479,
+      "top": 271,
+      "width": 30,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_89",
+    "kind": "straight",
+    "position": {
+      "left": 1608,
+      "top": 327,
+      "width": 28,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_90",
+    "kind": "straight",
+    "position": {
+      "left": 1806,
+      "top": 327,
+      "width": 28,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_91",
+    "geometry": "textbox",
+    "position": {
+      "left": 1380,
+      "top": 389,
+      "width": 570,
+      "height": 30
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "输出：八方向移动 + 悬停",
+    "style": {
+      "fontSize": 24,
+      "typeface": "PingFang SC",
+      "color": "#38887c",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_92",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1360,
+      "top": 481,
+      "width": 610,
+      "height": 229
+    },
+    "borderRadius": 8,
+    "fill": "#edf4fa",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_93",
+    "geometry": "textbox",
+    "position": {
+      "left": 1378,
+      "top": 493,
+      "width": 574,
+      "height": 35
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "地面人员：通信交付与灭火控制",
+    "style": {
+      "fontSize": 26,
+      "typeface": "PingFang SC",
+      "color": "#386c98",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_94",
+    "geometry": "textbox",
+    "position": {
+      "left": 1378,
+      "top": 533,
+      "width": 574,
+      "height": 28
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "接受已送达指令 / 按本地运动模型自主行动",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_95",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1380,
+      "top": 575,
+      "width": 172,
+      "height": 71
+    },
+    "borderRadius": 8,
+    "fill": "#ffffff",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_96",
+    "geometry": "textbox",
+    "position": {
+      "left": 1387,
+      "top": 579,
+      "width": 158,
+      "height": 63
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "通信可达\n指令交付",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_97",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1579,
+      "top": 575,
+      "width": 172,
+      "height": 71
+    },
+    "borderRadius": 8,
+    "fill": "#ffffff",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_98",
+    "geometry": "textbox",
+    "position": {
+      "left": 1586,
+      "top": 579,
+      "width": 158,
+      "height": 63
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "作业点选择\n路径规划",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_99",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1778,
+      "top": 575,
+      "width": 172,
+      "height": 71
+    },
+    "borderRadius": 8,
+    "fill": "#ffffff",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_100",
+    "geometry": "textbox",
+    "position": {
+      "left": 1785,
+      "top": 579,
+      "width": 158,
+      "height": 63
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "移动 / 作业\n状态反馈",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_101",
+    "kind": "straight",
+    "position": {
+      "left": 1552,
+      "top": 610,
+      "width": 27,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#386c98",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_102",
+    "kind": "straight",
+    "position": {
+      "left": 1751,
+      "top": 610,
+      "width": 27,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#386c98",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_103",
+    "geometry": "textbox",
+    "position": {
+      "left": 1380,
+      "top": 665,
+      "width": 570,
+      "height": 29
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "失联时按最后有效指令及本地规则行动",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_104",
+    "kind": "straight",
+    "position": {
+      "left": 290,
+      "top": 552,
+      "width": 22,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_105",
+    "kind": "straight",
+    "position": {
+      "left": 148.5,
+      "top": 388.5,
+      "width": 327,
+      "height": 0,
+      "rotation": -90
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_106",
+    "kind": "straight",
+    "position": {
+      "left": 312,
+      "top": 225,
+      "width": 23,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_107",
+    "kind": "straight",
+    "position": {
+      "left": 312,
+      "top": 552,
+      "width": 23,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_108",
+    "kind": "straight",
+    "position": {
+      "left": 466.5,
+      "top": 398.5,
+      "width": 67,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_109",
+    "geometry": "textbox",
+    "position": {
+      "left": 513,
+      "top": 383,
+      "width": 210,
+      "height": 29
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "L / QR 的本地候选",
+    "style": {
+      "fontSize": 17,
+      "typeface": "PingFang SC",
+      "color": "#38887c",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_110",
+    "kind": "straight",
+    "position": {
+      "left": 1310,
+      "top": 656,
+      "width": 23,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_111",
+    "kind": "straight",
+    "position": {
+      "left": 1113.5,
+      "top": 436.5,
+      "width": 439,
+      "height": 0,
+      "rotation": -90
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_112",
+    "kind": "straight",
+    "position": {
+      "left": 1333,
+      "top": 217,
+      "width": 27,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_113",
+    "kind": "straight",
+    "position": {
+      "left": 1333,
+      "top": 610,
+      "width": 27,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#386c98",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_114",
+    "kind": "straight",
+    "position": {
+      "left": 865,
+      "top": 692,
+      "width": 18,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_115",
+    "kind": "straight",
+    "position": {
+      "left": 861.5,
+      "top": 713.5,
+      "width": 43,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_116",
+    "kind": "straight",
+    "position": {
+      "left": 883,
+      "top": 735,
+      "width": 450,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_117",
+    "kind": "straight",
+    "position": {
+      "left": 1293.5,
+      "top": 695.5,
+      "width": 79,
+      "height": 0,
+      "rotation": -90
+    },
+    "line": {
+      "fill": "#38887c",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_118",
+    "geometry": "textbox",
+    "position": {
+      "left": 573,
+      "top": 739,
+      "width": 660,
+      "height": 27
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "本地 RL 直达执行接口：L 正式执行 / QR 等待执行",
+    "style": {
+      "fontSize": 18,
+      "typeface": "PingFang SC",
+      "color": "#38887c",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_119",
+    "kind": "straight",
+    "position": {
+      "left": 1970,
+      "top": 327,
+      "width": 17,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_120",
+    "kind": "straight",
+    "position": {
+      "left": 1760.5,
+      "top": 553.5,
+      "width": 453,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_121",
+    "kind": "straight",
+    "position": {
+      "left": 15,
+      "top": 780,
+      "width": 1972,
+      "height": 0,
+      "rotation": 180
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_122",
+    "kind": "straight",
+    "position": {
+      "left": -262.5,
+      "top": 502.5,
+      "width": 555,
+      "height": 0,
+      "rotation": -90
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_123",
+    "kind": "straight",
+    "position": {
+      "left": 15,
+      "top": 225,
+      "width": 15,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_124",
+    "kind": "straight",
+    "position": {
+      "left": 1970,
+      "top": 610,
+      "width": 17,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_125",
+    "geometry": "textbox",
+    "position": {
+      "left": 545,
+      "top": 782,
+      "width": 1000,
+      "height": 32
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "物理闭环：无人机运动 + 人员移动 / 灭火 → 环境更新 → 新观测",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_126",
+    "geometry": "textbox",
+    "position": {
+      "left": 30,
+      "top": 835,
+      "width": 1100,
+      "height": 40
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "(b) 门控模型：预估延迟输入与三个动作输出",
+    "style": {
+      "fontSize": 29,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_127",
+    "geometry": "roundRect",
+    "position": {
+      "left": 30,
+      "top": 890,
+      "width": 1100,
+      "height": 390
+    },
+    "borderRadius": 8,
+    "fill": "#fff7ec",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "dashed"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "box_128",
+    "geometry": "roundRect",
+    "position": {
+      "left": 50,
+      "top": 913,
+      "width": 360,
+      "height": 42
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_129",
+    "geometry": "textbox",
+    "position": {
+      "left": 57,
+      "top": 917,
+      "width": 346,
+      "height": 34
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "通信状态 + 历史已完成请求延迟",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_130",
+    "kind": "straight",
+    "position": {
+      "left": 223,
+      "top": 962,
+      "width": 14,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#386c98",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "box_131",
+    "geometry": "roundRect",
+    "position": {
+      "left": 50,
+      "top": 970,
+      "width": 360,
+      "height": 49
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_132",
+    "geometry": "textbox",
+    "position": {
+      "left": 57,
+      "top": 974,
+      "width": 346,
+      "height": 41
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "预估延迟 D̂（请求前可获得）",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_133",
+    "geometry": "roundRect",
+    "position": {
+      "left": 50,
+      "top": 1033,
+      "width": 360,
+      "height": 46
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#bdcbd5",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_134",
+    "geometry": "textbox",
+    "position": {
+      "left": 57,
+      "top": 1037,
+      "width": 346,
+      "height": 38
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "当前态势 / 覆盖 / 能量 / 任务进展",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_135",
+    "geometry": "roundRect",
+    "position": {
+      "left": 50,
+      "top": 1093,
+      "width": 360,
+      "height": 46
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#bdcbd5",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_136",
+    "geometry": "textbox",
+    "position": {
+      "left": 57,
+      "top": 1097,
+      "width": 346,
+      "height": 38
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "RL 候选 / 旧计划有效性 / 调用预算",
+    "style": {
+      "fontSize": 18.7,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_137",
+    "kind": "straight",
+    "position": {
+      "left": 410,
+      "top": 994,
+      "width": 31,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_138",
+    "kind": "straight",
+    "position": {
+      "left": 408,
+      "top": 1027,
+      "width": 66,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_139",
+    "kind": "straight",
+    "position": {
+      "left": 441,
+      "top": 1060,
+      "width": 25,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_140",
+    "kind": "straight",
+    "position": {
+      "left": 410,
+      "top": 1056,
+      "width": 31,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_141",
+    "kind": "straight",
+    "position": {
+      "left": 410,
+      "top": 1116,
+      "width": 31,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_142",
+    "kind": "straight",
+    "position": {
+      "left": 413,
+      "top": 1088,
+      "width": 56,
+      "height": 0,
+      "rotation": -90
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "box_143",
+    "geometry": "roundRect",
+    "position": {
+      "left": 466,
+      "top": 1001,
+      "width": 163,
+      "height": 119
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_144",
+    "geometry": "textbox",
+    "position": {
+      "left": 473,
+      "top": 1005,
+      "width": 149,
+      "height": 111
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "特征融合\n门控策略 πg\n三分类输出",
+    "style": {
+      "fontSize": 23,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_145",
+    "geometry": "roundRect",
+    "position": {
+      "left": 687,
+      "top": 916,
+      "width": 420,
+      "height": 84
+    },
+    "borderRadius": 8,
+    "fill": "#edf7f3",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_146",
+    "geometry": "textbox",
+    "position": {
+      "left": 694,
+      "top": 920,
+      "width": 406,
+      "height": 76
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "L：选择本地 RL\n正式执行 20 步后再次门控",
+    "style": {
+      "fontSize": 22,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_147",
+    "geometry": "roundRect",
+    "position": {
+      "left": 687,
+      "top": 1017,
+      "width": 420,
+      "height": 84
+    },
+    "borderRadius": 8,
+    "fill": "#edf4fa",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_148",
+    "geometry": "textbox",
+    "position": {
+      "left": 694,
+      "top": 1021,
+      "width": 406,
+      "height": 76
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "QH：请求 LLM + 等待沿用旧计划\n旧计划无效时屏蔽该动作",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_149",
+    "geometry": "roundRect",
+    "position": {
+      "left": 687,
+      "top": 1118,
+      "width": 420,
+      "height": 84
+    },
+    "borderRadius": 8,
+    "fill": "#edf4fa",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_150",
+    "geometry": "textbox",
+    "position": {
+      "left": 694,
+      "top": 1122,
+      "width": 406,
+      "height": 76
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "QR：请求 LLM + 等待使用本地 RL\n返回后交给指令校验器",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_151",
+    "kind": "straight",
+    "position": {
+      "left": 629,
+      "top": 1060,
+      "width": 27,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_152",
+    "kind": "straight",
+    "position": {
+      "left": 605,
+      "top": 1009,
+      "width": 102,
+      "height": 0,
+      "rotation": -90
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_153",
+    "kind": "straight",
+    "position": {
+      "left": 656,
+      "top": 958,
+      "width": 31,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_154",
+    "kind": "straight",
+    "position": {
+      "left": 656,
+      "top": 1060,
+      "width": 31,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_155",
+    "kind": "straight",
+    "position": {
+      "left": 606,
+      "top": 1110,
+      "width": 100,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_156",
+    "kind": "straight",
+    "position": {
+      "left": 656,
+      "top": 1160,
+      "width": 31,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_157",
+    "geometry": "textbox",
+    "position": {
+      "left": 50,
+      "top": 1160,
+      "width": 570,
+      "height": 58
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "预估延迟仅使用当前链路与历史信息，未来真实延迟对门控不可见",
+    "style": {
+      "fontSize": 18,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_158",
+    "geometry": "textbox",
+    "position": {
+      "left": 50,
+      "top": 1231,
+      "width": 1057,
+      "height": 31
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "三个动作共同决定“是否请求”和“等待期间用谁”",
+    "style": {
+      "fontSize": 22,
+      "typeface": "PingFang SC",
+      "color": "#bc7736",
+      "bold": true,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_159",
+    "geometry": "textbox",
+    "position": {
+      "left": 1160,
+      "top": 835,
+      "width": 810,
+      "height": 40
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "(c) 异步时序：实测校验与固定执行窗口",
+    "style": {
+      "fontSize": 29,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_160",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1160,
+      "top": 890,
+      "width": 810,
+      "height": 390
+    },
+    "borderRadius": 8,
+    "fill": "#fff7ec",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "dashed"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_161",
+    "geometry": "textbox",
+    "position": {
+      "left": 1180,
+      "top": 907,
+      "width": 770,
+      "height": 33
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "最多一个在途请求；等待期间环境与底层运动持续推进",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_162",
+    "geometry": "textbox",
+    "position": {
+      "left": 1190,
+      "top": 955,
+      "width": 175,
+      "height": 30
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "t：请求",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_163",
+    "geometry": "textbox",
+    "position": {
+      "left": 1500,
+      "top": 955,
+      "width": 250,
+      "height": 30
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "t + D：返回并校验",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#bc7736",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_164",
+    "geometry": "textbox",
+    "position": {
+      "left": 1790,
+      "top": 955,
+      "width": 160,
+      "height": 30
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "t + D + 20",
+    "style": {
+      "fontSize": 21,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": true,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_165",
+    "kind": "straight",
+    "position": {
+      "left": 1200,
+      "top": 999,
+      "width": 746,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_166",
+    "kind": "straight",
+    "position": {
+      "left": 1191.5,
+      "top": 998.5,
+      "width": 17,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_167",
+    "kind": "straight",
+    "position": {
+      "left": 1536.5,
+      "top": 998.5,
+      "width": 17,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_168",
+    "kind": "straight",
+    "position": {
+      "left": 1911.5,
+      "top": 998.5,
+      "width": 17,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#677887",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "none"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "box_169",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1200,
+      "top": 1025,
+      "width": 345,
+      "height": 68
+    },
+    "borderRadius": 8,
+    "fill": "#edf4fa",
+    "line": {
+      "fill": "#386c98",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_170",
+    "geometry": "textbox",
+    "position": {
+      "left": 1207,
+      "top": 1029,
+      "width": 331,
+      "height": 60
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "请求传输 + 大模型推理 + 回传\n实测总等待 D",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_171",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1570,
+      "top": 1025,
+      "width": 350,
+      "height": 68
+    },
+    "borderRadius": 8,
+    "fill": "#fff",
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_172",
+    "geometry": "textbox",
+    "position": {
+      "left": 1577,
+      "top": 1029,
+      "width": 336,
+      "height": 60
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "指令校验器\n输入：真实延迟 D + 返回时状态",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_173",
+    "kind": "straight",
+    "position": {
+      "left": 1545,
+      "top": 1059,
+      "width": 25,
+      "height": 0,
+      "rotation": 0
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "box_174",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1200,
+      "top": 1112,
+      "width": 345,
+      "height": 70
+    },
+    "borderRadius": 8,
+    "fill": "#edf7f3",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_175",
+    "geometry": "textbox",
+    "position": {
+      "left": 1207,
+      "top": 1116,
+      "width": 331,
+      "height": 62
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "等待阶段\nQH：旧计划 / QR：本地 RL",
+    "style": {
+      "fontSize": 20,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "box_176",
+    "geometry": "roundRect",
+    "position": {
+      "left": 1570,
+      "top": 1112,
+      "width": 350,
+      "height": 70
+    },
+    "borderRadius": 8,
+    "fill": "#edf7f3",
+    "line": {
+      "fill": "#38887c",
+      "width": 1.8,
+      "style": "solid"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_177",
+    "geometry": "textbox",
+    "position": {
+      "left": 1577,
+      "top": 1116,
+      "width": 336,
+      "height": 62
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "固定正式执行 20 步\n采纳：LLM / 拒绝：重算本地 RL",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#233747",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "geometry": "connector",
+    "name": "flow_178",
+    "kind": "straight",
+    "position": {
+      "left": 1735.5,
+      "top": 1102.5,
+      "width": 19,
+      "height": 0,
+      "rotation": 90
+    },
+    "line": {
+      "fill": "#bc7736",
+      "width": 1.9,
+      "style": "solid"
+    },
+    "tail": {
+      "type": "triangle",
+      "width": "sm",
+      "length": "sm"
+    },
+    "text": "",
+    "style": {}
+  },
+  {
+    "name": "text_179",
+    "geometry": "textbox",
+    "position": {
+      "left": 1770,
+      "top": 1190,
+      "width": 160,
+      "height": 28
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "下一次门控",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#bc7736",
+      "bold": true,
+      "alignment": "right",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_180",
+    "geometry": "textbox",
+    "position": {
+      "left": 1180,
+      "top": 1226,
+      "width": 770,
+      "height": 30
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "选择 L：t + 20 再门控；选择 QH / QR：t + D + 20 再门控",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#bc7736",
+      "bold": false,
+      "alignment": "center",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  },
+  {
+    "name": "text_181",
+    "geometry": "textbox",
+    "position": {
+      "left": 30,
+      "top": 1303,
+      "width": 1940,
+      "height": 28
+    },
+    "fill": "none",
+    "line": {
+      "fill": "none",
+      "width": 0
+    },
+    "text": "正式窗口固定 20 步；超时或失败则回退本地 RL。人员指令遵循实际通信交付，等待续用不延长旧指令硬有效期。",
+    "style": {
+      "fontSize": 19,
+      "typeface": "PingFang SC",
+      "color": "#677887",
+      "bold": false,
+      "alignment": "left",
+      "verticalAlignment": "middle",
+      "insets": 0,
+      "autoFit": "none",
+      "wrap": "none"
+    }
+  }
+]

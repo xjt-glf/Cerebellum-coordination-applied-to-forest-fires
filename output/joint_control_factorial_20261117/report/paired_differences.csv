@@ -1,0 +1,5 @@
+seed,always_QR_minus_QH,gate_QR_minus_QH,gate_minus_always_at_QH,gate_minus_always_at_QR,waiting_by_request_interaction,gate_wait_variants_identical_fire_curve,always_wait_variants_identical_fire_curve
+19030000,-61,75,35,171,136,False,False
+19200000,0,0,24,24,0,True,True
+19200001,-6,2,-64,-56,8,False,False
+19200002,-10,0,-41,-31,10,True,False

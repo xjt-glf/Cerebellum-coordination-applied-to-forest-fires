@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "smoke": [
+    {
+      "n": 1,
+      "seconds": 1.925678838044405,
+      "passed": true
+    },
+    {
+      "n": 3,
+      "seconds": 1.8277881294488907,
+      "passed": true
+    },
+    {
+      "n": 4,
+      "seconds": 1.7520211450755596,
+      "passed": true
+    },
+    {
+      "n": 5,
+      "seconds": 1.8184187076985836,
+      "passed": true
+    },
+    {
+      "n": 6,
+      "seconds": 1.8423387557268143,
+      "passed": true
+    },
+    {
+      "n": 7,
+      "seconds": 1.8327905870974064,
+      "passed": true
+    },
+    {
+      "n": 8,
+      "seconds": 1.8372880555689335,
+      "passed": true
+    }
+  ],
+  "deterministic_replay": true,
+  "true_terminal": true,
+  "leakage": true,
+  "multiprocess_targets": true,
+  "padding": true,
+  "lowlevel_hash": "dfa5cdd0f4b673567c04220af9d82ee55f16920d55398a02471a0d535d59982e"
+}

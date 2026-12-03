@@ -1,0 +1,100 @@
+{
+  "seeds": [
+    19200003,
+    19200004,
+    19030000,
+    19200006,
+    19200007,
+    19200008,
+    19200009,
+    19200010
+  ],
+  "evaluated_trajectories": 26,
+  "evaluated_steps": 15600,
+  "missing_rl_h3_seeds": [
+    19200003,
+    19200004,
+    19030000
+  ],
+  "frozen_checkpoint_sha256": "54a054691e1212ea01ac22fdb2275770558cef9841a88cff4ee1e193115fee98",
+  "common_audited_gate_sources_verified": true,
+  "eight_pairs": {
+    "wins": 5,
+    "ties": 1,
+    "losses": 2,
+    "strict_win_fraction": 0.625
+  },
+  "five_pairs": {
+    "wins": 3,
+    "ties": 0,
+    "losses": 2
+  },
+  "strict_four_arm_wins": 2,
+  "aggregate_means": [
+    {
+      "scope": "common_five_four_arms",
+      "mode": "rl_eval",
+      "n_seeds": 5,
+      "burned_cells": 517.4,
+      "mean_coverage": 0.9189333333333334,
+      "mean_exploration": 0.6629433,
+      "fusion": 0.7909383166666667,
+      "requests": 0.0
+    },
+    {
+      "scope": "common_five_four_arms",
+      "mode": "h3_eval",
+      "n_seeds": 5,
+      "burned_cells": 537.2,
+      "mean_coverage": 0.9132666666666667,
+      "mean_exploration": 0.6699558333333332,
+      "fusion": 0.79161125,
+      "requests": 0.0
+    },
+    {
+      "scope": "common_five_four_arms",
+      "mode": "reference_eval",
+      "n_seeds": 5,
+      "burned_cells": 502.2,
+      "mean_coverage": 0.9414333333333333,
+      "mean_exploration": 0.5451480333333334,
+      "fusion": 0.7432906833333334,
+      "requests": 18.4
+    },
+    {
+      "scope": "common_five_four_arms",
+      "mode": "policy_eval",
+      "n_seeds": 5,
+      "burned_cells": 502.2,
+      "mean_coverage": 0.9533666666666667,
+      "mean_exploration": 0.5272856666666667,
+      "fusion": 0.7403261666666667,
+      "requests": 18.2
+    },
+    {
+      "scope": "all_eight_paired",
+      "mode": "reference_eval",
+      "n_seeds": 8,
+      "burned_cells": 502.875,
+      "mean_coverage": 0.9540833333333334,
+      "mean_exploration": 0.5325571250000001,
+      "fusion": 0.7433202291666667,
+      "requests": 18.75
+    },
+    {
+      "scope": "all_eight_paired",
+      "mode": "policy_eval",
+      "n_seeds": 8,
+      "burned_cells": 502.0,
+      "mean_coverage": 0.9487500000000001,
+      "mean_exploration": 0.5275012708333333,
+      "fusion": 0.7381256354166666,
+      "requests": 18.125
+    }
+  ],
+  "new_training": false,
+  "all_results_retained": true,
+  "verifier": "accept_all_legal_successful_returns",
+  "sealed_final_test": false,
+  "over_80_percent_population_win_rate_established": false
+}

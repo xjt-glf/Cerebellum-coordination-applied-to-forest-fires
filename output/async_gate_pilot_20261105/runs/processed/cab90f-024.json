@@ -1,0 +1,1 @@
+{"gate": "L", "reason": "Stable full coverage with no observed fire; a new delayed plan would arrive at the terminal horizon, so use RL for the remaining ten steps."}

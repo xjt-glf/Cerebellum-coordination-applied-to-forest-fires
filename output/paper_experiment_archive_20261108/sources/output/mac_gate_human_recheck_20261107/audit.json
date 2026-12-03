@@ -1,0 +1,44 @@
+{
+  "seed": 19013001,
+  "environment_version": "mac_gate_cycle_v1_personnel_persistence_boundary_fix",
+  "horizon": 600,
+  "decisions": 23,
+  "requests": 14,
+  "accepted": 14,
+  "actual_delays": [
+    9,
+    9,
+    9,
+    10,
+    7,
+    9,
+    9,
+    21,
+    10,
+    13,
+    10,
+    7,
+    8,
+    23
+  ],
+  "actual_delay_mean": 11,
+  "waiting_steps": 154,
+  "local_steps": 166,
+  "llm_formal_steps": 280,
+  "checks": [
+    "all seven metric rows recalculated from 600-step histories",
+    "one complete new rollout; no discarded retry",
+    "all manual decisions evaluation-only",
+    "every response matches frozen public frame hash",
+    "contiguous physical time 0..600",
+    "initial public context hash identical to old same-seed expert run"
+  ],
+  "initial_public_context_sha256": "c3e6614fbfca6347833156772b0f9c2e493b664462541342f0af98c573f2b184",
+  "artifact_sha256": {
+    "config.json": "32b3d4a14632fc6ebda1cf515a1c0e0fbc8c6ac2906c0e73912962c62826fd94",
+    "expert_labels.jsonl": "46907a442c0393bdd0f1a88aa9c07fc82ff7dd3cc82442d29d632767d10d7b88",
+    "responses.jsonl": "6fcebd15dd21a97cc0a8250e62b6aea4557ef43ee25187cf318b3f1839145719",
+    "private/metrics.jsonl": "3dbcbabae7755e5a7f6c31446ed5ea0ab4ecf89fd8dd1c55b2cf9c6fea3b400e"
+  },
+  "runtime_manifest_sha256": "27657a507bbf3a985c93471dac65d7e3f2a8e73830b7851e960fd6e524bd100e"
+}

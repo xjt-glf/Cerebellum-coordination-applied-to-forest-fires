@@ -1,0 +1,36 @@
+{
+  "profiles": {
+    "19220409": 0,
+    "19220410": 0,
+    "19220411": -2,
+    "19220412": -2
+  },
+  "low": "base distance and queues",
+  "high": "bursty link severity 2",
+  "arms": [
+    "rl",
+    "h3",
+    "reference",
+    "policy"
+  ],
+  "horizon": 600,
+  "local_steps": 20,
+  "timeout": 40,
+  "environment": "gate20_raw_rl_hold_current_v1",
+  "checkpoint_sha256": "4fa3cd90f1b017a7176579f7dad70330d82162c68367a44524bdec8f9ccc4cc1",
+  "runtime_manifest_sha256": "27657a507bbf3a985c93471dac65d7e3f2a8e73830b7851e960fd6e524bd100e",
+  "seeds_fixed_before_rollout": true,
+  "all_seeds_reported": true,
+  "primary": "terminal fire-affected cells",
+  "planner": "In-session Codex, direct explicit orders from anonymized public observations; no generated drafts, no prior answer bank. Only byte-identical content hashes share a plan.",
+  "local": "Frozen RL or H3 task labels, same resolver, autonomous personnel",
+  "validator": "accept all successful legal returns",
+  "source_sha256": {
+    "rollout.py": "36f8dfccff8f4e79ef803457ce399de31e527de9ef71f5e97adf5d253ef3d521",
+    "planner_io.py": "b1cee2595300cf6b0686ddf9062e89edf248b51101f9fc9a3778cc68bdf1caad",
+    "gate20_four_eval.py": "a80536cbe1562a9165eefe4f4cf1f3f905ac711f67fd487bb5c3c7ef006ab31e",
+    "gate20.py": "b29b1dc136e0c63a87795776a13b537c43a9e4eba57ada1f1ed1e45bec7db91e",
+    "three_action.py": "4fc4185846ce6300e9212534a3623d5592499fca22723e18ede040805e3390b2",
+    "request_value.py": "d00390dcabaec8caf545a12581e2434a4367eb69f966728c1e7e16dfb9a143c6"
+  }
+}

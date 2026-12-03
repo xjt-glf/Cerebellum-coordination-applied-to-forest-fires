@@ -1,0 +1,69 @@
+{
+  "checks": {
+    "1": {
+      "independent_actor": true,
+      "empty_people": true,
+      "missing_broadcast_rejected": true,
+      "retention": true,
+      "protection_override": true
+    },
+    "3": {
+      "independent_actor": true,
+      "empty_people": true,
+      "missing_broadcast_rejected": true,
+      "retention": true,
+      "protection_override": true
+    },
+    "4": {
+      "independent_actor": true,
+      "empty_people": true,
+      "missing_broadcast_rejected": true,
+      "retention": true,
+      "protection_override": true
+    },
+    "6": {
+      "independent_actor": true,
+      "empty_people": true,
+      "missing_broadcast_rejected": true,
+      "retention": true,
+      "protection_override": true
+    },
+    "8": {
+      "independent_actor": true,
+      "empty_people": true,
+      "missing_broadcast_rejected": true,
+      "retention": true,
+      "protection_override": true
+    },
+    "runtime_parity": {
+      "uavs": true,
+      "fire": true
+    }
+  },
+  "passed": true,
+  "latency": {
+    "actor_local_cpu_ms": {
+      "p50": 0.23548677563667297,
+      "p95": 0.2526700496673584,
+      "p99": 0.2572386711835861
+    },
+    "targets_local_cpu_ms": {
+      "p50": 0.052873045206069946,
+      "p95": 0.05750246345996856,
+      "p99": 0.06206944584846496
+    },
+    "actor_batched_cpu_ms": {
+      "p50": 0.2516675740480423,
+      "p95": 0.2722129225730896,
+      "p99": 0.2750321105122566
+    }
+  },
+  "measurement": {
+    "device": "CPU",
+    "threads": 1,
+    "warmup": 100,
+    "repeats": 500,
+    "fleet": 4,
+    "network_latency": "not simulated; no physical link timing"
+  }
+}

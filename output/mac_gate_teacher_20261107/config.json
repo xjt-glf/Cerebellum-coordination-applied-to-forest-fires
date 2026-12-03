@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    19006000,
+    19006001,
+    19006002,
+    19006003,
+    19006004,
+    19006005,
+    19006006,
+    19006007,
+    19006008,
+    19006009,
+    19006010
+  ],
+  "train_seeds": [
+    19006000,
+    19006002,
+    19006003,
+    19006004,
+    19006005,
+    19006006
+  ],
+  "validation_seeds": [
+    19006001
+  ],
+  "checkpoint": "/Users/xiangjutao/Desktop/brain/output/mac_gate_online_20261107/gate_last.pt",
+  "labels": "manually authored from the current public frame",
+  "policy": "expert controls rollout; 20-step cycle gate",
+  "notes": "no offline imitation is on-policy PPO; validation seed held out",
+  "untouched_test_seeds": [
+    19006007,
+    19006008
+  ],
+  "validation_note": "19006001 used for early stopping, not a blind test",
+  "history": "19006004/5 and then 19006007/8 served as frozen-model tests before being used for subsequent training; 19006009/10 are the untouched frozen v2 teacher-trajectory test.",
+  "split_note": "Split by seed and model version; the raw historical split field records collection-time status and is not a training split.",
+  "relational_v2_train_seeds": [
+    19006000,
+    19006002,
+    19006003,
+    19006004,
+    19006005,
+    19006006,
+    19006007,
+    19006008
+  ],
+  "relational_v2_validation_seeds": [
+    19006001
+  ],
+  "relational_v2_heldout_seeds": [
+    19006009,
+    19006010
+  ]
+}

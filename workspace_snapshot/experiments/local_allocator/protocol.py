@@ -5,6 +5,7 @@ import json
 import math
 
 VERSION = "distributed_allocator_v1"
+VERSION_V2 = "distributed_allocator_v2"
 
 
 def digest(value):
@@ -13,7 +14,7 @@ def digest(value):
 
 def resolve_all(snapshot, all_actions):
     ids = sorted(u["id"] for u in snapshot["uavs"])
-    if snapshot["version"] != VERSION or set(map(int, all_actions)) != set(ids):
+    if snapshot["version"] not in (VERSION, VERSION_V2) or set(map(int, all_actions)) != set(ids):
         raise ValueError("Incomplete/inconsistent synchronous broadcast")
     actions = {int(k): int(v) for k, v in all_actions.items()}
     if any(a not in (0, 1, 2) for a in actions.values()):
@@ -35,6 +36,10 @@ def resolve_all(snapshot, all_actions):
                 plans[uid] = copy.deepcopy(old)
         elif a == 1 and old.get("rescuer_id") in {p["id"] for p in people}:
             rid = old["rescuer_id"]
+            person = next(p for p in people if p["id"] == rid)
+            other_cover = set(person.get("coverage_uavs", ())) - {uid}
+            if snapshot["version"] == VERSION_V2 and other_cover and person.get("sync_age", 600) <= 20:
+                continue
             if rid not in used_r:
                 used_r.add(rid)
                 plans[uid] = copy.deepcopy(old)
@@ -46,6 +51,10 @@ def resolve_all(snapshot, all_actions):
             plans[uid] = {"task": "charge"}
         elif a == 1:
             candidates = [p for p in people if p["id"] not in used_r] or people
+            if snapshot["version"] == VERSION_V2:
+                candidates = sorted(candidates, key=lambda p: (
+                    bool(p.get("coverage_uavs")), -p.get("sync_age", 600),
+                    p["covered"], -p["aoi"], p["id"]))
             plans[uid] = {"task": "relay"}
             if candidates:
                 rid = candidates[0]["id"]
@@ -78,6 +87,10 @@ def baseline(snapshot, kind="h3", threshold=260, relay_mode="one", train_seed=0)
             [train_seed, snapshot["seed"], snapshot["t"], u["id"]])).integers(3)) for u in uavs]
     if kind == "fixed":
         return [0 if i < math.ceil(n * .5) else 1 if i < math.ceil(n * .75) else 2 for i in range(n)]
+    if kind == "explore":
+        return [0] * n
+    if kind == "relay":
+        return [1] * n
     actions = {u["id"]: 0 for u in uavs}
     rest = []
     for u in sorted(uavs, key=lambda u: (u["energy"], u["id"])):

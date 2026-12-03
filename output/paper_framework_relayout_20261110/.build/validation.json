@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "presentation-finalization.v1",
+  "finalSha256": "3560a5270a28afb4f50f12223cc615865a6c16b6a21624716280b1c7ddf7093c",
+  "byteCount": 175774,
+  "packageIntegrity": {
+    "chart_count": 0,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 1,
+    "relationship_part_count": 12,
+    "slide_count": 1,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "checked_text_script_count": 170,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "PingFang SC"
+      ],
+      "observed_font_use_counts": {
+        "PingFang SC": 170
+      },
+      "passed": true,
+      "performed": true
+    },
+    "slide_count": 1,
+    "slide_size_in": [
+      25,
+      14.5833
+    ],
+    "warning_count": 13,
+    "warnings": [
+      {
+        "connector_id": "52",
+        "connector_z": 52,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "22",
+        "text_z": 22
+      },
+      {
+        "connector_id": "107",
+        "connector_z": 107,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "73",
+        "text_z": 73
+      },
+      {
+        "connector_id": "107",
+        "connector_z": 107,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "74",
+        "text_z": 74
+      },
+      {
+        "connector_id": "276",
+        "connector_z": 276,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "47",
+        "text_z": 47
+      },
+      {
+        "connector_id": "282",
+        "connector_z": 282,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "173",
+        "text_z": 173
+      },
+      {
+        "connector_id": "286",
+        "connector_z": 286,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "168",
+        "text_z": 168
+      },
+      {
+        "connector_id": "295",
+        "connector_z": 295,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "179",
+        "text_z": 179
+      },
+      {
+        "connector_id": "295",
+        "connector_z": 295,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "272",
+        "text_z": 272
+      },
+      {
+        "connector_id": "298",
+        "connector_z": 298,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "260",
+        "text_z": 260
+      },
+      {
+        "connector_id": "300",
+        "connector_z": 300,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "25",
+        "text_z": 25
+      },
+      {
+        "connector_id": "300",
+        "connector_z": 300,
+        "kind": "connector_over_text",
+        "slide": 1,
+        "text_object_id": "45",
+        "text_z": 45
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "298",
+        "object_kind": "cxnSp",
+        "slide": 1
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "300",
+        "object_kind": "cxnSp",
+        "slide": 1
+      }
+    ],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "checked_text_script_count": 170,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "PingFang SC"
+      ],
+      "observed_font_use_counts": {
+        "PingFang SC": 170
+      },
+      "passed": true,
+      "performed": true
+    }
+  },
+  "fontSelection": {
+    "basis": "design",
+    "approvedFamilies": [
+      "PingFang SC"
+    ],
+    "scriptFonts": {},
+    "referenceSha256": null,
+    "referenceFontsVerifiedInEncodedText": false,
+    "checked_text_script_count": 170,
+    "native_font_rendering_verified": false,
+    "observed_font_families": [
+      "PingFang SC"
+    ],
+    "observed_font_use_counts": {
+      "PingFang SC": 170
+    },
+    "passed": true,
+    "performed": true
+  },
+  "firstPartyImport": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 1,
+    "sha256": "3560a5270a28afb4f50f12223cc615865a6c16b6a21624716280b1c7ddf7093c",
+    "runtimeNodeModules": "/Users/xiangjutao/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules",
+    "nodeExecutable": "/Users/xiangjutao/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node"
+  },
+  "nativeTableArithmetic": {
+    "performed": true,
+    "checked_column_count": 0,
+    "checks": [],
+    "claim_boundary": "Displayed-value arithmetic with rounding tolerance; not source-data verification.",
+    "eligible_table_count": 0,
+    "finding_count": 0,
+    "findings": [],
+    "native_table_count": 0,
+    "passed": true,
+    "schema_version": "presentation-native-table-arithmetic.v1",
+    "skipped_tables": [],
+    "slide_count": 1,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "nativeChartTitles": {
+    "performed": true,
+    "checks": [],
+    "finding_count": 0,
+    "findings": [],
+    "native_chart_count": 0,
+    "native_powerpoint_verified": false,
+    "passed": true,
+    "presentation_sha256": "3560a5270a28afb4f50f12223cc615865a6c16b6a21624716280b1c7ddf7093c",
+    "schema_version": "presentation-native-chart-titles.v1",
+    "slide_count": 1,
+    "source_text_emitted": false,
+    "unresolved_linked_title_count": 0
+  },
+  "sourceDerivedPolicyFlags": [
+    "--expected-slide-size-emu",
+    "22860000,13335000",
+    "--validate-bullet-geometry",
+    "--validate-heading-fit",
+    "--cover-role",
+    "none",
+    "--expected-slide-count",
+    "1",
+    "--approved-font-family",
+    "PingFang SC"
+  ],
+  "nativeChartValidation": {
+    "detectedOwnerSlides": [],
+    "detectedChartCount": 0,
+    "targetApplication": null,
+    "sourceChartOwnersExplicitlyDeclared": false,
+    "validatorRan": false,
+    "passed": true
+  }
+}

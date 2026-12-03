@@ -1,0 +1,73 @@
+ticket,seed,arm,context_sha256,snapshot_t,command,input_mode,commands_differ_from_draft,adopted,status,wait_steps,formal_steps,arrival_if_adopted,draft_command
+19220406-policy-1-001,19220406,policy,baa507b2a8b9eac3052a5220a777b5f6c7003febf58c472c051f71b8491ff28f,20,"r5 77,57 66,24 34,78|a:0w b:0n c:34,65",both_explicit,True,True,success,32,20,52,"r5 r2 30,10 r8|a:0n b:0n c:0n"
+19220406-policy-1-002,19220406,policy,d8424f8db793252bbe5e79cd1c95fb480e61ab345f0cc16d07408956e2b92655,72,"r2 r5 77,26 58,80|a:1n b:0w c:2n",both_explicit,True,True,success,33,20,105,"r2 r5 90,30 r8|a:1n c:0n"
+19220406-policy-1-003,19220406,policy,adbe3bfc7782db3a52a9cdd1f3e538124b3f2d1793046df5408f91233017bb1d,125,=|a:1n b:2w c:0w,partial_draft,True,False,timeout,40,20,,r8 c r2 r5|c:0w
+19220406-policy-1-004,19220406,policy,d2577b6c12130ea11c1fd625d07d825e408b7f7bf30ed8fd8d224605f50f26b6,185,=|a:0n b:2n c:1w,partial_draft,True,True,success,10,20,195,"r5 r8 r2 10,90|b:2n c:1w"
+19220406-policy-1-005,19220406,policy,e7054985cbc42410c14a9f768a7d3822163a063765ad1a10487b38d2a7d3aff6,215,!,full_draft,False,True,success,35,20,250,c r5 r2 r8|b:2e
+19220406-policy-1-006,19220406,policy,dbfa2e7e8b080c0e66a6c4bba943387843115e3ab5cdd3c1937c78ba72426098,270,=|a:0w b:2e c:1w,partial_draft,True,True,success,21,20,291,"10,10 r5 r2 r8|b:1w c:2w"
+19220406-policy-1-007,19220406,policy,9b7a64c1d4b53f53765d6d276bfc6d672afb3dc7c070a5e4ea8650dc3da3adce,311,!,full_draft,False,False,timeout,40,20,,r2 r5 c r8|b:1e
+19220406-policy-1-010,19220406,policy,bed5fc6e66a7d6d66e5e2c8a2b64b95f930582a0347bc00739e92d418ad235d7,411,=|a:0e b:1e c:2n,partial_draft,True,True,success,40,20,451,"r5 r2 90,70 r8|a:0e b:2n c:2n"
+19220406-policy-1-013,19220406,policy,6573f3b8739bd53f6e1ee1d2fec4685ee1699500eedcee6f3739499a48f02480,511,=|a:0e b:1s c:1w,partial_draft,True,True,success,40,20,551,"r5 r2 19,70 r8|b:0n c:0n"
+19220406-policy-1-014,19220406,policy,0537d654dc5fdd082b1ab47694035fe274f9d941676be3db3f79546a38432d3f,571,!,full_draft,False,True,success,22,7,593,r5 c r8 c|b:0s c:0s
+19220406-reference-1-000,19220406,reference,584f9036a7ae859deeb43dc1ada32d2cf9faae82017fe8410e2c115d3c51d278,0,"r5 75,55 67,24 40,76|a:32,32 b:32,50 c:32,68",both_explicit,True,True,success,32,20,32,"r5 r2 50,10 r8|"
+19220406-reference-1-001,19220406,reference,fc09ee0e87da727321fdab8cc0558beff501ebc947edae2cf513bc005a5e584e,52,"r5 77,69 76,24 r8|a:0s b:0w c:39,67",both_explicit,True,True,success,33,20,85,"r5 70,70 r2 r8|a:0n b:0n c:0n"
+19220406-reference-1-002,19220406,reference,8486da0be245901421471de111772ec4ae51301d07e3c8dfb17838c7e79d4b35,105,=|a:0w b:2n c:1s,partial_draft,False,False,timeout,40,20,,"r5 70,90 r2 r8|a:0w b:2n c:1s"
+19220406-reference-1-003,19220406,reference,4123c58d9a541507367256d6509c127c16455dd88922a3f3b96ecdd01362f529,165,"r5 r2 72,76 r8|a:0w b:1n c:45,71",both_explicit,True,True,success,22,20,187,"r5 r2 90,30 r8|a:0w b:1n c:1n"
+19220406-reference-1-004,19220406,reference,c1f37cd589fc9c2840f9ed12663c5cf39d41f3b9add88d6a8f58d7d71c41790b,207,"=|a:0w b:1e c:51,75",partial_draft,True,True,success,24,20,231,r2 r8 r5 c|a:0w b:0w c:0w
+19220406-reference-1-005,19220406,reference,39620036354fbb90b26313cf59c44b99b97ab273f2ceabe8e6d384c10187365b,251,=|a:0w b:1s c:1w,partial_draft,True,True,success,10,20,261,r2 r8 r5 c|b:1s c:1s
+19220406-reference-1-006,19220406,reference,ed05e9cf83faf0435278bd4f4d2feb61eb9f4b0b596979dc13879fe9be2d9407,281,=|b:1s c:1n,partial_draft,True,True,success,25,20,306,"r2 r8 r5 70,90|b:0n c:1n"
+19220406-reference-1-007,19220406,reference,c40c27bb7232517ed9f41a777de398fd223b7c2c6284e8aa8f7949e93c2b4605,326,=|a:0n b:1s c:1n,partial_draft,True,True,success,40,20,366,c c c r8|a:0n b:0n c:0n
+19220406-reference-1-008,19220406,reference,fd811894a1d8ad60427b1551519395bada8a30823f014cd6650fe84effbe43ef,386,!,full_draft,False,True,success,25,20,411,r2 r8 c r5|b:1e c:1e
+19220406-reference-1-009,19220406,reference,32c99e0a846283508fc6f1872a0b942503c2c785997f7c88b5ea3ee50ca02f55,431,!,full_draft,False,True,success,11,20,442,"r2 r8 30,90 r5|b:0e c:0e"
+19220406-reference-1-010,19220406,reference,fd9b106ed760eceecfa85531d195e675d4bd194321446fd8f7a0ef7f723127a4,462,!,full_draft,False,True,success,22,20,484,r2 r5 r8 c|a:0s b:0s c:0s
+19220406-reference-1-011,19220406,reference,1ad6563cb6e6ce3965d5a3d8268e1f338d7ac0f28940b69ee880a0702eadeb5a,504,!,full_draft,False,True,success,39,20,543,r2 r5 r8 c|
+19220406-reference-1-012,19220406,reference,b2e48e67928e84d4993e310f3daf181c128dbf19360641d632d8f947526d790b,563,!,full_draft,False,True,success,13,20,576,r2 c r8 r5|
+19220406-reference-1-013,19220406,reference,9bce19df6a9356fb20a02bc398b7a93e16b1bc6902b8c68815dbbaf09491a95d,596,!,full_draft,False,False,terminal,4,0,,c c c r5|
+19220407-policy-1-001,19220407,policy,066cfa2c7c1b4b85bedcdd13641f4c6a5569f777aa83dda11c6da79a121c58e0,20,"53,26 32,70 r5 78,64|a:32,32 b:32,50 c:32,68",both_explicit,True,False,timeout,40,20,,"r5 r8 r2 50,70|"
+19220407-policy-1-002,19220407,policy,d3d553a5ce5ba4bf70f9c26ee1f58b0af0a9b171ebfeb8f1059081f3d652d1c3,80,"r2 r5 r8 73,51|a:1w b:1n c:0w",both_explicit,True,True,success,11,20,91,"r2 r5 r8 50,10|a:1w b:1w c:0w"
+19220407-policy-1-004,19220407,policy,d90f6372fcc34c98cf7c695483ed10d053625be82e8cba0905f822eac32d240f,131,=|a:0n b:1e c:2s,partial_draft,True,True,success,10,20,141,"r2 r5 r8 90,50|a:1e"
+19220407-policy-1-006,19220407,policy,3958663fd3ee90bc987b6dae95fbc3fb1b770b93b8fc9ed9dcdf02a368774b9f,181,!,full_draft,False,True,success,38,20,219,r5 c r8 r2|
+19220407-policy-1-007,19220407,policy,f9cb4d8469bf29fc001cf413f8fb49d508ccad7b0b783309b5aa5fd3cac43d0e,239,!,full_draft,False,True,success,31,20,270,r5 r8 c r2|a:0s c:1w
+19220407-policy-1-009,19220407,policy,87877a04328b6c0857a8fa15a1d44b2efa8ac835492d2ed2f2e2442be98c38f0,310,=|a:1e b:1s c:0e,partial_draft,True,False,timeout,40,20,,"r5 90,70 r8 r2|a:2s b:0s"
+19220407-policy-1-010,19220407,policy,dcb2eed5dc93efb76f4639a2502cdc76f0a032f95fe9aae7354287e6a925f716,370,!,full_draft,False,True,success,36,20,406,"95,19 r8 r5 r2|a:0s b:0s c:0n"
+19220407-policy-1-011,19220407,policy,1f5a79aa646f9ab9cda22dc3942ab688c3f027f59fc91aee9c12b41f3019fb21,426,!,full_draft,False,True,success,39,20,465,"68,4 r8 r5 r2|b:0s c:0w"
+19220407-policy-1-012,19220407,policy,83d75f439b00cac90a38c16f9620e06283ecf795949d655014dea4011bc8294f,485,"24,35 84,49 c r5|",both_explicit,True,True,success,22,20,507,r2 r8 c r5|
+19220407-policy-1-013,19220407,policy,ae8b6962aae14dc855089909764749fb70202b549209cdfa1439d066ea1f1e80,527,"r5 82,61 31,27 c|",both_explicit,True,False,timeout,40,20,,r5 r2 r8 c|
+19220407-policy-1-014,19220407,policy,a989a689c5b1e01cb1714390f49d1e2440bdd6d81e658ed617138d19b86964b4,587,!,full_draft,False,False,terminal,13,0,,"4,80 r2 r5 r8|"
+19220407-reference-1-000,19220407,reference,420004147e273a35250b736d9558ff250ae311739f0468406f6c892da1045cbd,0,"69,25 35,69 r5 79,68|a:32,32 b:32,50 c:32,68",both_explicit,True,True,success,35,20,35,"30,90 r8 r5 r2|"
+19220407-reference-1-001,19220407,reference,03dcbc9cc9fd5ea184a21006496f2d3bbf0a9bf826ca97b9569b9fb7bbf38ebd,55,"66,27 75,83 r5 r8|a:42,32 b:0s c:0w",both_explicit,True,True,success,9,20,64,"r2 r8 r5 70,50|a:0w b:0w c:0w"
+19220407-reference-1-002,19220407,reference,f6333bde0ccdf02f16b541de4dc7a9e707b676b8de51e40969dd687a3c573f96,84,=|a:1n b:1w c:0s,partial_draft,True,True,success,33,20,117,"70,10 r8 r2 r5|a:1n"
+19220407-reference-1-003,19220407,reference,5fba61acecad7920f7796a05816604f0fcacc8da1a079ec7eeb4ab14f342082c,137,!,full_draft,False,True,success,39,20,176,"90,10 r8 r2 r5|b:0s"
+19220407-reference-1-004,19220407,reference,98a5f1ce93c137d93e45a0f1c9099614d79e23862fdef9d3efd6bcdaab4e5871,196,!,full_draft,False,True,success,23,20,219,r2 c r5 c|
+19220407-reference-1-005,19220407,reference,2cc275bf4ad21435be15d416359df3345a30b44338141fc051ae76397111f0e6,239,!,full_draft,False,True,success,40,20,279,r2 r8 c c|a:1w
+19220407-reference-1-006,19220407,reference,bae615c10a724f0fac0750543afa5983534ea00ccb12b5bd22f4ffa6655925c7,299,!,full_draft,False,True,success,24,20,323,r2 r5 c r8|a:1s b:0s c:0s
+19220407-reference-1-007,19220407,reference,022a76df763fd524391e4f737aa5eec9ffa0ee7e8ae2a250e13cd9b9afb4e255,343,=|a:0s b:1w c:1n,partial_draft,True,False,timeout,40,20,,r2 r5 c r8|b:0n c:0n
+19220407-reference-1-008,19220407,reference,a5c418ca7287b014c1291780d2cc9f092e3273a583b6addf871c5fc20d6cc5c4,403,=|a:0s b:1w c:1n,partial_draft,True,False,timeout,40,20,,r2 r5 c r8|a:0e b:0n c:0n
+19220407-reference-1-009,19220407,reference,8b15827cd191e3c743e2a0be15aa3f4b2544731bbb668092aed5ee6bf33fb4d0,463,=|a:0s b:1w c:1n,partial_draft,True,False,timeout,40,20,,r2 r5 c r8|a:0e b:0n c:0n
+19220407-reference-1-010,19220407,reference,b68758688eaaac52d599a113d1c89ffe42ecd7bcbae7a6b572f0b5c72756fac2,523,=|a:1s b:0n c:2n,partial_draft,True,False,timeout,40,20,,r2 r5 c r8|a:0e b:1n c:1n
+19220407-reference-1-011,19220407,reference,859d83ab364048f4e10bc7b43b56123221c837f0e893c9fd9344670027ee0890,583,=|a:1e b:0n c:2s,partial_draft,True,False,terminal,17,0,,r2 r5 c r8|a:1e b:0n c:1n
+19220408-policy-1-000,19220408,policy,653d396f0044fd6a782d4bc879fe529c0f30496739baa4e657a8aca08a2db368,0,"r8 71,48 76,76 48,24|a:32,32 b:32,50 c:32,68",both_explicit,True,True,success,35,20,35,"r8 r5 70,70 r2|"
+19220408-policy-1-003,19220408,policy,475ba3dfd3ae8589f7541437e17f9f5ccc7fe287fba9720ba3a9acfc1bc6ca17,95,=|a:0e b:0n c:1w,partial_draft,True,True,success,30,20,125,"r5 r8 50,90 r2|a:0e b:0e c:1w"
+19220408-policy-1-004,19220408,policy,f76efcaf168807641517ec8b84143af06f71cd6b7cd8340bd81e7acdbd0c8e52,145,!,full_draft,False,False,timeout,40,20,,"r5 r8 50,90 r2|a:0n b:0n"
+19220408-policy-1-006,19220408,policy,97f9e1716d6a313aa6260ec04b5990d28bc0ec1abc821ddb13bb686190fec315,225,!,full_draft,False,True,success,9,20,234,"r5 r2 10,70 r8|a:0e b:0s c:1w"
+19220408-policy-1-007,19220408,policy,c19686a5774db877853e4dcf7d4c3e7359967c6bbfd19f8033ec1dd3284c8b63,254,=|a:0e b:0s c:1w,partial_draft,True,True,success,8,20,262,"r5 r2 50,70 r8|a:0e b:0s c:0e"
+19220408-policy-1-009,19220408,policy,7a0b3e8ce8e613deee116c6a76bf36abdb3ea707fc85ae4ec86b68e6bedcedcf,302,=|a:0e b:1w c:2w,partial_draft,True,True,success,24,20,326,"r5 r2 90,70 r8|a:2w b:2w c:2w"
+19220408-policy-1-010,19220408,policy,8ff6dc57ff3aa3c0bac381cb83713b3d6bd9acdd4e914576bd8ef94fc897c823,346,"r5 r2 76,59 r8|a:0e b:0s c:65,39",both_explicit,True,True,success,11,20,357,"r5 r2 90,10 r8|"
+19220408-policy-1-012,19220408,policy,738c1f9187161ba81d68baef17ce41a9f12b9c37c0e52ae9aa49aa492dd25ca2,397,"r5 r2 54,76 r8|a:0e c:63,43",both_explicit,True,True,success,12,20,409,"r5 r2 90,10 r8|"
+19220408-policy-1-013,19220408,policy,7f23a5e9526804a6864491765e0c9fc80b29a0e3b6af838bb19d8f697aac8b0b,429,"r2 r5 72,63 r8|a:0e c:65,39",both_explicit,True,True,success,11,20,440,"r2 r5 90,10 r8|"
+19220408-policy-1-015,19220408,policy,fc1283cdc57d079b85fd9b96f1d33007bf52c1fd4eaf98e5d13fc3d172876d9a,480,"r2 r5 74,69 r8|",both_explicit,True,True,success,10,20,490,"r2 r5 90,10 r8|"
+19220408-policy-1-016,19220408,policy,076d534772fba8274337d2b008b156f3b09eab39f8701777a9e001ea4416453c,510,"r5 r2 81,65 r8|",both_explicit,True,False,timeout,40,20,,"r5 r2 90,10 r8|"
+19220408-policy-1-017,19220408,policy,85bab9fd291bcecdace29eceadfb4ea0b0a86a102725ccdb44d1d215720d7c36,570,!,full_draft,False,False,terminal,30,0,,"r5 r2 90,10 r8|"
+19220408-reference-1-000,19220408,reference,653d396f0044fd6a782d4bc879fe529c0f30496739baa4e657a8aca08a2db368,0,"r8 71,48 76,76 48,24|a:32,32 b:32,50 c:32,68",both_explicit,True,True,success,35,20,35,"r8 r5 70,70 r2|"
+19220408-reference-1-001,19220408,reference,faec763f5d5d1a8f2e8a6dd80340c8d8511c5913f3bb812bfbf715c897805173,55,"r8 r2 78,67 61,24|a:0s b:0e c:35,66",both_explicit,True,True,success,29,20,84,"r8 r2 70,90 r5|a:0e b:0e c:0e"
+19220408-reference-1-002,19220408,reference,b08d36ec4f422285b2363f979a3b7621a9e636c245a1c068e972bf8d6c40efec,104,"r5 18,17 77,69 66,31|a:20,27 b:37,49 c:34,66",both_explicit,True,False,timeout,40,20,,"r5 r8 90,50 r2|"
+19220408-reference-1-003,19220408,reference,0876dc2b8f9debff5ec416fc9d39646eeb2881267c46fc6633514b020177cc29,164,"14,14 r5 78,53 72,79|a:20,25 b:36,49 c:39,67",both_explicit,True,True,success,11,20,175,"r8 r5 90,30 r2|"
+19220408-reference-1-004,19220408,reference,37191b3ef27b73684ea9756fe761e357364bc1bfbf088915b6a6f924a0e1d17b,195,"r2 c 80,69 56,26|",both_explicit,True,True,success,34,20,229,r2 c r8 r5|
+19220408-reference-1-005,19220408,reference,2a5dd1a562aef3d58ee3460e3f3ca9403b6b3d0951ce28250c2c75b49da14017,249,"c r2 79,36 46,78|a:0w b:0n c:43,54",both_explicit,True,True,success,9,20,258,c r2 r8 r5|a:0w b:0n c:0n
+19220408-reference-1-006,19220408,reference,465900b3e89fe345fff203a30fd62e862b43a2e04efd65709426397d054e466e,278,"r8 r2 74,39 60,80|a:0w b:0n c:42,45",both_explicit,True,False,timeout,40,20,,"r8 r2 90,30 r5|a:0w b:0n c:0n"
+19220408-reference-1-007,19220408,reference,b2ffd2b1be39e826a0d48dee1cf04a0e02705b27c2dfd192a5c16c1e14ab375c,338,=|a:1w b:0w c:0n,partial_draft,True,True,success,9,20,347,"r8 r2 90,10 r5|a:0s b:0s c:0s"
+19220408-reference-1-008,19220408,reference,baaaf42f38113bb2f7ce46680d0c27d069dc4ac37c5accff5b0f2f593014e1ce,367,=|a:1s b:0w c:0n,partial_draft,True,True,success,30,20,397,"r2 r5 90,10 r8|a:0s b:0s"
+19220408-reference-1-009,19220408,reference,a692ff3ebdcb21eaf15fac71432a1aec60625fc338c347f5d2db361d3fab1d9c,417,=|a:1e b:0w c:0n,partial_draft,True,False,timeout,40,20,,"r8 r2 30,10 r5|a:0s b:0s c:0s"
+19220408-reference-1-010,19220408,reference,12f89e9afbdfcd16ef05929b7bd64709131c2e631ce4070d99f557cd9a60384b,477,=|a:1e b:0w c:0s,partial_draft,True,True,success,10,20,487,"r2 r5 30,10 r8|a:0s b:0s c:0s"
+19220408-reference-1-011,19220408,reference,e6131f68034995a55e6cb5b3a3101e39853dac0ca5fc760239dd237c3898a63e,507,=|a:0n b:1w c:1s,partial_draft,True,False,timeout,40,20,,"r2 r5 30,10 r8|a:1s b:1s c:1s"
+19220408-reference-1-012,19220408,reference,52c66156ed48d907f8b2fde90d5716a305e7a0d936ea734250ca17ee26d300b1,567,!,full_draft,False,True,success,31,2,598,"r2 r5 10,90 r8|a:0s b:0s c:0s"

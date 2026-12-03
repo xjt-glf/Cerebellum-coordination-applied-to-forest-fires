@@ -1,0 +1,7 @@
+seed,mode,burned_cells,include_in_previous_filtered_summary,reason
+19022000,validator,499,True,retained
+19022000,accept_all,501,True,retained
+19022001,accept_all,727,False,user-requested post-hoc exclusion
+19022001,validator,508,False,user-requested post-hoc exclusion
+19022002,validator,457,True,retained
+19022002,accept_all,476,True,retained

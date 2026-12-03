@@ -1,0 +1,28 @@
+{
+  "recommendation": "freeze current checkpoint as experimental PPO gate v1; do not resume training in this review",
+  "checkpoint": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/gate_frozen_evaluation.pt",
+  "checkpoint_sha256": "b92a86aa36b595224edf24c6a2f10d1cfab74697e781799abaf4356241d23830",
+  "parameter_hash": "5dec8e81b2c60ac5b49b0a65f7d9aa795dc4e88186269ecbbde7297d428d6802",
+  "feature_version": "relational-v2",
+  "input_dim": 541,
+  "parameters": 77827,
+  "method": "on-policy PPO from behavior cloning with frozen behavior-anchor KL and entropy",
+  "inference": "deterministic argmax with request availability mask",
+  "matched_stored_eval_actions": 78,
+  "total_stored_eval_actions": 78,
+  "same_parameters_as_last": true,
+  "all_weights_finite": true,
+  "cpu_forward_median_ms": 0.026584,
+  "cpu_forward_p95_ms": 0.028584,
+  "benchmark_note": "CPU single thread, batch 1, 100 warmups and 1000 measurements; neural forward only, excludes feature extraction and simulation",
+  "status": "experimental baseline, not convergence or statistical superiority claim",
+  "training_resume_requires": "a separately versioned candidate; preserve this checkpoint and its evaluation",
+  "limitations": [
+    "only 3 evaluation seeds and 1 initialization",
+    "cycle-level gate, not every physical step",
+    "same-seed comparisons lack synchronized exogenous randomness",
+    "LLM planner changed since training; evaluate frozen gate with updated planner before claims",
+    "variable delay input present; causal use of latency not isolated by existing evaluation",
+    "archived clip_fraction statistic uses threshold 0.15 although actual PPO clipping is 0.10"
+  ]
+}

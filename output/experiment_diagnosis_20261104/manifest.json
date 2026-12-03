@@ -1,0 +1,44 @@
+{
+  "project": "/Users/xiangjutao/.codex/visualizations/2026/11/04/01a1a53c-ddbe-7f23-8087-36f0fb0f1b84/fork_experiment/project",
+  "actual_runs": {
+    "original": [
+      19001000,
+      19001001,
+      19001002
+    ],
+    "release_terminal": [
+      19001000,
+      19001001,
+      19001002
+    ],
+    "refresh_explore": [
+      19001001,
+      19001002
+    ]
+  },
+  "scope": "Fixed saved decisions. Not fresh LLM rollouts. refresh_explore uses resolve_all (unknown-area priority, retain valid targets, deconflict UAV regions); only sensing order targets/mode replaced. Other saved UAV labels/relay/charge orders and personnel commands unchanged. release_terminal returns completed/expired commands to automatic control on the next step; explicit hold unchanged. Shared safety charging remains active.",
+  "trajectory_match_fields": [
+    "pos",
+    "C",
+    "X",
+    "L",
+    "actual",
+    "station_targets",
+    "notes"
+  ],
+  "source_hashes": {
+    "diagnose_replay.py": "5b364d79d9da0f5a8a1edaf650bff8e78407e4689801ae879382ec40c7b7b2dc",
+    "audit_previous.py": "dd51a442fff1b3844476a2b589062553b9c06dc35f4767163d9263e2d2663f26",
+    "individual_codex.py": "c5116f63cb85f2c061f6a6aee9ff9328eb5a47ffb352f664f1e155a4417c52ea",
+    "individual_codex_additional.py": "fe06457e04de29ddf7e39af84dd5f20380abb1b15d5343cdbed45010698bf94f",
+    "experiments/local_allocator/environment.py": "ca0f48c86e9632873b11cda3ab2143e9db19194c26e4368c40335bf86afaded1",
+    "experiments/local_allocator/protocol.py": "2f23fdc68def52ae940553a2be97381f978668e0825dda7d41961b4d77a6a5e6",
+    "webapp/personnel_control.py": "f143d6c2f5026b3c3fbeb79e5c4424699f63609d2a80bc82b6e94d94dc5a5a7d",
+    "webapp/charge_protocol.py": "9c752162e2ae5332042135824aa99663fbce4d82470d1dd05b668cb35ed621ce",
+    "Env/\u4f4e\u5c42\u73af\u5883.py": "688a3cc7780203b7ef7b92bb46b345f9846dfd8b3a73474ad732ef2a286c4b7c"
+  },
+  "commands": [
+    "cd /Users/xiangjutao/.codex/visualizations/2026/11/04/01a1a53c-ddbe-7f23-8087-36f0fb0f1b84/fork_experiment/project && /private/tmp/brain_delay_venv/bin/python diagnose_replay.py --variants original release_terminal --seeds 19001000 19001001 19001002",
+    "cd /Users/xiangjutao/.codex/visualizations/2026/11/04/01a1a53c-ddbe-7f23-8087-36f0fb0f1b84/fork_experiment/project && /private/tmp/brain_delay_venv/bin/python diagnose_replay.py --variants refresh_explore --seeds 19001001 19001002"
+  ]
+}

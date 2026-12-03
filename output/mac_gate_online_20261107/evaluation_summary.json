@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "R",
+    "seed": 19005000,
+    "burned_cells": 470,
+    "mean_exploration": 0.6318588333333334,
+    "cov_mean": 0.9575,
+    "fusion": 0.7946794166666666,
+    "total_reward": 0.6156794166666667,
+    "requests": 0,
+    "accepted": 0,
+    "depleted": 0
+  },
+  {
+    "kind": "H",
+    "seed": 19005000,
+    "burned_cells": 635,
+    "mean_exploration": 0.6293993333333334,
+    "cov_mean": 0.9770000000000001,
+    "fusion": 0.8031996666666668,
+    "total_reward": 0.4591996666666667,
+    "requests": 0,
+    "accepted": 0,
+    "depleted": 0
+  },
+  {
+    "kind": "A",
+    "seed": 19005000,
+    "burned_cells": 421,
+    "mean_exploration": 0.5332343333333334,
+    "cov_mean": 0.9798333333333333,
+    "fusion": 0.7565338333333333,
+    "total_reward": 0.6085338333333333,
+    "requests": 18,
+    "accepted": 18,
+    "depleted": 0
+  },
+  {
+    "kind": "B",
+    "seed": 19005000,
+    "burned_cells": 413,
+    "mean_exploration": 0.5173196666666666,
+    "cov_mean": 0.9245000000000001,
+    "fusion": 0.7209098333333334,
+    "total_reward": 0.5794431666666666,
+    "requests": 19,
+    "accepted": 18,
+    "depleted": 0
+  },
+  {
+    "kind": "gate",
+    "seed": 19005000,
+    "burned_cells": 442,
+    "mean_exploration": 0.541125,
+    "cov_mean": 0.9660000000000001,
+    "fusion": 0.7535625,
+    "total_reward": 0.5895625,
+    "requests": 13,
+    "accepted": 13,
+    "depleted": 0
+  }
+]

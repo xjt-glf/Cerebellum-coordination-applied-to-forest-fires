@@ -1,0 +1,1 @@
+{"policy_loss": -0.012498253444209694, "entropy": 0.7743559330701828, "actor_grad_norm": 0.2280315298587084, "clip_fraction": 0.028404018748551606, "value_loss": 3.775998592376709, "team_transitions": 240, "agent_samples": 1080, "episodes": 8, "updates": 1, "seconds": 95.47042228654027, "mean_burned": 481.5}

@@ -1,5 +1,5 @@
 """Additional execution contracts and deployment latency evidence."""
-import copy,inspect,json,time
+import copy,inspect,json,os,time
 import numpy as np
 import torch
 from .environment import DistributedAllocatorEnv,ROOT,frozen_actor,file_hash,EXPECTED
@@ -10,7 +10,8 @@ from lowlevel.task_spec import UavOrder
 
 def main():
     torch.set_num_threads(1);low=frozen_actor();actor=Actor().eval();critic=Critic().eval()
-    out=ROOT/'research_outputs/local_allocator_mappo_20261103'
+    out=Path(os.environ.get("LOCAL_ALLOCATOR_OUT",ROOT/'research_outputs/local_allocator_mappo_20261103'))
+    out.mkdir(parents=True,exist_ok=True)
     checks={}
     for n in (1,3,4,6,8):
         env=DistributedAllocatorEnv(979200+n,n,low);local,team=env.observations()

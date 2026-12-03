@@ -1,0 +1,130 @@
+[
+  {
+    "seed": 19001000,
+    "arm": "RL",
+    "version": "baseline",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001000.jsonl.gz",
+    "sha256": "ebfc41dc79e5aa941b4209cc9b4662b489a2b653753c723f885423a033a41357",
+    "initial_burned": 331
+  },
+  {
+    "seed": 19001001,
+    "arm": "RL",
+    "version": "baseline",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001001.jsonl.gz",
+    "sha256": "5c2578d49560c82a08e90cc7453e997ab0df58829bb1aec0472db979ed01579a",
+    "initial_burned": 311
+  },
+  {
+    "seed": 19001002,
+    "arm": "RL",
+    "version": "baseline",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001002.jsonl.gz",
+    "sha256": "05564fac7a1f038be4ab9d89e29634fa784e2137cccaee48c0f34ead968abd79",
+    "initial_burned": 275
+  },
+  {
+    "seed": 19001000,
+    "arm": "H3",
+    "version": "baseline",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001000.jsonl.gz",
+    "sha256": "63749330a4613d1982d11a9fd2408a51470b231481fef0c824028b0116776397",
+    "initial_burned": 331
+  },
+  {
+    "seed": 19001001,
+    "arm": "H3",
+    "version": "baseline",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001001.jsonl.gz",
+    "sha256": "f54c2ddeac1b04ef4b6d193c64cbe92a2e64ee9a1625f19465b5d0b7865d7a6c",
+    "initial_burned": 311
+  },
+  {
+    "seed": 19001002,
+    "arm": "H3",
+    "version": "baseline",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001002.jsonl.gz",
+    "sha256": "7cf94a444aaa91f28574e07fdba9a44f20fba664e14cad3a88a8b0c2c4fadc4c",
+    "initial_burned": 275
+  },
+  {
+    "seed": 19001000,
+    "arm": "Codex instant",
+    "version": "v1",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex/trace_19001000_0.jsonl.gz",
+    "sha256": "e6b8369b0404fbc881ce4c7cdb13c53c02a0df9f01c8571f34218080bdc476f6",
+    "initial_burned": 331
+  },
+  {
+    "seed": 19001000,
+    "arm": "Codex delay 10",
+    "version": "v1",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex/trace_19001000_10.jsonl.gz",
+    "sha256": "eec26498f78353ac76d99936b5aa3727d794aadf2490155ca7d3074db2febbbf",
+    "initial_burned": 331
+  },
+  {
+    "seed": 19001001,
+    "arm": "Codex instant",
+    "version": "v1",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001001_0.jsonl.gz",
+    "sha256": "d9f558173fa43fe174e87782bb03ace3737b2502c405655749e9d9ea83bc5f5a",
+    "initial_burned": 311
+  },
+  {
+    "seed": 19001001,
+    "arm": "Codex delay 10",
+    "version": "v1",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001001_10.jsonl.gz",
+    "sha256": "ba3b71ab39097946aed4a27d49761d65d83c7ebded4c4d0d63b957d77b26261a",
+    "initial_burned": 311
+  },
+  {
+    "seed": 19001002,
+    "arm": "Codex instant",
+    "version": "v1",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001002_0.jsonl.gz",
+    "sha256": "974914012dcc8ffc0ef8c9c9586acec4dd666806999513d3a9c8ecd2f0c4fc17",
+    "initial_burned": 275
+  },
+  {
+    "seed": 19001002,
+    "arm": "Codex delay 10",
+    "version": "v1",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001002_10.jsonl.gz",
+    "sha256": "2e1a0771c1f368fbf68a85fd6b26371985c632eb0b9fe010f4baefa663465d2b",
+    "initial_burned": 275
+  },
+  {
+    "seed": 19001001,
+    "arm": "Codex instant",
+    "version": "v2",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/trace_19001001_0.jsonl.gz",
+    "sha256": "b53c47bf2f6749c6b0bd940e2f8c4dd16b20fcc36238d55845cf77d2da013c36",
+    "initial_burned": 311
+  },
+  {
+    "seed": 19001001,
+    "arm": "Codex delay 10",
+    "version": "v2",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/trace_19001001_10.jsonl.gz",
+    "sha256": "f7cf4696519d00d556c09cec076204bc841056989d59c7270c768e4a16e7ec71",
+    "initial_burned": 311
+  },
+  {
+    "seed": 19001002,
+    "arm": "Codex instant",
+    "version": "v2",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/trace_19001002_0.jsonl.gz",
+    "sha256": "e40952b7e820362f49fd2b830de52dfe32eacb6176119d2fd7ff5c77eec77c4b",
+    "initial_burned": 275
+  },
+  {
+    "seed": 19001002,
+    "arm": "Codex delay 10",
+    "version": "v2",
+    "trace": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/trace_19001002_10.jsonl.gz",
+    "sha256": "e9b4159ee4edee31af6a0f2affa2debaaaa266738c012324c46a36e9decbf47a",
+    "initial_burned": 275
+  }
+]

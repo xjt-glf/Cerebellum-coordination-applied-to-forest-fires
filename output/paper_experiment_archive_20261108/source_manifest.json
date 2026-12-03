@@ -1,0 +1,1770 @@
+{
+  "archive_date": "2026-11-08",
+  "mode": "existing evidence only; no experiments rerun",
+  "files": [
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/README.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/README.md",
+      "archive_path": "sources/output/closed_loop_v2_20261104/README.md",
+      "bytes": 10251,
+      "sha256": "91908ed8666d443af5b3bf81572cfa571e287f375c33dd2edd880c71f9438eca"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/manifest.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/manifest.json",
+      "archive_path": "sources/output/closed_loop_v2_20261104/manifest.json",
+      "bytes": 9407,
+      "sha256": "ab4eebb4fc72d9eb7d7d210a57bfde341ec73578f4e7473611e921617f541faf"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/replay_audit/audit_summary.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/replay_audit/audit_summary.json",
+      "archive_path": "sources/output/closed_loop_v2_20261104/replay_audit/audit_summary.json",
+      "bytes": 5257,
+      "sha256": "ac9ed97ca0f4a80938a61d9e1bb91ca2876a8aec5616908d54beaba2becadb3f"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/validation.txt",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/validation.txt",
+      "archive_path": "sources/output/closed_loop_v2_20261104/validation.txt",
+      "bytes": 839,
+      "sha256": "36d279a3ff829d93f61a6af75de4491beb69d92cd5b47640c0ef2387b9252b4a"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/code/plot_closed_loop.py",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/code/plot_closed_loop.py",
+      "archive_path": "sources/output/closed_loop_v2_20261104/code/plot_closed_loop.py",
+      "bytes": 10769,
+      "sha256": "d23526c082dd5b4cfa344f4b7cb9588bc9eb5850307571057aca6da381bc9b5a"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/figures/comparison_metrics.csv",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/figures/comparison_metrics.csv",
+      "archive_path": "sources/output/closed_loop_v2_20261104/figures/comparison_metrics.csv",
+      "bytes": 1084,
+      "sha256": "098ab22650efef0d16d56a9ed974d840ca5e83358031d0cc65c6678b4aa992e7"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/figures/three_scenarios_3x3_lines.png",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/figures/three_scenarios_3x3_lines.png",
+      "archive_path": "sources/output/closed_loop_v2_20261104/figures/three_scenarios_3x3_lines.png",
+      "bytes": 558617,
+      "sha256": "d4ec8f598641d29eb0bfcdfade680c96d2ba86f50d68674a63c52658e078534d"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/figures/before_after_2x3_lines.png",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/figures/before_after_2x3_lines.png",
+      "archive_path": "sources/output/closed_loop_v2_20261104/figures/before_after_2x3_lines.png",
+      "bytes": 408774,
+      "sha256": "2100f8312228ab68ddaff0b169b87b89d136cd2e79001ef052bfa220c377b659"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/baselines/mappo.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/mappo.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/mappo.jsonl",
+      "bytes": 13117,
+      "sha256": "cb4378700a5c2d998b783bf6c07e6aec0389436bfe689ee5739b42f1260acca1"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001000.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001000.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001000.jsonl.gz",
+      "bytes": 29500,
+      "sha256": "ebfc41dc79e5aa941b4209cc9b4662b489a2b653753c723f885423a033a41357"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001001.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001001.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001001.jsonl.gz",
+      "bytes": 29390,
+      "sha256": "5c2578d49560c82a08e90cc7453e997ab0df58829bb1aec0472db979ed01579a"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001002.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001002.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/mappo_19001002.jsonl.gz",
+      "bytes": 28790,
+      "sha256": "05564fac7a1f038be4ab9d89e29634fa784e2137cccaee48c0f34ead968abd79"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/baselines/h3.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/h3.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/h3.jsonl",
+      "bytes": 12903,
+      "sha256": "0059a9d2e955d1da15fd9f3f8b95798d89d7565b0b440408df0ac56ea88c86da"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001000.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001000.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001000.jsonl.gz",
+      "bytes": 29112,
+      "sha256": "63749330a4613d1982d11a9fd2408a51470b231481fef0c824028b0116776397"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001001.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001001.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001001.jsonl.gz",
+      "bytes": 29955,
+      "sha256": "f54c2ddeac1b04ef4b6d193c64cbe92a2e64ee9a1625f19465b5d0b7865d7a6c"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001002.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001002.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/baselines/traces/h3_19001002.jsonl.gz",
+      "bytes": 31069,
+      "sha256": "7cf94a444aaa91f28574e07fdba9a44f20fba664e14cad3a88a8b0c2c4fadc4c"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex/decisions.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex/decisions.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex/decisions.jsonl",
+      "bytes": 126998,
+      "sha256": "34ab13339f83eba56378f7a82b222f15fd901439aab0264d85dac8b13178ca09"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex/metrics.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex/metrics.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex/metrics.jsonl",
+      "bytes": 2230,
+      "sha256": "a80cd7a274fe5bd3860ffff780e354303aefbab712a2db7d090a11368fa99771"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex/trace_19001000_0.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex/trace_19001000_0.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex/trace_19001000_0.jsonl.gz",
+      "bytes": 32938,
+      "sha256": "e6b8369b0404fbc881ce4c7cdb13c53c02a0df9f01c8571f34218080bdc476f6"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex/trace_19001000_10.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex/trace_19001000_10.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex/trace_19001000_10.jsonl.gz",
+      "bytes": 34955,
+      "sha256": "eec26498f78353ac76d99936b5aa3727d794aadf2490155ca7d3074db2febbbf"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/decisions.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/decisions.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/decisions.jsonl",
+      "bytes": 248302,
+      "sha256": "0697af453ba6602252290606c004c6e6fe66a259261e2fc9221e49438eec8b45"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/metrics.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/metrics.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/metrics.jsonl",
+      "bytes": 4490,
+      "sha256": "de0f6bfe1e14a550f8fdb9885d07f6fe878c83e62d9fbc59fb468bfd94d8e1ac"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001001_0.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001001_0.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001001_0.jsonl.gz",
+      "bytes": 28400,
+      "sha256": "d9f558173fa43fe174e87782bb03ace3737b2502c405655749e9d9ea83bc5f5a"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001001_10.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001001_10.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001001_10.jsonl.gz",
+      "bytes": 32858,
+      "sha256": "ba3b71ab39097946aed4a27d49761d65d83c7ebded4c4d0d63b957d77b26261a"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001002_0.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001002_0.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001002_0.jsonl.gz",
+      "bytes": 33203,
+      "sha256": "974914012dcc8ffc0ef8c9c9586acec4dd666806999513d3a9c8ecd2f0c4fc17"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001002_10.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001002_10.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/inputs/individual_maps/codex_additional/trace_19001002_10.jsonl.gz",
+      "bytes": 34980,
+      "sha256": "2e1a0771c1f368fbf68a85fd6b26371985c632eb0b9fe010f4baefa663465d2b"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/decisions.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/decisions.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/decisions.jsonl",
+      "bytes": 190774,
+      "sha256": "6f44139ae138a80eeffe0395da0abea4b06bd89101c7cf4fadf91fdcf7845f06"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/metrics.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/metrics.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/metrics.jsonl",
+      "bytes": 4329,
+      "sha256": "ff73a1b27dcdf34625daae60c357cab8fb01b804e1e23eb32fa5d70f563f5318"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/trace_19001001_0.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/trace_19001001_0.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/trace_19001001_0.jsonl.gz",
+      "bytes": 31839,
+      "sha256": "b53c47bf2f6749c6b0bd940e2f8c4dd16b20fcc36238d55845cf77d2da013c36"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/eval_19001001_0.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/eval_19001001_0.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/eval_19001001_0.jsonl",
+      "bytes": 35222,
+      "sha256": "77c2457957547a2ebd272f520d5bb8fb4344c70b597bf0f568b7798eb6f40648"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/trace_19001001_10.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/trace_19001001_10.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/trace_19001001_10.jsonl.gz",
+      "bytes": 35600,
+      "sha256": "f7cf4696519d00d556c09cec076204bc841056989d59c7270c768e4a16e7ec71"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/eval_19001001_10.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/eval_19001001_10.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/eval_19001001_10.jsonl",
+      "bytes": 35202,
+      "sha256": "caf99d9d1d43c580e8dd008a04975aeb64f2ac0c6c6faedd889488272afa8c29"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/trace_19001002_0.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/trace_19001002_0.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/trace_19001002_0.jsonl.gz",
+      "bytes": 29162,
+      "sha256": "e40952b7e820362f49fd2b830de52dfe32eacb6176119d2fd7ff5c77eec77c4b"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/eval_19001002_0.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/eval_19001002_0.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/eval_19001002_0.jsonl",
+      "bytes": 35242,
+      "sha256": "9ed0bfec9e643926a41bf4e6186bee692315ec9ccb8023e4c55e12001ac9352b"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/trace_19001002_10.jsonl.gz",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/trace_19001002_10.jsonl.gz",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/trace_19001002_10.jsonl.gz",
+      "bytes": 35606,
+      "sha256": "e9b4159ee4edee31af6a0f2affa2debaaaa266738c012324c46a36e9decbf47a"
+    },
+    {
+      "repository_relative_path": "output/closed_loop_v2_20261104/runs/eval_19001002_10.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/closed_loop_v2_20261104/runs/eval_19001002_10.jsonl",
+      "archive_path": "sources/output/closed_loop_v2_20261104/runs/eval_19001002_10.jsonl",
+      "bytes": 35223,
+      "sha256": "129666c4f3446b51f27839aa8a19ed12e540d5cbfb5b1db22b2b059d84fdcd70"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/README.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/README.md",
+      "archive_path": "sources/output/async_gate_pilot_20261105/README.md",
+      "bytes": 14642,
+      "sha256": "09a55eacb9962eec5f25cac5cb0ab269ecb97a44bbf3a0417e9af2d2e183efb1"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/preregistered_config.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/preregistered_config.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/preregistered_config.json",
+      "bytes": 13016,
+      "sha256": "1c90a12130915584d41967dc19eff6055a037ba29be0cd0c02cbd00016085453"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/artifact_manifest.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/artifact_manifest.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/artifact_manifest.json",
+      "bytes": 1384,
+      "sha256": "753a6159de39d427d915209079b5ab06c25bfadc09b4e80b3a08d8732e666dff"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/analysis/audit.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/analysis/audit.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/analysis/audit.json",
+      "bytes": 536,
+      "sha256": "5d379c804fe36501ba6273cb83240e2175d759c8a026a46aef69c58452630eab"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/analysis/execution_diagnostics.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/analysis/execution_diagnostics.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/analysis/execution_diagnostics.json",
+      "bytes": 1276,
+      "sha256": "72e839bf23df83311bc62884ac7791a5ac9272659cf64bf04141f162b36feff6"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/analysis/means.csv",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/analysis/means.csv",
+      "archive_path": "sources/output/async_gate_pilot_20261105/analysis/means.csv",
+      "bytes": 841,
+      "sha256": "df0832222b2e0f9b8d1ab09cbbd7e101e1bf11e8626e77337bdf1830e552d409"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/analysis/seven_arm_3x3.png",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/analysis/seven_arm_3x3.png",
+      "archive_path": "sources/output/async_gate_pilot_20261105/analysis/seven_arm_3x3.png",
+      "bytes": 579623,
+      "sha256": "30382bb7adb970c8b8aa7f1dbb6bbd9f99a64d703039ab7cab7d01fea7efef6d"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/analysis/fusion_and_requests.png",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/analysis/fusion_and_requests.png",
+      "archive_path": "sources/output/async_gate_pilot_20261105/analysis/fusion_and_requests.png",
+      "bytes": 212501,
+      "sha256": "2698c82c86fb752acbb77e40c45f84ce63b38b1a8f64242a8798de0b05040513"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/replay/audit.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/replay/audit.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/replay/audit.json",
+      "bytes": 5149,
+      "sha256": "8eb736aefbecb4c01f257ce1df34090ee50823dad5f2c3813691bd4b970d83e4"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/planner_protocol.txt",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/planner_protocol.txt",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/planner_protocol.txt",
+      "bytes": 4050,
+      "sha256": "b44b84632413ec6284cc45ab60059d79b321a9947381363c71c355f83d02cc14"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/public_prompts.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/public_prompts.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/public_prompts.jsonl",
+      "bytes": 581370,
+      "sha256": "cf1b17bfc918fde18f46218b0e7a3586f4887c2af4e538f5aa8493c5e436479d"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/decisions.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/decisions.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/decisions.jsonl",
+      "bytes": 235988,
+      "sha256": "09dfba69034da28558e77ea58641526ced023ab1c8cc3de6e489399833e65ea7"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/private/run_manifest.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/private/run_manifest.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/private/run_manifest.json",
+      "bytes": 4684,
+      "sha256": "532c663ca44266aae8b5843b9d559ed198ae59b068dbad09882c6515977f9b45"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/metrics.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/metrics.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/metrics.jsonl",
+      "bytes": 24808,
+      "sha256": "0da1a6b7f5b5b29a84d4e789aec59c274e6cad8102e23a153289cf8e1ccd466f"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_2f05ba.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_2f05ba.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_2f05ba.jsonl",
+      "bytes": 35222,
+      "sha256": "8001871a2908e08a67f8cdca0e88802da365f3bb5c369f85a53cc3ab47db0452"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_2f05ba.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_2f05ba.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_2f05ba.json",
+      "bytes": 3045,
+      "sha256": "131319ffac51ac9798aea3f670f284dd501628bcbe3d42c311e3b7e5fe39ebaf"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_2f05ba.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_2f05ba.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_2f05ba.json",
+      "bytes": 52483,
+      "sha256": "9f79be29b96e51cf7aacf80f50b934d43a01b40c814cf6b69fa418a8f5729d4b"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_81dd10.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_81dd10.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_81dd10.jsonl",
+      "bytes": 35177,
+      "sha256": "dcd572d66ff83420a9d90b1d4596fb2c20b48b495cb1c6105325586721042343"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_81dd10.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_81dd10.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_81dd10.json",
+      "bytes": 3045,
+      "sha256": "49645c103efb422bc2ffe6881cc6146fbbb645cbec2762b1085dd209c8363546"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_81dd10.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_81dd10.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_81dd10.json",
+      "bytes": 51821,
+      "sha256": "806723efd345e0fd8145508c02b4f20b6083ca9d30f9bd4c824e7f4a46994b7d"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_6449b7.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_6449b7.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_6449b7.jsonl",
+      "bytes": 35239,
+      "sha256": "c7d6db3f9129137382a9b89ec777d528fa8b63460c438c38ec23d7e72307481a"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_6449b7.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_6449b7.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_6449b7.json",
+      "bytes": 18550,
+      "sha256": "65142ebfe1397d01442cfe21c897ec82de6072da44b0b9a79d5b52e89912d9b1"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_6449b7.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_6449b7.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_6449b7.json",
+      "bytes": 48886,
+      "sha256": "215139d380dfd6825ac008ca309aee7d5d5e846532adaf117c10baf46ed8b3c0"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_35b0d2.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_35b0d2.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_35b0d2.jsonl",
+      "bytes": 35206,
+      "sha256": "40bed7d51abd10dbaa211c2ab6f3817e6203cdafad32644c93bbda457623af7d"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_35b0d2.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_35b0d2.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_35b0d2.json",
+      "bytes": 18973,
+      "sha256": "728f80868ae6e86a7226753da19af39914691d1c7aa3e54417c493d18cea2329"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_35b0d2.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_35b0d2.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_35b0d2.json",
+      "bytes": 79903,
+      "sha256": "4e48f2640641e333059548fc07f6165fccb45f77115c750d887925d57a01280b"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_ab2804.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_ab2804.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_ab2804.jsonl",
+      "bytes": 35232,
+      "sha256": "5e1b232d90fce2aa6cee7ef202cdbc537958e7113827a6133d4cb4a598c79594"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_ab2804.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_ab2804.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_ab2804.json",
+      "bytes": 11635,
+      "sha256": "1c93fc6b310c711d786152dfc01058ec791505f1a14ea136010989e3977750a0"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_ab2804.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_ab2804.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_ab2804.json",
+      "bytes": 68546,
+      "sha256": "fa15fa57b236c78c6cd1e5443d3073649d5fb8e110647fad7e4b43513c079052"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_1fde7d.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_1fde7d.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_1fde7d.jsonl",
+      "bytes": 35220,
+      "sha256": "ebe9cee08d7fd194f0abc9de7514b276eaf16c0cda1c4f7e9082a5509887802d"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_1fde7d.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_1fde7d.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_1fde7d.json",
+      "bytes": 12307,
+      "sha256": "317e10687c9ff5a18b57b9b0fd65517a554f41463b3465039d44a693ccf4e382"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_1fde7d.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_1fde7d.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_1fde7d.json",
+      "bytes": 69401,
+      "sha256": "b7caad72f597d389bf7411711e1b502f075b9f3de6879297bd7bac3e3ea7fee7"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_b72f44.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_b72f44.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_b72f44.jsonl",
+      "bytes": 35237,
+      "sha256": "b1b3182cd50fcf9450ffcf3fb3586cb74be46283fea795b09166bcdc7e5ff11b"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_b72f44.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_b72f44.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_b72f44.json",
+      "bytes": 20952,
+      "sha256": "b0ab2c8e46db1951fd944f00e710146ec159ee4e1c278858b73a0a2424c1a0c5"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_b72f44.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_b72f44.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_b72f44.json",
+      "bytes": 79686,
+      "sha256": "ddfd7ab821d4ebd6406e20afa320be789cd19f4746571cfcf674fa6cbf4689b5"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_843ba7.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_843ba7.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_843ba7.jsonl",
+      "bytes": 35256,
+      "sha256": "e7d3a28ac5c5f5a39245326f674529c92af9e2be363bfa48a3185d86f30b0545"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_843ba7.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_843ba7.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_843ba7.json",
+      "bytes": 3045,
+      "sha256": "131319ffac51ac9798aea3f670f284dd501628bcbe3d42c311e3b7e5fe39ebaf"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_843ba7.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_843ba7.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_843ba7.json",
+      "bytes": 52350,
+      "sha256": "3d54ada6d097f6c80aacbad16cc950db47bab67c6a0c3f0f637e5fdfb1ab81e6"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_e998c6.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_e998c6.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_e998c6.jsonl",
+      "bytes": 35242,
+      "sha256": "25fbe5f4b8c099864c2605f8699a49a9342b9f09d02f3889afec6267dd5dd53d"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_e998c6.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_e998c6.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_e998c6.json",
+      "bytes": 3045,
+      "sha256": "49645c103efb422bc2ffe6881cc6146fbbb645cbec2762b1085dd209c8363546"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_e998c6.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_e998c6.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_e998c6.json",
+      "bytes": 52614,
+      "sha256": "973603545ae6e6dfc9c7306612d60365c0507517129812247b92a7fd3ae1ce8b"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_5026e3.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_5026e3.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_5026e3.jsonl",
+      "bytes": 35211,
+      "sha256": "e37cd357208e0a90b4afe64c8520f06abb0005fb3c5975b5347a7e297b2adbd3"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_5026e3.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_5026e3.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_5026e3.json",
+      "bytes": 18203,
+      "sha256": "9b56230665d988d8eea23889be5e6dd3510964dd26738680d76ca128a4a8f383"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_5026e3.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_5026e3.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_5026e3.json",
+      "bytes": 45714,
+      "sha256": "e9d199183a47e5c0acc53069daa347f69ab60595940bc84eb1f6d29c10dbf2fc"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_c0c7d2.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_c0c7d2.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_c0c7d2.jsonl",
+      "bytes": 35228,
+      "sha256": "d9f6090b405b9d8fed427ab29c44e43e5301eeb1c1afbca925b58914b2d5a5ae"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_c0c7d2.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_c0c7d2.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_c0c7d2.json",
+      "bytes": 17889,
+      "sha256": "9a6b2c43571c21b964d37a82a43c091708528d38b7e4760ee9afa6cf37b91812"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_c0c7d2.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_c0c7d2.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_c0c7d2.json",
+      "bytes": 77079,
+      "sha256": "8d81257412e3bfaafad6823a1e0d5bb69a499d70bf12f6e79d152fdc29de09d5"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_f08c69.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_f08c69.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_f08c69.jsonl",
+      "bytes": 35226,
+      "sha256": "0eed3e7672898e4909f6585c5d52bc899ef33c31cb53ec547110ba107c090036"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_f08c69.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_f08c69.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_f08c69.json",
+      "bytes": 11731,
+      "sha256": "af3c3ec2c78016a34cd9d02f8b11f836ba944098cb57ee956e10e4bbe83aad43"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_f08c69.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_f08c69.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_f08c69.json",
+      "bytes": 63136,
+      "sha256": "0c7911d5e1298702c7b67db75d9d398f984d8c5cde401bf3ceca8190b5947cc4"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_4b4b75.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_4b4b75.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_4b4b75.jsonl",
+      "bytes": 35240,
+      "sha256": "6546f360c583543620eca8f19817970b402174ad21ee64af90391955b8632887"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_4b4b75.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_4b4b75.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_4b4b75.json",
+      "bytes": 12243,
+      "sha256": "93ce4b1cfd9f885359e72614ff412f4273f5efdbe0bf7ae04196d46cb8e4cb16"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_4b4b75.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_4b4b75.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_4b4b75.json",
+      "bytes": 69966,
+      "sha256": "a3de8e2deca405d5f4db280295c227390ea26b647f1f035f34efe2d84933f995"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_898519.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_898519.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_898519.jsonl",
+      "bytes": 35229,
+      "sha256": "3effe7a82e3efc444c7faab05c90ec5484e0c6db1e0187168c551e0b4e7f3146"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_898519.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_898519.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_898519.json",
+      "bytes": 19955,
+      "sha256": "e7010db2cd0f6f61368a45d7f05a7dd1562800f8e87e92daa9170e6297b20cdc"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_898519.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_898519.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_898519.json",
+      "bytes": 78013,
+      "sha256": "d36eafe0b10aa19e2ceb5153d0aa7f2e26d4475fd4eee41e93c496032046c097"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_08a3ca.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_08a3ca.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_08a3ca.jsonl",
+      "bytes": 35160,
+      "sha256": "78c491924a167b949c4b487af20df27c608de5151ef214c22aa7865477c8905f"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_08a3ca.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_08a3ca.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_08a3ca.json",
+      "bytes": 3045,
+      "sha256": "131319ffac51ac9798aea3f670f284dd501628bcbe3d42c311e3b7e5fe39ebaf"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_08a3ca.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_08a3ca.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_08a3ca.json",
+      "bytes": 53473,
+      "sha256": "0a7f08daec8bb9b51851942c0e0ce6b9aa5529409d963ff27d5ab38fb9d9eb1f"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_a84d92.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_a84d92.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_a84d92.jsonl",
+      "bytes": 35224,
+      "sha256": "3966788454c8998bf2b70c381ea2744d2e6935b4dd16cee4621bed076aea2c74"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_a84d92.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_a84d92.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_a84d92.json",
+      "bytes": 3045,
+      "sha256": "49645c103efb422bc2ffe6881cc6146fbbb645cbec2762b1085dd209c8363546"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_a84d92.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_a84d92.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_a84d92.json",
+      "bytes": 52878,
+      "sha256": "cdae2f4fef99d2867b079e2a6450c9b942ecd176db6652bc472129dd63c3f3fb"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_5fbd6a.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_5fbd6a.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_5fbd6a.jsonl",
+      "bytes": 35242,
+      "sha256": "d1976bfdf7a0187bf73c096d14648d089149f9a8b321e20e5e796987f5c02b82"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_5fbd6a.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_5fbd6a.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_5fbd6a.json",
+      "bytes": 18263,
+      "sha256": "c0b195c3c304895fc03ec3764bf897b23861fa1d25856a936892eb156142e90c"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_5fbd6a.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_5fbd6a.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_5fbd6a.json",
+      "bytes": 47921,
+      "sha256": "e37c388ce3a4fa3a6ecf2bff5e2e9b593490dada0ff484ccff89faa90d21d8aa"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_c0d6bb.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_c0d6bb.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_c0d6bb.jsonl",
+      "bytes": 35235,
+      "sha256": "13bdd7de0a60955c95ac9f2b450bacff262ecb6147d780e647f2bddd4ec16cb3"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_c0d6bb.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_c0d6bb.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_c0d6bb.json",
+      "bytes": 17316,
+      "sha256": "0758a6fff49e644b76a0a6ff425e770f1c6b3bf627cceaaa653c1fc2912d5bcf"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_c0d6bb.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_c0d6bb.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_c0d6bb.json",
+      "bytes": 79881,
+      "sha256": "5fa9e18d747337813a0a75e1d19efccf314054397be1d3c52dcbd4a72ae8cc5c"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_1bc6bb.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_1bc6bb.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_1bc6bb.jsonl",
+      "bytes": 35213,
+      "sha256": "6e687431e4d7e70ac5345cb54bf2eb1e263368be0b523749b040278f5ed6dd84"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_1bc6bb.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_1bc6bb.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_1bc6bb.json",
+      "bytes": 12417,
+      "sha256": "f4f3a2f9888e5a8b7e3b582ac83f350ca5f8a64c0fca3579b81cd209a4484062"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_1bc6bb.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_1bc6bb.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_1bc6bb.json",
+      "bytes": 68706,
+      "sha256": "01b36ffd1c5f6230611c3d7ae6ed613460940da43a67ae2d72d67fefeb8da0bc"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_8bc6b9.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_8bc6b9.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_8bc6b9.jsonl",
+      "bytes": 35243,
+      "sha256": "0e66fb2e79e755f9298e964da5c472bbed4cd4075df4f0a1aad69393fd61a444"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_8bc6b9.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_8bc6b9.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_8bc6b9.json",
+      "bytes": 12537,
+      "sha256": "6ab0fffac00c793099327c53d44c2966caff9c983e85e61231f615b2070093a2"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_8bc6b9.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_8bc6b9.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_8bc6b9.json",
+      "bytes": 67149,
+      "sha256": "e915026659bf2d1fcb70907b2eba8a1dc8a2e04dda4b3c3975899f718ec15e5a"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/eval_cab90f.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/eval_cab90f.jsonl",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/eval_cab90f.jsonl",
+      "bytes": 35227,
+      "sha256": "ac1ef694d94be7ac3c576dd31c431b695db41e8d07094e83fa8ad1ab3889559c"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/cycles_cab90f.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/cycles_cab90f.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/cycles_cab90f.json",
+      "bytes": 16437,
+      "sha256": "c1701eb5d6398c467fea792769e9567188020b67a1b25105ba81c0e1151ef23b"
+    },
+    {
+      "repository_relative_path": "output/async_gate_pilot_20261105/runs/personnel_cab90f.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/async_gate_pilot_20261105/runs/personnel_cab90f.json",
+      "archive_path": "sources/output/async_gate_pilot_20261105/runs/personnel_cab90f.json",
+      "bytes": 70997,
+      "sha256": "317ae8fa2ec896f2dfb6392fd47b20a8bea427252d8bd8e4700c1de735e6d4ba"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/report.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/report.md",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/report.md",
+      "bytes": 6287,
+      "sha256": "659b1349f4c1b8f533a78e904a8030ec460b1ac6205cbd47362bb5f9627a5c91"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/config.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/config.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/config.json",
+      "bytes": 1527,
+      "sha256": "e385b7511a71029c2d0bf606db5b312fbcd8c2b40c20f7324b213cb35a2a8e76"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/responses.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/responses.jsonl",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/responses.jsonl",
+      "bytes": 100683,
+      "sha256": "29b1bb17f20a831669b7e85c1c10ef8865dd6fc8f36b90fd2f92bae84b99626b"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/metrics.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/metrics.jsonl",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/metrics.jsonl",
+      "bytes": 39146,
+      "sha256": "3c194eb6f2a41ebe6abf7161c452596853fc718279e1db409051c3105693d571"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/394bcc4423/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/394bcc4423/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/394bcc4423/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/394bcc4423/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/394bcc4423/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/394bcc4423/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/394bcc4423/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/394bcc4423/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/394bcc4423/eval_steps.json",
+      "bytes": 35205,
+      "sha256": "e5dac0f4a23007c9cf7c3a635da87007e98908970d9e980c5f9fbcf074f571bc"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/f7b48504fd/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/f7b48504fd/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/f7b48504fd/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/f7b48504fd/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/f7b48504fd/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/f7b48504fd/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/f7b48504fd/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/f7b48504fd/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/f7b48504fd/eval_steps.json",
+      "bytes": 35220,
+      "sha256": "aa7343e03f3c7da048bbbc731d5f9b531c71880c566dea89a680a27328fed203"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/078a4f51d4/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/078a4f51d4/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/078a4f51d4/requests.json",
+      "bytes": 5081,
+      "sha256": "2eb941d8c7829a00125952dcb9a4dea4fb74dd0309e2503a7cf4326e204ce969"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/078a4f51d4/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/078a4f51d4/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/078a4f51d4/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/078a4f51d4/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/078a4f51d4/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/078a4f51d4/eval_steps.json",
+      "bytes": 35202,
+      "sha256": "ac7bef9f3e2ab921ddcbb151a9569b3fb5dc37dec21c9d85a4e32f64ef1de2fb"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/791fcb9396/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/791fcb9396/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/791fcb9396/requests.json",
+      "bytes": 5081,
+      "sha256": "66210f1834bd4bc90658cfe26f2aa5c4fc773c32a676ec7e6613985dd734be20"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/791fcb9396/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/791fcb9396/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/791fcb9396/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/791fcb9396/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/791fcb9396/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/791fcb9396/eval_steps.json",
+      "bytes": 35202,
+      "sha256": "ac7bef9f3e2ab921ddcbb151a9569b3fb5dc37dec21c9d85a4e32f64ef1de2fb"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/3249d5d9e4/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/3249d5d9e4/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/3249d5d9e4/requests.json",
+      "bytes": 13765,
+      "sha256": "63481e7fcbc1364dd558505a6856460a8c4c076eb0fccf422d85e75f05ff933a"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/3249d5d9e4/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/3249d5d9e4/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/3249d5d9e4/personnel_events.json",
+      "bytes": 3219,
+      "sha256": "0d6b98a17bd102ac329c784a3d0ea0b6211317b8b78196abb422b318ae150fd7"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/3249d5d9e4/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/3249d5d9e4/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/3249d5d9e4/eval_steps.json",
+      "bytes": 35227,
+      "sha256": "912c42d35295f5cda45d109313c9cb2b157a0fdc04194dce379246f8390ca492"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/1bff298a71/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/1bff298a71/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/1bff298a71/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/1bff298a71/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/1bff298a71/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/1bff298a71/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/1bff298a71/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/1bff298a71/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/1bff298a71/eval_steps.json",
+      "bytes": 35251,
+      "sha256": "36e5a6ec9121eb70913f6ade06cf86137f53fe377df05bf64e3388872eb91c52"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/7e9432036d/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/7e9432036d/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/7e9432036d/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/7e9432036d/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/7e9432036d/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/7e9432036d/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/7e9432036d/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/7e9432036d/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/7e9432036d/eval_steps.json",
+      "bytes": 35171,
+      "sha256": "ffff657aa2afcfc798dbadc1ab65077d35de39a8a2b7c9e81965b45c7f0399d8"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/9985f094c4/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/9985f094c4/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/9985f094c4/requests.json",
+      "bytes": 2914,
+      "sha256": "b063e01a2fa2ea0374d747c3778ffc906ae84d6d7c4594d1164ed44660caca22"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/9985f094c4/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/9985f094c4/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/9985f094c4/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/9985f094c4/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/9985f094c4/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/9985f094c4/eval_steps.json",
+      "bytes": 35256,
+      "sha256": "8bb27cd8778a3e551e491a976a8e6b8993e0aa90d5228b4b0b6f0612ead56866"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/0862bc5960/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/0862bc5960/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/0862bc5960/requests.json",
+      "bytes": 4352,
+      "sha256": "6733012bea1ee8eb53309611cb217e37ee6d74a2eb5da5e00182971375d09ec5"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/0862bc5960/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/0862bc5960/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/0862bc5960/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/0862bc5960/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/0862bc5960/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/0862bc5960/eval_steps.json",
+      "bytes": 35233,
+      "sha256": "7504507fc5c370d5fe53c63282805666c6f7aa6672f869cead7182b26e491e85"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/9ee7090543/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/9ee7090543/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/9ee7090543/requests.json",
+      "bytes": 13760,
+      "sha256": "43960de32b92496f1aa1ec19c883e47356241e9f9334f2bcf9a9723589693b18"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/9ee7090543/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/9ee7090543/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/9ee7090543/personnel_events.json",
+      "bytes": 2927,
+      "sha256": "d59fcb9b914da3e3468bb687a053e00a0ac1a6f0ee120255f12261c9db8798e2"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/9ee7090543/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/9ee7090543/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/9ee7090543/eval_steps.json",
+      "bytes": 35221,
+      "sha256": "7819570eb275064395ebe80bf4fecde0d664cc625945a6976e8e1f6bd611251c"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/124c819e0d/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/124c819e0d/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/124c819e0d/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/124c819e0d/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/124c819e0d/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/124c819e0d/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/124c819e0d/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/124c819e0d/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/124c819e0d/eval_steps.json",
+      "bytes": 35223,
+      "sha256": "1e911fbba4e1a0530e59be0bce6eb8ed8c6041b5870aa8aeefe194fc6a932e50"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/8f0ef31ada/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/8f0ef31ada/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/8f0ef31ada/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/8f0ef31ada/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/8f0ef31ada/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/8f0ef31ada/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/8f0ef31ada/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/8f0ef31ada/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/8f0ef31ada/eval_steps.json",
+      "bytes": 35243,
+      "sha256": "8dbb8acfc21cf1790cef350f12a8f4bd2dedb0965bccc19e25696a7bdbcb5ded"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/5816630e06/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/5816630e06/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/5816630e06/requests.json",
+      "bytes": 7244,
+      "sha256": "44c832bc56242d0d2cb46b56229ac236db76f7190b69ec79c50a5ccf31b49f2f"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/5816630e06/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/5816630e06/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/5816630e06/personnel_events.json",
+      "bytes": 4998,
+      "sha256": "ebfd5297a8ab9e450acf0c9b6632a2a12ab21118acbecd4bab6d1e6321225ead"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/5816630e06/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/5816630e06/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/5816630e06/eval_steps.json",
+      "bytes": 35236,
+      "sha256": "0107ee298992ac43b80a503ba419aef95de32af2ebeabbc94b9eb6bc63ffb2bb"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/fd265449f0/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/fd265449f0/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/fd265449f0/requests.json",
+      "bytes": 9442,
+      "sha256": "6287d586e4d990ec1428f173e7a0070d650e00ddba5f3fa554f528b3eac9f4bc"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/fd265449f0/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/fd265449f0/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/fd265449f0/personnel_events.json",
+      "bytes": 4998,
+      "sha256": "ebfd5297a8ab9e450acf0c9b6632a2a12ab21118acbecd4bab6d1e6321225ead"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/fd265449f0/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/fd265449f0/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/fd265449f0/eval_steps.json",
+      "bytes": 35233,
+      "sha256": "f869ebeeb57b1aea93e0c8ea62224d17790f2fd07177849ef777535ace828a68"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/8c3918c427/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/8c3918c427/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/8c3918c427/requests.json",
+      "bytes": 15260,
+      "sha256": "dc8956e62d9b36ddc3776451fbb6d479614a55f599c7f1d0974d1cab5cd3d175"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/8c3918c427/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/8c3918c427/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/8c3918c427/personnel_events.json",
+      "bytes": 4815,
+      "sha256": "1a4b307a28df27189f2b1b6a9c0df5f7746f5d5f3359be55ffaac29904556007"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/private/8c3918c427/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/private/8c3918c427/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/private/8c3918c427/eval_steps.json",
+      "bytes": 35230,
+      "sha256": "038502d45a4950c66f0e706ee43b66a553b07bbcc728369249e71e3ff1c25541"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/config.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/config.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/config.json",
+      "bytes": 675,
+      "sha256": "08c983b4792778058a38301edf258a15f7a742e08696a5a3969a12b355134f47"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/responses.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/responses.jsonl",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/responses.jsonl",
+      "bytes": 11149,
+      "sha256": "e94380406661f1028115a9ffcde7015829cd5c0bf43445c7023769f59da8cf51"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/expert_labels.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/expert_labels.jsonl",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/expert_labels.jsonl",
+      "bytes": 545457,
+      "sha256": "0d73d98d6b579add5a9c65299439e859b50f43a90429a13fb8728af79349f020"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/metrics.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/metrics.jsonl",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/metrics.jsonl",
+      "bytes": 3675,
+      "sha256": "b3313b7f1c543af80dbbceaa42412dccbe1f24f7792554436e4e4b7b0e8c6a0f"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/966125c6c8/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/966125c6c8/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/966125c6c8/requests.json",
+      "bytes": 6509,
+      "sha256": "d95872e43f0f35472a7607802b12ec948e3816c10f9a7529e5b158ae7750c7b1"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/966125c6c8/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/966125c6c8/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/966125c6c8/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/966125c6c8/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/966125c6c8/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/966125c6c8/eval_steps.json",
+      "bytes": 35233,
+      "sha256": "4974195c5102dbc6d3d6f926f9fdddadb3afba104374808e8d755606bf4fa2f4"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/b199c4a8fc/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/b199c4a8fc/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/b199c4a8fc/requests.json",
+      "bytes": 6547,
+      "sha256": "69394c4cdaef5bb2dcf7425ec85ec00a114036e489cbcc85fe08aaf224bcaf8f"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/b199c4a8fc/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/b199c4a8fc/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/b199c4a8fc/personnel_events.json",
+      "bytes": 5760,
+      "sha256": "70ad9e743838a301b4172d66526cc5353c872aec4de26a0b5a10ea62c598e0c1"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/b199c4a8fc/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/b199c4a8fc/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/b199c4a8fc/eval_steps.json",
+      "bytes": 35245,
+      "sha256": "4b3862318b89249a5487f4476a43b36f8f6588e9fc756d72fa286fdc495044ab"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/a44bbf3bbe/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/a44bbf3bbe/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/a44bbf3bbe/requests.json",
+      "bytes": 7978,
+      "sha256": "5f5b7ebc35ca9f912c4163f08098ddd36629b5f121cc1f5e0d831704fe7534f4"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/a44bbf3bbe/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/a44bbf3bbe/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/a44bbf3bbe/personnel_events.json",
+      "bytes": 4815,
+      "sha256": "3575e54b5b75c03e7f42390ed239a5d8e24706def0ac09f7fe7992919c985c2a"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/a44bbf3bbe/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/a44bbf3bbe/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/human_gate_eval/private/a44bbf3bbe/eval_steps.json",
+      "bytes": 35222,
+      "sha256": "1709dfa638a04edc9589ec486d1616f8a34325bd6e35f4959faba5a516e62a44"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/report.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/report.md",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/report.md",
+      "bytes": 5721,
+      "sha256": "682ede6456a315b3db5e1e3841f40bcee820c973669d51e55ed6f62aca15212e"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/config.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/config.json",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/config.json",
+      "bytes": 400,
+      "sha256": "32b3d4a14632fc6ebda1cf515a1c0e0fbc8c6ac2906c0e73912962c62826fd94"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/responses.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/responses.jsonl",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/responses.jsonl",
+      "bytes": 9289,
+      "sha256": "6fcebd15dd21a97cc0a8250e62b6aea4557ef43ee25187cf318b3f1839145719"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/private/metrics.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/private/metrics.jsonl",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/private/metrics.jsonl",
+      "bytes": 1225,
+      "sha256": "3dbcbabae7755e5a7f6c31446ed5ea0ab4ecf89fd8dd1c55b2cf9c6fea3b400e"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/private/d3c22b6232/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/private/d3c22b6232/requests.json",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/private/d3c22b6232/requests.json",
+      "bytes": 10139,
+      "sha256": "8f1efb8ed9eba62514f10949ecd2bc20a822b5d4de7766a3d79d0d2db2c8edaa"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/private/d3c22b6232/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/private/d3c22b6232/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/private/d3c22b6232/personnel_events.json",
+      "bytes": 13937,
+      "sha256": "21ffc584c2b6a82592045abaca94c27e28347db0aac005b45d1fc0ef9f16cf6b"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/private/d3c22b6232/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/private/d3c22b6232/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/private/d3c22b6232/eval_steps.json",
+      "bytes": 35236,
+      "sha256": "ecf8cc9ce86f4e8a16d7b45f57410c8e5b15f420ff18b5a9b5025a277e830208"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/report.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/report.md",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/report.md",
+      "bytes": 4118,
+      "sha256": "7e2f34bd32b774afe437c34c390103663d9c016a161f33bafcae7187c4c00caa"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/config.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/config.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/config.json",
+      "bytes": 1411,
+      "sha256": "e3eef676abd8ef14710eaabde46ce84631627f41e26a555db424725a095cac99"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/responses.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/responses.jsonl",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/responses.jsonl",
+      "bytes": 119190,
+      "sha256": "0b10226e48550619f23a5081a1fe84116f4368d624196a80b583ad420b02af7d"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/metrics.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/metrics.jsonl",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/metrics.jsonl",
+      "bytes": 49373,
+      "sha256": "4125efcec96b26d2d7a6f5d1495eb7e0f393071ee5585b472c660c51abd1f946"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/5317153787/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/5317153787/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/5317153787/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/5317153787/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/5317153787/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/5317153787/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/5317153787/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/5317153787/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/5317153787/eval_steps.json",
+      "bytes": 35235,
+      "sha256": "d717dfc89b2ec963f9441e36abf0bbf0dae39c46cf195c063f43c8c853fd8b98"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/6c22021e8b/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/6c22021e8b/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/6c22021e8b/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/6c22021e8b/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/6c22021e8b/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/6c22021e8b/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/6c22021e8b/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/6c22021e8b/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/6c22021e8b/eval_steps.json",
+      "bytes": 35253,
+      "sha256": "913e3685cfd8a5458ff27d1faa1187f4e0b9d0e6ee11b55bdec7e01c50fb47bb"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/18bbd97218/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/18bbd97218/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/18bbd97218/requests.json",
+      "bytes": 1447,
+      "sha256": "c02ac4729c0d55ced7bac05d04ebcc0ee227a513a7b06f3e4b2da06cb0e4f4fe"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/18bbd97218/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/18bbd97218/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/18bbd97218/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/18bbd97218/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/18bbd97218/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/18bbd97218/eval_steps.json",
+      "bytes": 35229,
+      "sha256": "4ac93039d07e63181d144372e8adba5168c017ce1a46c17cc3be33978f89c346"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/9ae8c9b589/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/9ae8c9b589/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/9ae8c9b589/requests.json",
+      "bytes": 5095,
+      "sha256": "0db1ce342b69e33e740883e18d849319936aa57721a0ca986d30f9922a6a9738"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/9ae8c9b589/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/9ae8c9b589/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/9ae8c9b589/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/9ae8c9b589/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/9ae8c9b589/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/9ae8c9b589/eval_steps.json",
+      "bytes": 35244,
+      "sha256": "46913be2338efd13ab79e645f5c1fdd3579557f6ade04af9bfa44ab11a454134"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/0001aff2d1/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/0001aff2d1/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/0001aff2d1/requests.json",
+      "bytes": 13026,
+      "sha256": "de7025727f11a779c31b90dec5d4486e00cd85cefe8d182e6ae507c650ac8ac3"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/0001aff2d1/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/0001aff2d1/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/0001aff2d1/personnel_events.json",
+      "bytes": 8101,
+      "sha256": "3e91f5419722a1d2fe3c889c37d13bbd189cf864bef85c4294b7823557d9dedf"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/0001aff2d1/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/0001aff2d1/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/0001aff2d1/eval_steps.json",
+      "bytes": 35229,
+      "sha256": "90a894198f6027477b738588f567affadda930c0bd481a16dd95a722fb59339b"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/0136fa724d/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/0136fa724d/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/0136fa724d/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/0136fa724d/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/0136fa724d/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/0136fa724d/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/0136fa724d/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/0136fa724d/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/0136fa724d/eval_steps.json",
+      "bytes": 35238,
+      "sha256": "f2092a3dc486df69ea7f2662d6034b3c9206b126f118b1366082825aff20db13"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/e42ed9089b/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/e42ed9089b/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/e42ed9089b/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/e42ed9089b/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/e42ed9089b/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/e42ed9089b/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/e42ed9089b/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/e42ed9089b/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/e42ed9089b/eval_steps.json",
+      "bytes": 35232,
+      "sha256": "1342d2241de8c02306f82ecd93f60844a980748bd584e0fdda8968911d912a1d"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/a587ea7af4/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/a587ea7af4/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/a587ea7af4/requests.json",
+      "bytes": 4331,
+      "sha256": "758ffd62f5cf692decd9ff4d1d9b81b029adab8fca70c9500712d44a85a1cdd4"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/a587ea7af4/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/a587ea7af4/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/a587ea7af4/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/a587ea7af4/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/a587ea7af4/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/a587ea7af4/eval_steps.json",
+      "bytes": 35225,
+      "sha256": "e4b9f83f66b49dfa2d05c9b38926bf021143e2d752ea169ec96b658638153ab9"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/a18540b571/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/a18540b571/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/a18540b571/requests.json",
+      "bytes": 10190,
+      "sha256": "e6561e674f7ae08af75d51c2e11c1520714006cf0c5359cd8b245762d998857e"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/a18540b571/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/a18540b571/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/a18540b571/personnel_events.json",
+      "bytes": 2877,
+      "sha256": "61f1e193d3d7bab8ba2227269ec9b86b18d206d7f7120dee48f6680b9f2b43b5"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/a18540b571/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/a18540b571/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/a18540b571/eval_steps.json",
+      "bytes": 35225,
+      "sha256": "111585ec28a020b6d6bee3c4b811c98619773fe10afaf1996b30e0ba130609b8"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/d07a4b3457/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/d07a4b3457/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/d07a4b3457/requests.json",
+      "bytes": 13747,
+      "sha256": "953dc5c6631164f34ee1ad61e237838aaa046402d8394c757cb1f4f866dbd33e"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/d07a4b3457/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/d07a4b3457/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/d07a4b3457/personnel_events.json",
+      "bytes": 6129,
+      "sha256": "fca9f70cb17a57db8219c8117f0ca72fe8987261a3e9130f3beeaee73de025ca"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/d07a4b3457/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/d07a4b3457/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/d07a4b3457/eval_steps.json",
+      "bytes": 35224,
+      "sha256": "f74b90d2ae8b9fd108848f7ea9f06fc228617b757161b836555b24b5dacf0298"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/68a14e7d6a/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/68a14e7d6a/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/68a14e7d6a/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/68a14e7d6a/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/68a14e7d6a/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/68a14e7d6a/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/68a14e7d6a/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/68a14e7d6a/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/68a14e7d6a/eval_steps.json",
+      "bytes": 35246,
+      "sha256": "2fc25551c907cb92955099ed5c38f50ed33d8382933fbd9f3b4bb3245c01d02c"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/fd0918fdca/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/fd0918fdca/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/fd0918fdca/requests.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/fd0918fdca/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/fd0918fdca/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/fd0918fdca/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/fd0918fdca/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/fd0918fdca/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/fd0918fdca/eval_steps.json",
+      "bytes": 35232,
+      "sha256": "15c0ed4f0436da488995592d9cadbfd1815abc3098b7de61302bb81a99ed3d07"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/acb09920d2/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/acb09920d2/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/acb09920d2/requests.json",
+      "bytes": 731,
+      "sha256": "e826b4a9bdc856d1e0de7de130a28ae0974fc86bd6c39f1dd96b15594697a9da"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/acb09920d2/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/acb09920d2/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/acb09920d2/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/acb09920d2/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/acb09920d2/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/acb09920d2/eval_steps.json",
+      "bytes": 35245,
+      "sha256": "4ccfe6bc5ca5b9a487a13343630211264711eaa9dbba6eeb396ceee0c1817150"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/e83327e510/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/e83327e510/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/e83327e510/requests.json",
+      "bytes": 2917,
+      "sha256": "67b25929ddcd25a7e33c6dffb50c0298ab7f71bee4ddb451568094e991331eeb"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/e83327e510/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/e83327e510/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/e83327e510/personnel_events.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/e83327e510/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/e83327e510/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/e83327e510/eval_steps.json",
+      "bytes": 35254,
+      "sha256": "5cc72295fdac3bc673d5d082b01d0f84cf3f97fd034c3cefe44caacc6ece92f4"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/4655528955/requests.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/4655528955/requests.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/4655528955/requests.json",
+      "bytes": 13799,
+      "sha256": "ea0f6dd3640045a6a19ee5c4657bf63e0f6fc8b1d0638006ee1bff6b51471939"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/4655528955/personnel_events.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/4655528955/personnel_events.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/4655528955/personnel_events.json",
+      "bytes": 4659,
+      "sha256": "3fd3891e7324be74b6a9c8dfae6464f90facc3f84d2d277e5f7d0410fe1f8a59"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/private/4655528955/eval_steps.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/private/4655528955/eval_steps.json",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/private/4655528955/eval_steps.json",
+      "bytes": 35235,
+      "sha256": "7892a466bcf198d691fff06f6218562ab3dacd79a30bd3cab03d24f061703255"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/gate_frozen_evaluation.pt",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/gate_frozen_evaluation.pt",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/gate_frozen_evaluation.pt",
+      "bytes": 944701,
+      "sha256": "b92a86aa36b595224edf24c6a2f10d1cfab74697e781799abaf4356241d23830"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/training_updates.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/training_updates.jsonl",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/training_updates.jsonl",
+      "bytes": 12170,
+      "sha256": "79003ee3d864b5c8bd0f87fc796dbff859c0dba0c57aff3ee1e5c7780e05edc5"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/initial_critic_calibration.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/initial_critic_calibration.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/initial_critic_calibration.json",
+      "bytes": 446,
+      "sha256": "2c0d0d500369394eb0d10eda609637dfc0d6592abaa9c7a2e70a843803db4824"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/freeze_decision.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/freeze_decision.json",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/freeze_decision.json",
+      "bytes": 1696,
+      "sha256": "2ac2a59987ef610c1a095597aab6ae469ddbe212f6f71ee38ddb4912ef904336"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/freeze_decision.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/freeze_decision.md",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/freeze_decision.md",
+      "bytes": 4870,
+      "sha256": "7512e85129d84d1606098d379d0789ae449172e21a82df83a629be728c435b35"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_anchored_20261107/planner_protocol.txt",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_anchored_20261107/planner_protocol.txt",
+      "archive_path": "sources/output/mac_gate_ppo_anchored_20261107/planner_protocol.txt",
+      "bytes": 2047,
+      "sha256": "61660ea0e54282a09321c3dd11301ce6f9926c781d60f0ab9f16c92be9a2d052"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/expert_labels.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/expert_labels.jsonl",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/expert_labels.jsonl",
+      "bytes": 170804,
+      "sha256": "46907a442c0393bdd0f1a88aa9c07fc82ff7dd3cc82442d29d632767d10d7b88"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/audit.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/audit.json",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/audit.json",
+      "bytes": 1349,
+      "sha256": "dd3da3b5ca046e5b5cedebb09203fcc885b2625235241b9fcf4c9cd29d2f1231"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_human_recheck_20261107/comparison.json",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_human_recheck_20261107/comparison.json",
+      "archive_path": "sources/output/mac_gate_human_recheck_20261107/comparison.json",
+      "bytes": 2788,
+      "sha256": "bebcfa1e7fc4d8b5d53962c3ea73f93c34bfc93e3427edc7ca17de4f6bd89840"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/experiments/mac_gate/model.py",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/experiments/mac_gate/model.py",
+      "archive_path": "sources/workspace_snapshot/experiments/mac_gate/model.py",
+      "bytes": 6719,
+      "sha256": "40497a54df2a7d17d5c990c8247888a149e0b443b3349c04e246a86c5fba461f"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/experiments/mac_gate/latency.py",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/experiments/mac_gate/latency.py",
+      "archive_path": "sources/workspace_snapshot/experiments/mac_gate/latency.py",
+      "bytes": 2915,
+      "sha256": "a201b4b796c3ab7c17b3cdb6dcd81eff431dcc0c23c3cfa4e6c539e557f6b9cb"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/experiments/mac_gate/run.py",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/experiments/mac_gate/run.py",
+      "archive_path": "sources/workspace_snapshot/experiments/mac_gate/run.py",
+      "bytes": 14907,
+      "sha256": "63f1e3f9acfbf8c85f45c78340057bffc006d2f8d65d5b402be70b71e1fe9b56"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/experiments/mac_gate/online_anchored.py",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/experiments/mac_gate/online_anchored.py",
+      "archive_path": "sources/workspace_snapshot/experiments/mac_gate/online_anchored.py",
+      "bytes": 13527,
+      "sha256": "145c434a2a1fa7d32cef1b0e96a10a21d4ef431d56f5140bde597fdbf4b1dd58"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/experiments/mac_gate/online_relational.py",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/experiments/mac_gate/online_relational.py",
+      "archive_path": "sources/workspace_snapshot/experiments/mac_gate/online_relational.py",
+      "bytes": 13001,
+      "sha256": "cb51598b5998fffc8b4cc74dc685c9fead677540c80ef425e10ab72f97642bbf"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/experiments/mac_gate/runtime.py",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/experiments/mac_gate/runtime.py",
+      "archive_path": "sources/workspace_snapshot/experiments/mac_gate/runtime.py",
+      "bytes": 3864,
+      "sha256": "c5408261c2b77ca19831b029eb5b44fc01bcb11a6c3760473dfffc0352090358"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/experiments/mac_gate/human_gate_recheck.py",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/experiments/mac_gate/human_gate_recheck.py",
+      "archive_path": "sources/workspace_snapshot/experiments/mac_gate/human_gate_recheck.py",
+      "bytes": 519,
+      "sha256": "0558e0be8e6546bc3fa19845f66e6a48430529035eeb67ba887616d6879a39f0"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/docs/异步大小脑协同_自适应调用实验方案_20261104.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/docs/异步大小脑协同_自适应调用实验方案_20261104.md",
+      "archive_path": "sources/workspace_snapshot/docs/异步大小脑协同_自适应调用实验方案_20261104.md",
+      "bytes": 16088,
+      "sha256": "7a3e035464c7da43eda9bae3c8167769ce70e0f2964d8e5af8a15765a4621e17"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/docs/固定延迟10步_七组预实验结果_20261105.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/docs/固定延迟10步_七组预实验结果_20261105.md",
+      "archive_path": "sources/workspace_snapshot/docs/固定延迟10步_七组预实验结果_20261105.md",
+      "bytes": 1236,
+      "sha256": "348ca1a12701f7bb4e3ad603f306a86b1c8d6590d8d1ccc625ab0383ad4378d4"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/docs/可变延迟下的门控与异步指令管理_分阶段实验计划_20261105.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/docs/可变延迟下的门控与异步指令管理_分阶段实验计划_20261105.md",
+      "archive_path": "sources/workspace_snapshot/docs/可变延迟下的门控与异步指令管理_分阶段实验计划_20261105.md",
+      "bytes": 12778,
+      "sha256": "3cc51a9ee27defac16548fad0872caa7d67344316fec2bba19d84e464445296f"
+    },
+    {
+      "repository_relative_path": "workspace_snapshot/docs/可变延迟大小脑协同_最终方案_20261105.md",
+      "original_path": "/Users/xiangjutao/Desktop/brain/workspace_snapshot/docs/可变延迟大小脑协同_最终方案_20261105.md",
+      "archive_path": "sources/workspace_snapshot/docs/可变延迟大小脑协同_最终方案_20261105.md",
+      "bytes": 7532,
+      "sha256": "a4d97189655021a694ff1dc9e37fbd87431e8b2e6c667e5d1189ee76903d86ae"
+    },
+    {
+      "repository_relative_path": "output/mac_gate_ppo_from_imitation_20261107/training_updates.jsonl",
+      "original_path": "/Users/xiangjutao/Desktop/brain/output/mac_gate_ppo_from_imitation_20261107/training_updates.jsonl",
+      "archive_path": "sources/output/mac_gate_ppo_from_imitation_20261107/training_updates.jsonl",
+      "bytes": 17328,
+      "sha256": "72f8b8b56df1067eed919d6b542150de0b8862fb378cf1e8c1d7ee68afc45f84"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{"seed":19001000,"arm":"R","key":"2f05ba","steps":600,"frames":0,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":10.01}
+{"seed":19001000,"arm":"H","key":"81dd10","steps":600,"frames":0,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":15.56}
+{"seed":19001000,"arm":"A","key":"6449b7","steps":600,"frames":20,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":6.07}
+{"seed":19001000,"arm":"B","key":"35b0d2","steps":600,"frames":20,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":17.65}
+{"seed":19001000,"arm":"C","key":"ab2804","steps":600,"frames":12,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":15.36}
+{"seed":19001000,"arm":"D","key":"1fde7d","steps":600,"frames":12,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":5.55}
+{"seed":19001000,"arm":"E","key":"b72f44","steps":600,"frames":21,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":6.53}
+{"seed":19001001,"arm":"R","key":"843ba7","steps":600,"frames":0,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":27.1}
+{"seed":19001001,"arm":"H","key":"e998c6","steps":600,"frames":0,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":21.85}
+{"seed":19001001,"arm":"A","key":"5026e3","steps":600,"frames":20,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":5.56}
+{"seed":19001001,"arm":"B","key":"c0c7d2","steps":600,"frames":20,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":9.52}
+{"seed":19001001,"arm":"C","key":"f08c69","steps":600,"frames":12,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":9.51}
+{"seed":19001001,"arm":"D","key":"4b4b75","steps":600,"frames":12,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":6.14}
+{"seed":19001001,"arm":"E","key":"898519","steps":600,"frames":22,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":17.72}
+{"seed":19001002,"arm":"R","key":"08a3ca","steps":600,"frames":0,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":14.17}
+{"seed":19001002,"arm":"H","key":"a84d92","steps":600,"frames":0,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":5.78}
+{"seed":19001002,"arm":"A","key":"5fbd6a","steps":600,"frames":20,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":5.54}
+{"seed":19001002,"arm":"B","key":"c0d6bb","steps":600,"frames":20,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":6.09}
+{"seed":19001002,"arm":"C","key":"1bc6bb","steps":600,"frames":12,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":13.76}
+{"seed":19001002,"arm":"D","key":"8bc6b9","steps":600,"frames":12,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":6.18}
+{"seed":19001002,"arm":"E","key":"cab90f","steps":600,"frames":25,"public_frames_exact":true,"curves_exact":true,"cycles_exact":true,"personnel_events_exact":true,"seconds":6.0}
+PASS: all 21 full trajectories replay exactly.

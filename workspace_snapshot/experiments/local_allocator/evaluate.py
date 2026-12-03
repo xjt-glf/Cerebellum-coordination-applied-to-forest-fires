@@ -1,15 +1,19 @@
 """Paired evaluation with scenario-level bootstrap. No heldout tuning."""
-import argparse,concurrent.futures as cf,json,multiprocessing as mp
+import argparse,concurrent.futures as cf,json,multiprocessing as mp,os
 from pathlib import Path
 import numpy as np
 import torch
 from .environment import ROOT
 from .runner import episode,init_worker,append_json
-OUT=ROOT/'research_outputs/local_allocator_mappo_20261103'
+OUT=Path(os.environ.get(
+    "LOCAL_ALLOCATOR_OUT",
+    ROOT / "research_outputs/local_allocator_mappo_20261103",
+))
 
-def evaluation_jobs(kind,ns,count,start,tag,checkpoint=None,threshold=260,relay_mode='one'):
+def evaluation_jobs(kind,ns,count,start,tag,checkpoint=None,threshold=260,relay_mode='one',
+                    protocol_version='distributed_allocator_v1'):
     state=torch.load(checkpoint,map_location='cpu',weights_only=False) if checkpoint else {}
-    return [dict(seed=start+(n-min(ns))*40+j,n=n,kind=kind,deterministic=True,actor=state.get('actor'),critic=state.get('critic'),threshold=threshold,relay_mode=relay_mode,train_seed=state.get('config',{}).get('seed',0),run_id=tag,trajectory=str(OUT/'evaluation'/tag/f'n{n}_s{start+(n-min(ns))*40+j}.jsonl.gz')) for n in ns for j in range(count)]
+    return [dict(seed=start+(n-min(ns))*40+j,n=n,kind=kind,deterministic=True,actor=state.get('actor'),critic=state.get('critic'),threshold=threshold,relay_mode=relay_mode,train_seed=state.get('config',{}).get('seed',0),run_id=tag,trajectory=str(OUT/'evaluation'/tag/f'n{n}_s{start+(n-min(ns))*40+j}.jsonl.gz'),protocol_version=protocol_version) for n in ns for j in range(count)]
 
 def execute(jobs,output,workers=8):
     output=Path(output);output.parent.mkdir(parents=True,exist_ok=True)
@@ -39,7 +43,7 @@ def paired_report(model,baseline):
     return report
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--kind',default='h3');p.add_argument('--checkpoint');p.add_argument('--ns',default='3,4,5,6');p.add_argument('--count',type=int,default=4);p.add_argument('--start',type=int,default=986000);p.add_argument('--tag',required=True);p.add_argument('--workers',type=int,default=8);p.add_argument('--threshold',type=int,default=260);p.add_argument('--relay-mode',default='one');a=p.parse_args()
-    execute(evaluation_jobs(a.kind,list(map(int,a.ns.split(','))),a.count,a.start,a.tag,a.checkpoint,a.threshold,a.relay_mode),OUT/f'{a.tag}.jsonl',a.workers)
+    p=argparse.ArgumentParser();p.add_argument('--kind',default='h3');p.add_argument('--checkpoint');p.add_argument('--ns',default='3,4,5,6');p.add_argument('--count',type=int,default=4);p.add_argument('--start',type=int,default=986000);p.add_argument('--tag',required=True);p.add_argument('--workers',type=int,default=8);p.add_argument('--threshold',type=int,default=260);p.add_argument('--relay-mode',default='one');p.add_argument('--protocol-version',default='distributed_allocator_v1');a=p.parse_args()
+    execute(evaluation_jobs(a.kind,list(map(int,a.ns.split(','))),a.count,a.start,a.tag,a.checkpoint,a.threshold,a.relay_mode,a.protocol_version),OUT/f'{a.tag}.jsonl',a.workers)
 
 if __name__=='__main__': main()

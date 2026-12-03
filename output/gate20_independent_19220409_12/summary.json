@@ -1,0 +1,99 @@
+{
+  "means": {
+    "rl": {
+      "burned": 603.25,
+      "mean_exploration": 0.626960875,
+      "mean_coverage": 0.9135833333333333,
+      "fusion": 0.7702721041666667,
+      "requests": 0,
+      "adopted": 0
+    },
+    "h3": {
+      "burned": 587.75,
+      "mean_exploration": 0.6371204166666666,
+      "mean_coverage": 0.9212083333333332,
+      "fusion": 0.7791643749999999,
+      "requests": 0,
+      "adopted": 0
+    },
+    "reference": {
+      "burned": 524.25,
+      "mean_exploration": 0.46008041666666666,
+      "mean_coverage": 0.8582083333333332,
+      "fusion": 0.659144375,
+      "requests": 16.5,
+      "adopted": 14.25
+    },
+    "policy": {
+      "burned": 536,
+      "mean_exploration": 0.52388725,
+      "mean_coverage": 0.8836666666666667,
+      "fusion": 0.7037769583333333,
+      "requests": 12.5,
+      "adopted": 11
+    }
+  },
+  "paired": [
+    {
+      "seed": 19220409,
+      "delay_regime": "low",
+      "rl": 639,
+      "h3": 596,
+      "reference": 463,
+      "policy": 481,
+      "gate_minus_always": 18,
+      "gate_minus_rl": -158,
+      "always_delay": 14.0,
+      "gate_delay": 16.90909090909091
+    },
+    {
+      "seed": 19220410,
+      "delay_regime": "low",
+      "rl": 539,
+      "h3": 550,
+      "reference": 473,
+      "policy": 510,
+      "gate_minus_always": 37,
+      "gate_minus_rl": -29,
+      "always_delay": 12.526315789473685,
+      "gate_delay": 12.5625
+    },
+    {
+      "seed": 19220411,
+      "delay_regime": "high",
+      "rl": 565,
+      "h3": 598,
+      "reference": 605,
+      "policy": 587,
+      "gate_minus_always": -18,
+      "gate_minus_rl": 22,
+      "always_delay": 26.714285714285715,
+      "gate_delay": 18.5
+    },
+    {
+      "seed": 19220412,
+      "delay_regime": "high",
+      "rl": 670,
+      "h3": 607,
+      "reference": 556,
+      "policy": 566,
+      "gate_minus_always": 10,
+      "gate_minus_rl": -104,
+      "always_delay": 23.266666666666666,
+      "gate_delay": 30.181818181818183
+    }
+  ],
+  "unique_explicit_plans": 112,
+  "requests": 116,
+  "status": {
+    "failure": 3,
+    "success": 101,
+    "timeout": 8,
+    "terminal": 4
+  },
+  "pooled_sampled_delay": {
+    "low": 13.703125,
+    "high": 24.557692307692307
+  },
+  "same_initial_state_per_seed": true
+}

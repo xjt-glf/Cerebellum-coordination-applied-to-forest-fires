@@ -264,7 +264,11 @@ def _worker(sid, cfg: RunCfg):
                 spread_steps=cfg.spread_steps, spread_gain=cfg.spread_gain,
                 seed=cfg.seed, replan_every=0,
                 terminate_on_all_depleted=False)  # 网页结束条件统一由本服务管理
-            env.reset()
+            if cfg.brain in ('rl', 'rl_labels'):
+                from lowlevel.task_spec import UavOrder
+                env.reset(plan=[UavOrder() for _ in range(cfg.uavs)])
+            else:
+                env.reset()
         finally:
             os.chdir(cwd)
 
@@ -275,10 +279,15 @@ def _worker(sid, cfg: RunCfg):
             actor.load_state_dict(sd)
             actor.eval()
 
-        brain = make_brain(cfg.model_dump()) if cfg.brain != "agent" else type("JointAgentBrain", (), {"kind": "agent"})()
-        S["brain_object"] = brain
         goals = GoalProtocol(env, cfg.seed) if cfg.goal_update else None
         charging = ChargeProtocol(env, goals)
+        if cfg.brain in ('rl', 'rl_labels'):
+            from webapp.rl_allocator import WebAllocator
+            charging.goals = None
+            brain = WebAllocator(env, charging, goals, cfg.seed, labels_only=cfg.brain == 'rl_labels')
+        else:
+            brain = make_brain(cfg.model_dump()) if cfg.brain != "agent" else type("JointAgentBrain", (), {"kind": "agent"})()
+        S["brain_object"] = brain
         e = env.env
         personnel = PersonnelController(e)
         e.personnel_controller = personnel
@@ -353,10 +362,16 @@ def _worker(sid, cfg: RunCfg):
                     plan = {"uavs": joint["uavs"]}
                     reason = [joint["reason"]]
                     meta = {"source": "codex_joint", "external_api_calls": 0}
+                elif cfg.brain in ('rl', 'rl_labels'):
+                    plan, actions = brain.decide()
+                    reason = [f"强化学习分配：{['探索', '中继', '充电'][a]}" for a in actions]
+                    meta = {"source": cfg.brain, "actions": actions}
                 else:
                     plan, reason, meta = brain.plan(s, event=ev)
                 requested_plan = plan
-                if goals is not None:
+                if cfg.brain in ('rl', 'rl_labels'):
+                    obs = env.set_plan(plan)
+                elif goals is not None:
                     obs, plan, goal_notes = goals.apply(
                         plan, source=meta.get("source", brain.kind), event=ev)
                     reason = list(reason) + goal_notes
@@ -371,7 +386,9 @@ def _worker(sid, cfg: RunCfg):
                                            ("explored", "discovery", "coverage",
                                             "rescuer_known", "burned", "max_aoi")},
                                  "n_clusters": len(s["clusters"])})
+            before_charge = [o.task for o in env.orders]
             charge_obs, charge_notes = charging.sync()
+            protection = [old != o.task for old, o in zip(before_charge, env.orders)]
             if charge_obs is not None:
                 obs = charge_obs
             if charge_notes:
@@ -403,7 +420,12 @@ def _worker(sid, cfg: RunCfg):
                         a[i] = _waypoint_action(u, o.target)
             obs, r, done, info = env.step(a)
             if goals is not None:
+                if cfg.brain in ('rl', 'rl_labels'):
+                    import copy
+                    goals.current = copy.deepcopy(env.orders)
                 goals.update()
+            if cfg.brain in ('rl', 'rl_labels'):
+                brain.after_step(protection, sum(protection))
             ret += float(np.sum(r))
             cov.append(info["coverage_rate"])
 
@@ -486,6 +508,14 @@ def api_start(cfg: RunCfg):
         raise HTTPException(500, f"找不到低层权重 {DEFAULT_ACTOR}")
     if cfg.brain == "llm" and not (cfg.base_url and cfg.model):
         raise HTTPException(400, "选了大模型大脑，必须填 base_url 和 model")
+    if cfg.brain in ('rl', 'rl_labels'):
+        from webapp.rl_allocator import WEIGHTS
+        if not WEIGHTS.exists():
+            raise HTTPException(500, '找不到强化学习任务分配模型')
+        if cfg.grid != 100 or cfg.replan_every != 20 or cfg.steps > 600:
+            raise HTTPException(400, '强化学习模式需要 100×100 地图、20 步决策周期和最多 600 步')
+        if cfg.random_policy or cfg.waypoint_assist or not cfg.goal_update:
+            raise HTTPException(400, '强化学习模式需要启用目标更新，并关闭随机动作和定点寻路辅助')
     if cfg.replan_every < 1:
         raise HTTPException(400, "重规划周期必须 >= 1")
     if cfg.steps < 1 or cfg.every < 1:

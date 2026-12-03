@@ -36,6 +36,9 @@ class PersonnelControlTests(unittest.TestCase):
     def test_move_survives_automatic_rebalance_and_holds_after_arrival(self):
         self.e.grid['burning_state'][24:28, 45:50] = 1
         self.e.rescuers_map_info[24:28, 45:50] = 1
+        self.e.uavs[0].map_info[24:28, 45:50] = 1
+        self.p.map_info[:] = 0
+        self.p.map_info[24:28, 45:50] = 1
         self.e.rebalance_every = 2
         target = [10., 45.]
         self.c.enqueue([{'person_ids': [1], 'task': 'move', 'target': target}], 0, 'codex')
@@ -47,6 +50,10 @@ class PersonnelControlTests(unittest.TestCase):
         self.assertEqual((self.p.x, self.p.y), pos)
 
     def test_waypoint_sequence_then_manual_retarget(self):
+        self.e.grid['burning_state'][70:73, 70:73] = 1
+        self.e.uavs[0].map_info[70:73, 70:73] = 1
+        self.p.map_info[:] = 0
+        self.p.map_info[70:73, 70:73] = 1
         self.c.enqueue([{'person_ids': [1], 'task': 'move',
                          'waypoints': [[5, 48], [10, 52]]}], 0)
         self.step(35)
@@ -56,7 +63,7 @@ class PersonnelControlTests(unittest.TestCase):
         self.step(25)
         self.assertLess(math.dist((self.p.x, self.p.y), (3, 50)), .8)
 
-    def test_offline_new_order_waits_old_order_keeps_executing(self):
+    def test_offline_order_waits_and_existing_order_falls_back(self):
         self.c.enqueue([{'person_ids': [1], 'task': 'move', 'target': [10, 50]}], 0)
         self.p.is_covered = True
         self.c.prepare(0)
@@ -64,8 +71,9 @@ class PersonnelControlTests(unittest.TestCase):
         self.p.is_covered = False
         self.c.enqueue([{'person_ids': [1], 'task': 'retreat', 'target': [2, 48]}], 1)
         self.c.prepare(1)
-        self.assertEqual(self.c.active[1]['order_id'], original)
+        self.assertNotIn(1, self.c.active)
         self.assertIn(1, self.c.pending)
+        self.assertTrue(any(e['event'] == 'coverage_fallback' and e['order_id'] == original for e in self.c.events))
         self.p.is_covered = True
         self.c.prepare(2)
         self.assertEqual(self.c.active[1]['task'], 'retreat')
@@ -110,6 +118,9 @@ class PersonnelControlTests(unittest.TestCase):
         self.e.uavs[0].x, self.e.uavs[0].y = 10, 49
         self.e.grid['burning_state'][18:24, 46:53] = 1
         self.e.rescuers_map_info[18:24, 46:53] = 1
+        self.p.map_info[:] = 0
+        self.p.map_info[18:24, 46:53] = 1
+        self.e.uavs[0].map_info[18:24, 46:53] = 1
         self.c.enqueue([{'person_ids': [1], 'task': 'contain', 'target': [21, 49],
                          'approach_sector': 'west'}], 0)
         self.step(25)

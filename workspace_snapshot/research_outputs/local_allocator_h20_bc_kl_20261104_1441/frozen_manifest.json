@@ -1,0 +1,26 @@
+{
+  "frozen_at": "2026-11-04 15:29:40 CST",
+  "selection_rule": "Meet depletion and communication constraints first, then minimize worst-fleet paired burned-cell delta on development seeds.",
+  "primary_seed": 5401,
+  "training_seeds": [5401, 5402, 5403],
+  "h3": {"threshold": 300, "relay_mode": "one"},
+  "test_start": 1002000,
+  "test_count_per_fleet": 30,
+  "source_sha256": {
+    "train.py": "18b7a172f34696b8acd2bc59cc62f0977654f3bb84b1030743f3becb8daef901",
+    "infer.py": "e4a45fc0f30c8ba4e4cd388b8a12204025538410164848c87442dc72e6cd889a",
+    "environment.py": "6a9a3224ec729b5e81d1d9131b5222bcd55253147f51a360150ea99c60306acd"
+  },
+  "lowlevel_sha256": "dfa5cdd0f4b673567c04220af9d82ee55f16920d55398a02471a0d535d59982e",
+  "checkpoint_sha256": {
+    "5401": "3042a12bceed0da5d2e0b24b435526a5816f6a47d20fdc118b92b985cc2a0d77",
+    "5402": "85c584889ad387c16103602e736965ddd6e9f72c728a23e8bf05ee375587be59",
+    "5403": "898e66f67f459c1ff3ca57e02bd1272ba8b786ec853b3e3c3285daa0e4e87a2d"
+  },
+  "checkpoint_paths": {
+    "5401": "conservative_s5401/checkpoint_00064.pt",
+    "5402": "conservative_s5402/checkpoint_00064.pt",
+    "5403": "conservative_s5403/checkpoint_00064.pt"
+  },
+  "development_note": "No candidate met every engineering threshold. Seed 5401 was frozen because it met depletion constraints and had the best constrained development tradeoff."
+}
